@@ -4,63 +4,11 @@
   
   
   <entry>
-    <title></title>
-    <link href="/posts/%E7%BA%BF%E4%B8%8A%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5-%E9%AB%98%E5%B9%B6%E5%8F%91%E5%9C%BA%E6%99%AF%E4%B8%8B%E7%9A%84%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E5%AE%9E%E6%88%98/"/>
-    <url>/posts/%E7%BA%BF%E4%B8%8A%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5-%E9%AB%98%E5%B9%B6%E5%8F%91%E5%9C%BA%E6%99%AF%E4%B8%8B%E7%9A%84%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E5%AE%9E%E6%88%98/</url>
+    <title>读书札记 - 《人类简史》读后感</title>
+    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0%20-%E3%80%8A%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/"/>
+    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0%20-%E3%80%8A%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/</url>
     
-    <content type="html"><![CDATA[<hr><p>title: 绾夸笂闂鎺掓煡 | 楂樺苟鍙戝満鏅笅鐨勬€ц兘浼樺寲瀹炴垬<br>date: 2024-05-15 16:00:00<br>categories:<br>  技术文章<br>tags:</p><ul><li>绾夸笂闂鎺掓煡</li><li>鎬ц兘浼樺寲</li><li>楂樺苟鍙?—</li></ul><h2 id="闂鑳屾櫙"><a href="#闂鑳屾櫙" class="headerlink" title="闂鑳屾櫙"></a>闂鑳屾櫙</h2><p>鏌愮數鍟嗙郴缁熷湪澶т績娲诲姩鏈熼棿鍑虹幇鍝嶅簲缂撴參銆侀儴鍒嗚姹傝秴鏃剁殑闂锛岄渶瑕佸揩閫熷畾浣嶅苟瑙ｅ喅銆?</p><h2 id="鎺掓煡姝ラ"><a href="#鎺掓煡姝ラ" class="headerlink" title="鎺掓煡姝ラ"></a>鎺掓煡姝ラ</h2><h3 id="1-鐩戞帶鎸囨爣鍒嗘瀽"><a href="#1-鐩戞帶鎸囨爣鍒嗘瀽" class="headerlink" title="1. 鐩戞帶鎸囨爣鍒嗘瀽"></a>1. 鐩戞帶鎸囨爣鍒嗘瀽</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// CPU 浣跨敤鐜囧垎鏋?// 浣跨敤 top 鍛戒护鏌ョ湅</span><br><span class="hljs-comment">// top -p &lt;pid&gt;</span><br><br><span class="hljs-comment">// 鍐呭瓨浣跨敤鍒嗘瀽</span><br><span class="hljs-comment">// jstat -gc &lt;pid&gt; 1000 10</span><br><br><span class="hljs-comment">// 绾跨▼鐘舵€佸垎鏋?// jstack &lt;pid&gt; &gt; thread_dump.txt</span><br></code></pre></td></tr></table></figure><h3 id="2-鏁版嵁搴撴參鏌ヨ"><a href="#2-鏁版嵁搴撴參鏌ヨ" class="headerlink" title="2. 鏁版嵁搴撴參鏌ヨ"></a>2. 鏁版嵁搴撴參鏌ヨ</h3><figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-comment">-- 鏌ョ湅鎱㈡煡璇㈡棩蹇?-- slow_query_log = ON</span><br><span class="hljs-comment">-- long_query_time = 2</span><br><br><span class="hljs-comment">-- 鍒嗘瀽鎱㈡煡璇?EXPLAIN SELECT * FROM orders </span><br><span class="hljs-keyword">WHERE</span> status <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;pending&#x27;</span> <br><span class="hljs-keyword">AND</span> create_time <span class="hljs-operator">&gt;</span> <span class="hljs-string">&#x27;2024-01-01&#x27;</span>;<br></code></pre></td></tr></table></figure><h3 id="3-浠g爜闂瀹氫綅"><a href="#3-浠g爜闂瀹氫綅" class="headerlink" title="3. 浠ｇ爜闂瀹氫綅"></a>3. 浠ｇ爜闂瀹氫綅</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 鍙戠幇闂浠ｇ爜</span><br><span class="hljs-keyword">public</span> List&lt;Order&gt; <span class="hljs-title function_">getPendingOrders</span><span class="hljs-params">(Date startTime)</span> &#123;<br>    <span class="hljs-comment">// 闂锛氬叏琛ㄦ壂鎻忥紝娌℃湁浣跨敤绱㈠紩</span><br>    <span class="hljs-keyword">return</span> orderRepository.findAllByStatusAndCreateTimeAfter(<br>        <span class="hljs-string">&quot;pending&quot;</span>, startTime<br>    );<br>&#125;<br><br><span class="hljs-comment">// 浼樺寲鍚?@Query(&quot;SELECT o FROM Order o WHERE o.status = :status AND o.createTime &gt; :startTime&quot;)</span><br>List&lt;Order&gt; <span class="hljs-title function_">findByStatusAndCreateTimeAfter</span><span class="hljs-params">(</span><br><span class="hljs-params">    <span class="hljs-meta">@Param(&quot;status&quot;)</span> String status, </span><br><span class="hljs-params">    <span class="hljs-meta">@Param(&quot;startTime&quot;)</span> Date startTime</span><br><span class="hljs-params">)</span>;<br><br><span class="hljs-comment">// 娣诲姞绱㈠紩</span><br><span class="hljs-meta">@Table(indexes = &#123;</span><br><span class="hljs-meta">    @Index(name = &quot;idx_status_time&quot;, columnList = &quot;status, create_time&quot;)</span><br><span class="hljs-meta">&#125;)</span><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Order</span> &#123; ... &#125;<br></code></pre></td></tr></table></figure><h3 id="4-绾跨▼姹犻厤缃紭鍖"><a href="#4-绾跨▼姹犻厤缃紭鍖" class="headerlink" title="4. 绾跨▼姹犻厤缃紭鍖?"></a>4. 绾跨▼姹犻厤缃紭鍖?</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 浼樺寲鍓?@Bean</span><br><span class="hljs-keyword">public</span> ExecutorService <span class="hljs-title function_">taskExecutor</span><span class="hljs-params">()</span> &#123;<br>    <span class="hljs-keyword">return</span> Executors.newFixedThreadPool(<span class="hljs-number">10</span>);<br>&#125;<br><br><span class="hljs-comment">// 浼樺寲鍚?@Bean</span><br><span class="hljs-keyword">public</span> ThreadPoolExecutor <span class="hljs-title function_">taskExecutor</span><span class="hljs-params">()</span> &#123;<br>    <span class="hljs-keyword">return</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ThreadPoolExecutor</span>(<br>        <span class="hljs-number">20</span>,           <span class="hljs-comment">// corePoolSize</span><br>        <span class="hljs-number">100</span>,          <span class="hljs-comment">// maximumPoolSize  </span><br>        <span class="hljs-number">60</span>,           <span class="hljs-comment">// keepAliveTime</span><br>        TimeUnit.SECONDS,<br>        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LinkedBlockingQueue</span>&lt;&gt;(<span class="hljs-number">1000</span>),<br>        <span class="hljs-keyword">new</span> <span class="hljs-title class_">ThreadFactory</span>() &#123;<br>            <span class="hljs-keyword">private</span> <span class="hljs-keyword">final</span> <span class="hljs-type">AtomicInteger</span> <span class="hljs-variable">counter</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">AtomicInteger</span>(<span class="hljs-number">0</span>);<br>            <span class="hljs-meta">@Override</span><br>            <span class="hljs-keyword">public</span> Thread <span class="hljs-title function_">newThread</span><span class="hljs-params">(Runnable r)</span> &#123;<br>                <span class="hljs-keyword">return</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Thread</span>(r, <span class="hljs-string">&quot;task-executor-&quot;</span> + counter.incrementAndGet());<br>            &#125;<br>        &#125;,<br>        <span class="hljs-keyword">new</span> <span class="hljs-title class_">ThreadPoolExecutor</span>.CallerRunsPolicy()<br>    );<br>&#125;<br></code></pre></td></tr></table></figure><h2 id="浼樺寲鏁堟灉"><a href="#浼樺寲鏁堟灉" class="headerlink" title="浼樺寲鏁堟灉"></a>浼樺寲鏁堟灉</h2><table><thead><tr><th>鎸囨爣</th><th>浼樺寲鍓?</th><th>浼樺寲鍚?</th></tr></thead><tbody><tr><td>骞冲潎鍝嶅簲鏃堕棿</td><td>500ms</td><td>80ms</td></tr><tr><td>QPS</td><td>1000</td><td>5000</td></tr><tr><td>CPU 浣跨敤鐜?</td><td>90%</td><td>40%</td></tr></tbody></table><h2 id="鎬荤粨"><a href="#鎬荤粨" class="headerlink" title="鎬荤粨"></a>鎬荤粨</h2><p>绾夸笂闂鎺掓煡闇€瑕佺郴缁熸€у湴鍒嗘瀽鐩戞帶鏁版嵁銆佹棩蹇楀拰浠ｇ爜锛屽揩閫熷畾浣嶇摱棰堝苟杩涜浼樺寲銆</p>]]></content>
-    
-    
-    
-  </entry>
-  
-  
-  
-  <entry>
-    <title></title>
-    <link href="/posts/%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E4%B8%8E%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8%E8%AF%A6%E8%A7%A3/"/>
-    <url>/posts/%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E4%B8%8E%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8%E8%AF%A6%E8%A7%A3/</url>
-    
-    <content type="html"><![CDATA[<hr><p>title: 骞跺彂缂栫▼涓庣嚎绋嬪畨鍏ㄨ瑙?date: 2024-03-20 14:00:00<br>categories:<br>  技术文章<br>tags:</p><ul><li>Java骞跺彂</li><li>绾跨▼瀹夊叏</li><li>閿佹満鍒?—</li></ul><h2 id="绾跨▼瀹夊叏鍩虹"><a href="#绾跨▼瀹夊叏鍩虹" class="headerlink" title="绾跨▼瀹夊叏鍩虹"></a>绾跨▼瀹夊叏鍩虹</h2><h3 id="1-浠€涔堟槸绾跨▼瀹夊叏锛"><a href="#1-浠€涔堟槸绾跨▼瀹夊叏锛" class="headerlink" title="1. 浠€涔堟槸绾跨▼瀹夊叏锛?"></a>1. 浠€涔堟槸绾跨▼瀹夊叏锛?</h3><p>绾跨▼瀹夊叏鏄寚鍦ㄥ绾跨▼鐜涓嬶紝澶氫釜绾跨▼鍚屾椂璁块棶鍏变韩璧勬簮鏃讹紝涓嶄細鍑虹幇鏁版嵁涓嶄竴鑷存垨鏁版嵁鎹熷潖鐨勬儏鍐点€?</p><h3 id="2-绾跨▼瀹夊叏闂浜х敓鐨勫師鍥"><a href="#2-绾跨▼瀹夊叏闂浜х敓鐨勫師鍥" class="headerlink" title="2. 绾跨▼瀹夊叏闂浜х敓鐨勫師鍥?"></a>2. 绾跨▼瀹夊叏闂浜х敓鐨勫師鍥?</h3><ol><li>**鍘熷瓙鎬?*锛氭搷浣滀笉鍙垎鍓诧紝瑕佷箞鍏ㄩ儴鎵ц锛岃涔堥兘涓嶆墽琛?2. **鍙鎬?*锛氫竴涓嚎绋嬪鍏变韩鍙橀噺鐨勪慨鏀癸紝鍏朵粬绾跨▼鑳藉绔嬪嵆鐪嬪埌</li><li>**鏈夊簭鎬?*锛氱▼搴忔墽琛岀殑椤哄簭鎸夌収浠ｇ爜鐨勫厛鍚庨『搴忔墽琛?</li></ol><h2 id="閿佹満鍒"><a href="#閿佹満鍒" class="headerlink" title="閿佹満鍒?"></a>閿佹満鍒?</h2><h3 id="1-synchronized-鍏抽敭瀛"><a href="#1-synchronized-鍏抽敭瀛" class="headerlink" title="1. synchronized 鍏抽敭瀛?"></a>1. synchronized 鍏抽敭瀛?</h3><p><strong>浣跨敤鏂瑰紡</strong>锛?&#96;&#96;&#96;java<br>&#x2F;&#x2F; 瀹炰緥鏂规硶<br>public synchronized void method() {<br>    &#x2F;&#x2F; 鍚屾浠ｇ爜<br>}</p><p>&#x2F;&#x2F; 闈欐€佹柟娉?public static synchronized void staticMethod() {<br>    &#x2F;&#x2F; 鍚屾浠ｇ爜<br>}</p><p>&#x2F;&#x2F; 浠ｇ爜鍧?public void blockMethod() {<br>    synchronized(this) {<br>        &#x2F;&#x2F; 鍚屾浠ｇ爜<br>    }<br>}</p><figure class="highlight csharp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br></pre></td><td class="code"><pre><code class="hljs csharp"><br>**鐗圭偣**锛?- 鑷姩鍔犻攣銆侀噴鏀鹃攣<br>- 鍙噸鍏ラ攣<br>- 闈炲叕骞抽攣<br><br><span class="hljs-meta">### 2. ReentrantLock</span><br><br>**浣跨敤鏂瑰紡**锛?```java<br>ReentrantLock <span class="hljs-keyword">lock</span> = <span class="hljs-keyword">new</span> ReentrantLock();<br><br><span class="hljs-keyword">try</span> &#123;<br>    <span class="hljs-keyword">lock</span>.<span class="hljs-keyword">lock</span>();<br>    <span class="hljs-comment">// 鍚屾浠ｇ爜</span><br>&#125; <span class="hljs-keyword">finally</span> &#123;<br>    <span class="hljs-keyword">lock</span>.unlock();<br>&#125;<br></code></pre></td></tr></table></figure><p><strong>鐗圭偣</strong>锛?- 鎵嬪姩鍔犻攣銆侀噴鏀鹃攣</p><ul><li>鍙腑鏂攣</li><li>鍏钩閿?闈炲叕骞抽攣</li><li>鏀寔鏉′欢鍙橀噺</li></ul><h3 id="3-ReadWriteLock"><a href="#3-ReadWriteLock" class="headerlink" title="3. ReadWriteLock"></a>3. ReadWriteLock</h3><p><strong>浣跨敤鏂瑰紡</strong>锛?&#96;&#96;&#96;java<br>ReadWriteLock rwLock &#x3D; new ReentrantReadWriteLock();<br>Lock readLock &#x3D; rwLock.readLock();<br>Lock writeLock &#x3D; rwLock.writeLock();</p><p>&#x2F;&#x2F; 璇婚攣<br>readLock.lock();<br>try {<br>    &#x2F;&#x2F; 璇绘搷浣?} finally {<br>    readLock.unlock();<br>}</p><p>&#x2F;&#x2F; 鍐欓攣<br>writeLock.lock();<br>try {<br>    &#x2F;&#x2F; 鍐欐搷浣?} finally {<br>    writeLock.unlock();<br>}</p><figure class="highlight axapta"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><code class="hljs axapta"><br><span class="hljs-meta">## 骞跺彂宸ュ叿绫?</span><br><span class="hljs-meta">### 1. CountDownLatch</span><br><br>**鐢ㄩ€?*锛氳涓€涓垨澶氫釜绾跨▼绛夊緟鍏朵粬绾跨▼瀹屾垚鎿嶄綔銆?<br>```java<br>CountDownLatch latch = <span class="hljs-keyword">new</span> CountDownLatch(<span class="hljs-number">3</span>);<br><br><span class="hljs-comment">// 鍚姩3涓嚎绋?for (int i = 0; i &lt; 3; i++) &#123;</span><br>    <span class="hljs-keyword">new</span> Thread(() -&gt; &#123;<br>        <span class="hljs-keyword">try</span> &#123;<br>            <span class="hljs-comment">// 鎵ц浠诲姟</span><br>        &#125; <span class="hljs-keyword">finally</span> &#123;<br>            latch.countDown();<br>        &#125;<br>    &#125;).start();<br>&#125;<br><br><span class="hljs-comment">// 绛夊緟鎵€鏈夌嚎绋嬪畬鎴?latch.await();</span><br></code></pre></td></tr></table></figure><h3 id="2-CyclicBarrier"><a href="#2-CyclicBarrier" class="headerlink" title="2. CyclicBarrier"></a>2. CyclicBarrier</h3><p>**鐢ㄩ€?*锛氳涓€缁勭嚎绋嬪埌杈句竴涓睆闅滄椂琚樆濉烇紝鐩村埌鏈€鍚庝竴涓嚎绋嬪埌杈惧睆闅滄椂锛屽睆闅滄墠浼氬紑闂ㄣ€?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">CyclicBarrier</span> <span class="hljs-variable">barrier</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">CyclicBarrier</span>(<span class="hljs-number">3</span>, () -&gt; &#123;<br>    System.out.println(<span class="hljs-string">&quot;鎵€鏈夌嚎绋嬪埌杈惧睆闅?);</span><br><span class="hljs-string">&#125;);</span><br><span class="hljs-string"></span><br><span class="hljs-string">for (int i = 0; i &lt; 3; i++) &#123;</span><br><span class="hljs-string">    new Thread(() -&gt; &#123;</span><br><span class="hljs-string">        try &#123;</span><br><span class="hljs-string">            // 鎵ц浠诲姟</span><br><span class="hljs-string">            barrier.await();</span><br><span class="hljs-string">        &#125; catch (Exception e) &#123;</span><br><span class="hljs-string">            e.printStackTrace();</span><br><span class="hljs-string">        &#125;</span><br><span class="hljs-string">    &#125;).start();</span><br><span class="hljs-string">&#125;</span><br></code></pre></td></tr></table></figure><h3 id="3-Semaphore"><a href="#3-Semaphore" class="headerlink" title="3. Semaphore"></a>3. Semaphore</h3><p>**鐢ㄩ€?*锛氭帶鍒跺悓鏃惰闂壒瀹氳祫婧愮殑绾跨▼鏁伴噺銆?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">Semaphore</span> <span class="hljs-variable">semaphore</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Semaphore</span>(<span class="hljs-number">3</span>); <span class="hljs-comment">// 鍏佽3涓嚎绋嬪悓鏃惰闂?</span><br><span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; <span class="hljs-number">10</span>; i++) &#123;<br>    <span class="hljs-keyword">new</span> <span class="hljs-title class_">Thread</span>(() -&gt; &#123;<br>        <span class="hljs-keyword">try</span> &#123;<br>            semaphore.acquire();<br>            <span class="hljs-comment">// 璁块棶璧勬簮</span><br>        &#125; <span class="hljs-keyword">catch</span> (InterruptedException e) &#123;<br>            e.printStackTrace();<br>        &#125; <span class="hljs-keyword">finally</span> &#123;<br>            semaphore.release();<br>        &#125;<br>    &#125;).start();<br>&#125;<br></code></pre></td></tr></table></figure><h2 id="甯歌闈㈣瘯棰"><a href="#甯歌闈㈣瘯棰" class="headerlink" title="甯歌闈㈣瘯棰?"></a>甯歌闈㈣瘯棰?</h2><h3 id="Q1-volatile-鍏抽敭瀛楃殑浣滅敤锛"><a href="#Q1-volatile-鍏抽敭瀛楃殑浣滅敤锛" class="headerlink" title="Q1: volatile 鍏抽敭瀛楃殑浣滅敤锛?"></a>Q1: volatile 鍏抽敭瀛楃殑浣滅敤锛?</h3><p><strong>绛旀</strong>锛?1. **淇濊瘉鍙鎬?*锛氫竴涓嚎绋嬩慨鏀?volatile 鍙橀噺锛屽叾浠栫嚎绋嬬珛鍗冲彲瑙?2. **绂佹鎸囦护閲嶆帓搴?*锛氶€氳繃鍐呭瓨灞忛殰绂佹鐗瑰畾绫诲瀷鐨勫鐞嗗櫒閲嶆帓搴?3. **涓嶄繚璇佸師瀛愭€?*锛氫笉鑳芥浛浠?synchronized</p><h3 id="Q2-synchronized-鍜-ReentrantLock-鐨勫尯鍒紵"><a href="#Q2-synchronized-鍜-ReentrantLock-鐨勫尯鍒紵" class="headerlink" title="Q2: synchronized 鍜?ReentrantLock 鐨勫尯鍒紵"></a>Q2: synchronized 鍜?ReentrantLock 鐨勫尯鍒紵</h3><p><strong>绛旀</strong>锛?| 鐗规€?| synchronized | ReentrantLock |<br>|——|————-|—————|<br>| 瀹炵幇鏂瑰紡 | JVM 灞傞潰 | API 灞傞潰 |<br>| 閿侀噴鏀?| 鑷姩閲婃斁 | 鎵嬪姩閲婃斁 |<br>| 鍙腑鏂€?| 涓嶅彲涓柇 | 鍙腑鏂?|<br>| 鍏钩鎬?| 闈炲叕骞抽攣 | 鍙€夋嫨鍏钩&#x2F;闈炲叕骞?|<br>| 鏉′欢鍙橀噺 | 鍗曚釜鏉′欢 | 澶氫釜鏉′欢 |</p><h3 id="Q3-浠€涔堟槸姝婚攣锛熷浣曢伩鍏嶏紵"><a href="#Q3-浠€涔堟槸姝婚攣锛熷浣曢伩鍏嶏紵" class="headerlink" title="Q3: 浠€涔堟槸姝婚攣锛熷浣曢伩鍏嶏紵"></a>Q3: 浠€涔堟槸姝婚攣锛熷浣曢伩鍏嶏紵</h3><p><strong>绛旀</strong>锛?<strong>姝婚攣鏉′欢</strong>锛?1. 浜掓枼鏉′欢<br>2. 璇锋眰涓庝繚鎸佹潯浠?3. 涓嶅墺澶烘潯浠?4. 寰幆绛夊緟鏉′欢</p><p><strong>閬垮厤姝婚攣</strong>锛?1. 鐮村潖寰幆绛夊緟鏉′欢锛氭寜鍥哄畾椤哄簭鑾峰彇閿?2. 璁剧疆閿佽秴鏃舵椂闂?3. 浣跨敤姝婚攣妫€娴嬫満鍒?</p><h3 id="Q4-ThreadLocal-鐨勫師鐞嗗拰浣跨敤鍦烘櫙锛"><a href="#Q4-ThreadLocal-鐨勫師鐞嗗拰浣跨敤鍦烘櫙锛" class="headerlink" title="Q4: ThreadLocal 鐨勫師鐞嗗拰浣跨敤鍦烘櫙锛?"></a>Q4: ThreadLocal 鐨勫師鐞嗗拰浣跨敤鍦烘櫙锛?</h3><p><strong>绛旀</strong>锛?<strong>鍘熺悊</strong>锛?- 姣忎釜绾跨▼閮芥湁鑷繁鐙珛鐨?ThreadLocalMap</p><ul><li>ThreadLocalMap 浠?ThreadLocal 涓?key锛屽€间负 value</li></ul><p><strong>浣跨敤鍦烘櫙</strong>锛?1. 鏁版嵁搴撹繛鎺ョ鐞?2. Session 绠＄悊<br>3. 绾跨▼涓婁笅鏂囦俊鎭紶閫?<br><strong>娉ㄦ剰浜嬮」</strong>锛?- 浣跨敤瀹屾瘯鍚庤璋冪敤 remove() 鏂规硶锛岄伩鍏嶅唴瀛樻硠婕?</p><h3 id="Q5-浠€涔堟槸-CAS锛熸湁浠€涔堥棶棰橈紵"><a href="#Q5-浠€涔堟槸-CAS锛熸湁浠€涔堥棶棰橈紵" class="headerlink" title="Q5: 浠€涔堟槸 CAS锛熸湁浠€涔堥棶棰橈紵"></a>Q5: 浠€涔堟槸 CAS锛熸湁浠€涔堥棶棰橈紵</h3><p><strong>绛旀</strong>锛?**CAS (Compare And Swap)**锛?- 姣旇緝骞朵氦鎹紝鏄箰瑙傞攣鐨勫疄鐜?- 閫氳繃 CPU 鎸囦护瀹炵幇鍘熷瓙鎿嶄綔</p><p><strong>闂</strong>锛?1. <strong>ABA 闂</strong>锛氳В鍐虫柟娉曪細鐗堟湰鍙锋垨 AtomicStampedReference<br>2. **寰幆鏃堕棿闀垮紑閿€澶?*锛氳В鍐虫柟娉曪細闄愬埗閲嶈瘯娆℃暟<br>3. **鍙兘淇濊瘉涓€涓叡浜彉閲忕殑鍘熷瓙鎬?*锛氳В鍐虫柟娉曪細浣跨敤 AtomicReference</p><h2 id="鎬ц兘浼樺寲寤鸿"><a href="#鎬ц兘浼樺寲寤鸿" class="headerlink" title="鎬ц兘浼樺寲寤鸿"></a>鎬ц兘浼樺寲寤鸿</h2><ol><li><strong>鍑忓皯閿佺殑绮掑害</strong>锛氱缉灏忛攣鐨勮寖鍥?2. **浣跨敤璇诲啓閿?*锛氳澶氬啓灏戠殑鍦烘櫙</li><li>**閬垮厤閿佸祵濂?*锛氶槻姝㈡閿?4. <strong>浣跨敤骞跺彂闆嗗悎</strong>锛氬 ConcurrentHashMap</li><li>**鍚堢悊浣跨敤绾跨▼姹?*锛氶伩鍏嶉绻佸垱寤虹嚎绋?<blockquote><p>“骞跺彂缂栫▼鐨勬牳蹇冩槸鎺у埗绾跨▼闂寸殑鍗忎綔锛岃€屼笉鏄畝鍗曞湴鍔犻攣銆?</p></blockquote></li></ol>]]></content>
-    
-    
-    
-  </entry>
-  
-  
-  
-  <entry>
-    <title></title>
-    <link href="/posts/Java%20%E5%9F%BA%E7%A1%80%20-%20%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5/"/>
-    <url>/posts/Java%20%E5%9F%BA%E7%A1%80%20-%20%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5/</url>
-    
-    <content type="html"><![CDATA[<hr><p>title: Java 鍩虹 - 绾跨▼姹犲師鐞嗕笌瀹炶返<br>date: 2024-01-15 10:00:00<br>categories:<br>  技术文章<br>tags:</p><ul><li>Java鍩虹</li><li>绾跨▼姹?—</li></ul><h2 id="浠€涔堟槸绾跨▼姹"><a href="#浠€涔堟槸绾跨▼姹" class="headerlink" title="浠€涔堟槸绾跨▼姹?"></a>浠€涔堟槸绾跨▼姹?</h2><p>绾跨▼姹犳槸涓€绉嶅熀浜庢睜鍖栨€濇兂绠＄悊绾跨▼鐨勫伐鍏凤紝瀹冨皢绾跨▼缁熶竴绠＄悊鍜屽鐢紝閬垮厤棰戠箒鍒涘缓鍜岄攢姣佺嚎绋嬪甫鏉ョ殑鎬ц兘寮€閿€銆?</p><h2 id="绾跨▼姹犵殑浼樺娍"><a href="#绾跨▼姹犵殑浼樺娍" class="headerlink" title="绾跨▼姹犵殑浼樺娍"></a>绾跨▼姹犵殑浼樺娍</h2><ol><li>**闄嶄綆璧勬簮娑堣€?*锛氶€氳繃澶嶇敤宸插瓨鍦ㄧ殑绾跨▼锛屽噺灏戠嚎绋嬪垱寤哄拰閿€姣佺殑寮€閿€</li><li><strong>鎻愰珮鍝嶅簲閫熷害</strong>锛氫换鍔″埌杈炬椂鏃犻渶绛夊緟绾跨▼鍒涘缓鍗冲彲绔嬪嵆鎵ц</li><li><strong>渚夸簬绠＄悊</strong>锛氱粺涓€绠＄悊绾跨▼鐨勫垱寤恒€侀攢姣佸拰鐩戞帶</li></ol><h2 id="ThreadPoolExecutor-鏍稿績鍙傛暟"><a href="#ThreadPoolExecutor-鏍稿績鍙傛暟" class="headerlink" title="ThreadPoolExecutor 鏍稿績鍙傛暟"></a>ThreadPoolExecutor 鏍稿績鍙傛暟</h2><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-title function_">ThreadPoolExecutor</span><span class="hljs-params">(</span><br><span class="hljs-params">    <span class="hljs-type">int</span> corePoolSize,        // 鏍稿績绾跨▼鏁?    <span class="hljs-type">int</span> maximumPoolSize,     // 鏈€澶х嚎绋嬫暟</span><br><span class="hljs-params">    <span class="hljs-type">long</span> keepAliveTime,      // 绌洪棽绾跨▼瀛樻椿鏃堕棿</span><br><span class="hljs-params">    TimeUnit unit,           // 鏃堕棿鍗曚綅</span><br><span class="hljs-params">    BlockingQueue&lt;Runnable&gt; workQueue,  // 浠诲姟闃熷垪</span><br><span class="hljs-params">    ThreadFactory threadFactory,         // 绾跨▼宸ュ巶</span><br><span class="hljs-params">    RejectedExecutionHandler handler     // 鎷掔粷绛栫暐</span><br><span class="hljs-params">)</span><br></code></pre></td></tr></table></figure><h2 id="甯哥敤绾跨▼姹犵被鍨"><a href="#甯哥敤绾跨▼姹犵被鍨" class="headerlink" title="甯哥敤绾跨▼姹犵被鍨?"></a>甯哥敤绾跨▼姹犵被鍨?</h2><h3 id="FixedThreadPool"><a href="#FixedThreadPool" class="headerlink" title="FixedThreadPool"></a>FixedThreadPool</h3><p>鍥哄畾澶у皬鐨勭嚎绋嬫睜锛屾牳蹇冪嚎绋嬫暟绛変簬鏈€澶х嚎绋嬫暟锛?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">ExecutorService</span> <span class="hljs-variable">fixedThreadPool</span> <span class="hljs-operator">=</span> Executors.newFixedThreadPool(<span class="hljs-number">5</span>);<br></code></pre></td></tr></table></figure><h3 id="CachedThreadPool"><a href="#CachedThreadPool" class="headerlink" title="CachedThreadPool"></a>CachedThreadPool</h3><p>鍙紦瀛樼殑绾跨▼姹狅紝鏍规嵁闇€姹傝嚜鍔ㄨ皟鏁寸嚎绋嬫暟閲忥細</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">ExecutorService</span> <span class="hljs-variable">cachedThreadPool</span> <span class="hljs-operator">=</span> Executors.newCachedThreadPool();<br></code></pre></td></tr></table></figure><h3 id="SingleThreadExecutor"><a href="#SingleThreadExecutor" class="headerlink" title="SingleThreadExecutor"></a>SingleThreadExecutor</h3><p>鍗曠嚎绋嬫墽琛屽櫒锛屼繚璇佷换鍔℃寜椤哄簭鎵ц锛?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">ExecutorService</span> <span class="hljs-variable">singleThreadExecutor</span> <span class="hljs-operator">=</span> Executors.newSingleThreadExecutor();<br></code></pre></td></tr></table></figure><h2 id="绾跨▼姹犱娇鐢ㄥ缓璁"><a href="#绾跨▼姹犱娇鐢ㄥ缓璁" class="headerlink" title="绾跨▼姹犱娇鐢ㄥ缓璁?"></a>绾跨▼姹犱娇鐢ㄥ缓璁?</h2><ol><li><strong>鍚堢悊璁剧疆鏍稿績鍙傛暟</strong>锛氭牴鎹笟鍔″満鏅拰纭欢閰嶇疆璋冩暣绾跨▼姹犲ぇ灏?2. <strong>閫夋嫨鍚堥€傜殑浠诲姟闃熷垪</strong>锛氭牴鎹换鍔＄壒鎬ч€夋嫨 ArrayBlockingQueue 鎴?LinkedBlockingQueue</li><li><strong>璁剧疆鎷掔粷绛栫暐</strong>锛氶伩鍏嶄换鍔¤繃澶氬鑷寸郴缁熷穿婧?4. **鐩戞帶绾跨▼姹犵姸鎬?*锛氬畾鏈熸鏌ョ嚎绋嬫睜杩愯鐘舵€侊紝鍙婃椂鍙戠幇闂</li></ol><h2 id="鎬荤粨"><a href="#鎬荤粨" class="headerlink" title="鎬荤粨"></a>鎬荤粨</h2><p>绾跨▼姹犳槸 Java 骞跺彂缂栫▼涓潪甯搁噸瑕佺殑宸ュ叿锛屽悎鐞嗕娇鐢ㄧ嚎绋嬫睜鍙互鏄捐憲鎻愬崌绯荤粺鎬ц兘鍜岀ǔ瀹氭€с€傚湪瀹為檯寮€鍙戜腑锛屽缓璁娇鐢?<code>ThreadPoolExecutor</code> 鑰岄潪 <code>Executors</code> 宸ュ巶鏂规硶锛屼互渚挎洿濂藉湴鎺у埗绾跨▼姹犺涓恒€?</p>]]></content>
-    
-    
-    
-  </entry>
-  
-  
-  
-  <entry>
-    <title></title>
-    <link href="/posts/Java%E5%9F%BA%E7%A1%80-%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5/"/>
-    <url>/posts/Java%E5%9F%BA%E7%A1%80-%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5/</url>
-    
-    <content type="html"><![CDATA[<hr><p>title: Java鍩虹-绾跨▼姹犲師鐞嗕笌瀹炶返<br>date: 2024-01-15 10:00:00<br>categories:<br>  技术文章<br>tags:</p><ul><li>Java鍩虹</li><li>绾跨▼姹?—</li></ul><h2 id="浠€涔堟槸绾跨▼姹"><a href="#浠€涔堟槸绾跨▼姹" class="headerlink" title="浠€涔堟槸绾跨▼姹?"></a>浠€涔堟槸绾跨▼姹?</h2><p>绾跨▼姹犳槸涓€绉嶅熀浜庢睜鍖栨€濇兂绠＄悊绾跨▼鐨勫伐鍏凤紝瀹冨皢绾跨▼缁熶竴绠＄悊鍜屽鐢紝閬垮厤棰戠箒鍒涘缓鍜岄攢姣佺嚎绋嬪甫鏉ョ殑鎬ц兘寮€閿€銆?</p><h2 id="绾跨▼姹犵殑浼樺娍"><a href="#绾跨▼姹犵殑浼樺娍" class="headerlink" title="绾跨▼姹犵殑浼樺娍"></a>绾跨▼姹犵殑浼樺娍</h2><ol><li>**闄嶄綆璧勬簮娑堣€?*锛氶€氳繃澶嶇敤宸插瓨鍦ㄧ殑绾跨▼锛屽噺灏戠嚎绋嬪垱寤哄拰閿€姣佺殑寮€閿€</li><li><strong>鎻愰珮鍝嶅簲閫熷害</strong>锛氫换鍔″埌杈炬椂鏃犻渶绛夊緟绾跨▼鍒涘缓鍗冲彲绔嬪嵆鎵ц</li><li><strong>渚夸簬绠＄悊</strong>锛氱粺涓€绠＄悊绾跨▼鐨勫垱寤恒€侀攢姣佸拰鐩戞帶</li></ol><h2 id="ThreadPoolExecutor-鏍稿績鍙傛暟"><a href="#ThreadPoolExecutor-鏍稿績鍙傛暟" class="headerlink" title="ThreadPoolExecutor 鏍稿績鍙傛暟"></a>ThreadPoolExecutor 鏍稿績鍙傛暟</h2><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-title function_">ThreadPoolExecutor</span><span class="hljs-params">(</span><br><span class="hljs-params">    <span class="hljs-type">int</span> corePoolSize,        // 鏍稿績绾跨▼鏁?    <span class="hljs-type">int</span> maximumPoolSize,     // 鏈€澶х嚎绋嬫暟</span><br><span class="hljs-params">    <span class="hljs-type">long</span> keepAliveTime,      // 绌洪棽绾跨▼瀛樻椿鏃堕棿</span><br><span class="hljs-params">    TimeUnit unit,           // 鏃堕棿鍗曚綅</span><br><span class="hljs-params">    BlockingQueue&lt;Runnable&gt; workQueue,  // 浠诲姟闃熷垪</span><br><span class="hljs-params">    ThreadFactory threadFactory,         // 绾跨▼宸ュ巶</span><br><span class="hljs-params">    RejectedExecutionHandler handler     // 鎷掔粷绛栫暐</span><br><span class="hljs-params">)</span><br></code></pre></td></tr></table></figure><h2 id="甯哥敤绾跨▼姹犵被鍨"><a href="#甯哥敤绾跨▼姹犵被鍨" class="headerlink" title="甯哥敤绾跨▼姹犵被鍨?"></a>甯哥敤绾跨▼姹犵被鍨?</h2><h3 id="FixedThreadPool"><a href="#FixedThreadPool" class="headerlink" title="FixedThreadPool"></a>FixedThreadPool</h3><p>鍥哄畾澶у皬鐨勭嚎绋嬫睜锛屾牳蹇冪嚎绋嬫暟绛変簬鏈€澶х嚎绋嬫暟锛?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">ExecutorService</span> <span class="hljs-variable">fixedThreadPool</span> <span class="hljs-operator">=</span> Executors.newFixedThreadPool(<span class="hljs-number">5</span>);<br></code></pre></td></tr></table></figure><h3 id="CachedThreadPool"><a href="#CachedThreadPool" class="headerlink" title="CachedThreadPool"></a>CachedThreadPool</h3><p>鍙紦瀛樼殑绾跨▼姹狅紝鏍规嵁闇€姹傝嚜鍔ㄨ皟鏁寸嚎绋嬫暟閲忥細</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">ExecutorService</span> <span class="hljs-variable">cachedThreadPool</span> <span class="hljs-operator">=</span> Executors.newCachedThreadPool();<br></code></pre></td></tr></table></figure><h3 id="SingleThreadExecutor"><a href="#SingleThreadExecutor" class="headerlink" title="SingleThreadExecutor"></a>SingleThreadExecutor</h3><p>鍗曠嚎绋嬫墽琛屽櫒锛屼繚璇佷换鍔℃寜椤哄簭鎵ц锛?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">ExecutorService</span> <span class="hljs-variable">singleThreadExecutor</span> <span class="hljs-operator">=</span> Executors.newSingleThreadExecutor();<br></code></pre></td></tr></table></figure><h2 id="绾跨▼姹犱娇鐢ㄥ缓璁"><a href="#绾跨▼姹犱娇鐢ㄥ缓璁" class="headerlink" title="绾跨▼姹犱娇鐢ㄥ缓璁?"></a>绾跨▼姹犱娇鐢ㄥ缓璁?</h2><ol><li><strong>鍚堢悊璁剧疆鏍稿績鍙傛暟</strong>锛氭牴鎹笟鍔″満鏅拰纭欢閰嶇疆璋冩暣绾跨▼姹犲ぇ灏?2. <strong>閫夋嫨鍚堥€傜殑浠诲姟闃熷垪</strong>锛氭牴鎹换鍔＄壒鎬ч€夋嫨 ArrayBlockingQueue 鎴?LinkedBlockingQueue</li><li><strong>璁剧疆鎷掔粷绛栫暐</strong>锛氶伩鍏嶄换鍔¤繃澶氬鑷寸郴缁熷穿婧?4. **鐩戞帶绾跨▼姹犵姸鎬?*锛氬畾鏈熸鏌ョ嚎绋嬫睜杩愯鐘舵€侊紝鍙婃椂鍙戠幇闂</li></ol><h2 id="鎬荤粨"><a href="#鎬荤粨" class="headerlink" title="鎬荤粨"></a>鎬荤粨</h2><p>绾跨▼姹犳槸 Java 骞跺彂缂栫▼涓潪甯搁噸瑕佺殑宸ュ叿锛屽悎鐞嗕娇鐢ㄧ嚎绋嬫睜鍙互鏄捐憲鎻愬崌绯荤粺鎬ц兘鍜岀ǔ瀹氭€с€傚湪瀹為檯寮€鍙戜腑锛屽缓璁娇鐢?<code>ThreadPoolExecutor</code> 鑰岄潪 <code>Executors</code> 宸ュ巶鏂规硶锛屼互渚挎洿濂藉湴鎺у埗绾跨▼姹犺涓恒€</p>]]></content>
-    
-    
-    
-  </entry>
-  
-  
-  
-  <entry>
-    <title>读书札记 -《百年孤独》</title>
-    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E7%99%BE%E5%B9%B4%E5%AD%A4%E7%8B%AC/"/>
-    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E7%99%BE%E5%B9%B4%E5%AD%A4%E7%8B%AC/</url>
-    
-    <content type="html"><![CDATA[<h1 id="《百年孤独》读后感"><a href="#《百年孤独》读后感" class="headerlink" title="《百年孤独》读后感"></a>《百年孤独》读后感</h1><p>《百年孤独》是哥伦比亚作家加西亚·马尔克斯的代表作，也是拉丁美洲魔幻现实主义文学的巅峰之作。</p><h2 id="主要内容"><a href="#主要内容" class="headerlink" title="主要内容"></a>主要内容</h2><p>小说讲述了布恩迪亚家族七代人的传奇故事，以及加勒比海沿岸小镇马孔多的百年兴衰。家族中的成员不断重复着相似的名字和命运——奥雷里亚诺上校发动了32场战争，蕾梅黛丝天使般升天，何塞·阿尔卡蒂奥被绑在树上直至死去。</p><h2 id="经典语录"><a href="#经典语录" class="headerlink" title="经典语录"></a>经典语录</h2><blockquote><p>“多年以后，面对行刑队，奥雷里亚诺·布恩迪亚上校将会回想起父亲带他去见识冰块的那个遥远的下午。”</p></blockquote><p>这句话被誉为文学史上最伟大的开头之一。</p><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这本书让我深刻体会到命运的轮回与孤独的本质。布恩迪亚家族的每个人都以自己的方式对抗孤独，却又最终被孤独所吞噬。马尔克斯用魔幻现实主义的手法，将现实与幻想融为一体，创造出一个独特而深邃的世界。</p><p>孤独不是一种状态，而是一种宿命。每个人都在寻找逃避孤独的方法，却不知真正的救赎在于学会与孤独共处。</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="内容简介"><a href="#内容简介" class="headerlink" title="内容简介"></a>内容简介</h2><p>《人类简史》是尤瓦尔·赫拉利的代表作，讲述了人类从认知革命到科技革命的发展历程。</p><h2 id="核心观点"><a href="#核心观点" class="headerlink" title="核心观点"></a>核心观点</h2><h3 id="1-认知革命"><a href="#1-认知革命" class="headerlink" title="1. 认知革命"></a>1. 认知革命</h3><p>大约7万年前，智人获得了虚构故事的能力，这是人类发展的关键转折点。</p><h3 id="2-农业革命"><a href="#2-农业革命" class="headerlink" title="2. 农业革命"></a>2. 农业革命</h3><p>作者认为农业革命是人类历史上最大的骗局，人们从采集狩猎转向农业，生活反而变得更加艰辛。</p><h3 id="3-科学革命"><a href="#3-科学革命" class="headerlink" title="3. 科学革命"></a>3. 科学革命</h3><p>科学革命带来了现代科学方法，推动了人类社会的飞速发展。</p><h2 id="深刻见解"><a href="#深刻见解" class="headerlink" title="深刻见解"></a>深刻见解</h2><ul><li><strong>金钱是一种集体想象</strong>：货币的价值来源于人们的共同信念。</li><li><strong>国家是一种虚构故事</strong>：民族、国家等概念都是人类共同想象的产物。</li></ul><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这本书让我思考：</p><ul><li>人类的未来走向何方</li><li>科技发展对人类的影响</li><li>什么是真正的进步</li></ul>]]></content>
     
     
     <categories>
@@ -74,6 +22,8 @@
       
       <tag>读书札记</tag>
       
+      <tag>人类简史</tag>
+      
     </tags>
     
   </entry>
@@ -81,11 +31,11 @@
   
   
   <entry>
-    <title>读书札记 -《战争与和平》</title>
-    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E6%88%98%E4%BA%89%E4%B8%8E%E5%92%8C%E5%B9%B3/"/>
-    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E6%88%98%E4%BA%89%E4%B8%8E%E5%92%8C%E5%B9%B3/</url>
+    <title>读书札记 - 《代码整洁之道》读后感</title>
+    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0%20-%E3%80%8A%E4%BB%A3%E7%A0%81%E6%95%B4%E6%B4%81%E4%B9%8B%E9%81%93%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/"/>
+    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0%20-%E3%80%8A%E4%BB%A3%E7%A0%81%E6%95%B4%E6%B4%81%E4%B9%8B%E9%81%93%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/</url>
     
-    <content type="html"><![CDATA[<h1 id="《战争与和平》读后感"><a href="#《战争与和平》读后感" class="headerlink" title="《战争与和平》读后感"></a>《战争与和平》读后感</h1><p>《战争与和平》是俄国作家列夫·托尔斯泰的史诗级长篇小说，被誉为世界文学史上最伟大的作品之一。</p><h2 id="主要内容"><a href="#主要内容" class="headerlink" title="主要内容"></a>主要内容</h2><p>小说以1812年俄法战争为背景，围绕着娜塔莎、皮埃尔、安德来四大家族的兴衰变迁展开。战争与和平交替，个人的命运与历史的洪流交织在一起。</p><h2 id="人物分析"><a href="#人物分析" class="headerlink" title="人物分析"></a>人物分析</h2><ul><li><strong>皮埃尔</strong>：从迷茫的贵族青年成长为精神的探索者</li><li><strong>安德来</strong>：在荣誉与死亡中寻找生命的意义</li><li><strong>娜塔莎</strong>：生命的化身，代表着活力与爱</li></ul><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>托尔斯泰通过对战争的描写，反思了人类历史与个人命运的关系。小说中的人物不是英雄主义的符号，而是有血有肉的真实存在。他们在战争的洗礼中成长，在和平的岁月中寻找自我。</p><p>生命是短暂的，但精神可以永恒。我们每个人的生活都是一场与自己的战争，战胜恐惧、战胜偏见、战胜惰性，才能获得真正的自由。</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="内容简介"><a href="#内容简介" class="headerlink" title="内容简介"></a>内容简介</h2><p>《代码整洁之道》是罗伯特·C·马丁的经典著作，讲述了如何写出干净、可维护的代码。</p><h2 id="核心原则"><a href="#核心原则" class="headerlink" title="核心原则"></a>核心原则</h2><h3 id="1-单一职责原则"><a href="#1-单一职责原则" class="headerlink" title="1. 单一职责原则"></a>1. 单一职责原则</h3><p>每个函数、每个类应该只做一件事。</p><h3 id="2-代码可读性"><a href="#2-代码可读性" class="headerlink" title="2. 代码可读性"></a>2. 代码可读性</h3><p>代码应该易于阅读，变量和函数命名应该清晰。</p><h3 id="3-避免重复"><a href="#3-避免重复" class="headerlink" title="3. 避免重复"></a>3. 避免重复</h3><p>DRY（Don’t Repeat Yourself）原则：不要重复代码。</p><h2 id="实践建议"><a href="#实践建议" class="headerlink" title="实践建议"></a>实践建议</h2><ol><li><strong>保持函数短小</strong>：函数应该只做一件事，并且做得好。</li><li><strong>使用描述性命名</strong>：变量、函数、类的名字应该表达其用途。</li><li><strong>保持代码整洁</strong>：定期重构，保持代码的整洁。</li></ol><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这本书让我懂得：</p><ul><li>写代码不仅仅是为了让计算机理解，更是为了让其他人理解</li><li>良好的代码风格可以提高团队效率</li><li>持续改进是成为优秀程序员的关键</li></ul>]]></content>
     
     
     <categories>
@@ -99,30 +49,7 @@
       
       <tag>读书札记</tag>
       
-    </tags>
-    
-  </entry>
-  
-  
-  
-  <entry>
-    <title>读书札记 -《追风筝的人》</title>
-    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E8%BF%BD%E9%A3%8E%E7%AD%9D%E7%9A%84%E4%BA%BA/"/>
-    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E8%BF%BD%E9%A3%8E%E7%AD%9D%E7%9A%84%E4%BA%BA/</url>
-    
-    <content type="html"><![CDATA[<h1 id="《追风筝的人》读后感"><a href="#《追风筝的人》读后感" class="headerlink" title="《追风筝的人》读后感"></a>《追风筝的人》读后感</h1><p>《追风筝的人》是美籍阿富汗作家卡勒德·胡赛尼的处女作，一部关于友谊、背叛与救赎的感人故事。</p><h2 id="主要内容"><a href="#主要内容" class="headerlink" title="主要内容"></a>主要内容</h2><p>故事发生在阿富汗喀布尔，讲述了两个阿富汗少年阿米尔和哈桑之间的故事。哈桑是阿米尔家仆人的儿子，却有着非凡的勇敢和忠诚。在一次风筝比赛中，哈桑为阿米尔追风筝时遭受了欺凌，而阿米尔因为懦弱没有挺身而出。这成为他一生都无法释怀的愧疚。</p><h2 id="经典语录"><a href="#经典语录" class="headerlink" title="经典语录"></a>经典语录</h2><blockquote><p>“为你，千千万万遍。”</p></blockquote><p>这句话贯穿全书，是哈桑对阿米尔最真挚的承诺，也是阿米尔对哈桑儿子索拉博的救赎誓言。</p><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>每个人心中都有一个风筝，它可能是友情、爱情、亲情，也可能是正直、善良、诚实。追风筝的人可以是哈桑那样为你付出一切的朋友，也可以是阿米尔那样用一生去弥补过错的人。</p><p>读完这本书，我明白了：真正的救赎不是逃避，而是勇敢面对；不是遗忘，而是记住并改正。生活中有些错可以弥补，有些遗憾却永远无法挽回，所以我们更应该珍惜当下，勇敢地守护身边的人。</p>]]></content>
-    
-    
-    <categories>
-      
-      <category>读书札记</category>
-      
-    </categories>
-    
-    
-    <tags>
-      
-      <tag>读书札记</tag>
+      <tag>代码整洁之道</tag>
       
     </tags>
     
@@ -131,40 +58,11 @@
   
   
   <entry>
-    <title>读书札记 | 认知与成长</title>
+    <title>读书札记 - 《认知与成长》</title>
     <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E8%AE%A4%E7%9F%A5%E4%B8%8E%E6%88%90%E9%95%BF/"/>
     <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E8%AE%A4%E7%9F%A5%E4%B8%8E%E6%88%90%E9%95%BF/</url>
     
-    <content type="html"><![CDATA[<p>记录书籍笔记、思维提升、个人反思、生活感悟。</p>]]></content>
-    
-    
-    <categories>
-      
-      <category>读书札记</category>
-      
-    </categories>
-    
-    
-    <tags>
-      
-      <tag>读书</tag>
-      
-      <tag>思考</tag>
-      
-      <tag>随笔</tag>
-      
-    </tags>
-    
-  </entry>
-  
-  
-  
-  <entry>
-    <title>读书札记 -《活着》</title>
-    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E6%B4%BB%E7%9D%80/"/>
-    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E6%B4%BB%E7%9D%80/</url>
-    
-    <content type="html"><![CDATA[<h1 id="《活着》读后感"><a href="#《活着》读后感" class="headerlink" title="《活着》读后感"></a>《活着》读后感</h1><p>《活着》是中国当代作家余华的代表作，讲述了农民福贵悲惨的一生，是一部关于生命意义的深刻思考。</p><h2 id="主要内容"><a href="#主要内容" class="headerlink" title="主要内容"></a>主要内容</h2><p>福贵从阔少爷变成穷光蛋，又被国民党抓去当壮丁，死里逃生后回到家乡。本以为可以安稳度日，却陆续失去了儿子、女儿、妻子、女婿、外孙……最后只剩下福贵和一头老牛相依为命。</p><h2 id="人物命运"><a href="#人物命运" class="headerlink" title="人物命运"></a>人物命运</h2><ul><li>福贵的父亲：因为福贵赌博输光家产，气愤而死</li><li>福贵的母亲：在他被抓走期间病逝</li><li>儿子有庆：为县长夫人献血被抽干而死</li><li>女儿凤霞：难产而死</li><li>妻子家珍：软骨病去世</li><li>女婿二喜：工地事故被水泥板压死</li><li>外孙苦根：吃豆子撑死</li></ul><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>余华用冰冷的笔调讲述了一个令人心碎的故事。福贵亲手埋葬了所有亲人，却依然倔强地活着。这让我思考：活着的意义是什么？</p><p>不是为了功成名就，不是为了荣华富贵，而是简单地为了活着本身。生命中有些痛苦我们无法逃避，有些失去我们必须承受，但只要还活着，就应该好好活下去。活着本身就是一种勇气，就是对生命最好的尊重。</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="内容简介"><a href="#内容简介" class="headerlink" title="内容简介"></a>内容简介</h2><p>《认知与成长》是一本关于个人成长和认知提升的书籍，探讨了如何通过学习和思考来提升自己。</p><h2 id="核心观点"><a href="#核心观点" class="headerlink" title="核心观点"></a>核心观点</h2><h3 id="1-成长型思维"><a href="#1-成长型思维" class="headerlink" title="1. 成长型思维"></a>1. 成长型思维</h3><p>拥有成长型思维的人相信能力可以通过努力来提升。</p><h3 id="2-刻意练习"><a href="#2-刻意练习" class="headerlink" title="2. 刻意练习"></a>2. 刻意练习</h3><p>通过有目的的练习来提升技能，而不是简单地重复。</p><h3 id="3-终身学习"><a href="#3-终身学习" class="headerlink" title="3. 终身学习"></a>3. 终身学习</h3><p>在这个快速变化的时代，终身学习已经成为一种必要。</p><h2 id="实践方法"><a href="#实践方法" class="headerlink" title="实践方法"></a>实践方法</h2><ol><li><strong>设定明确的目标</strong></li><li><strong>寻求反馈</strong></li><li><strong>反思与总结</strong></li><li><strong>保持好奇心</strong></li></ol><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这本书让我懂得：</p><ul><li>成长是一个持续的过程</li><li>失败是成功的一部分</li><li>保持开放的心态</li></ul>]]></content>
     
     
     <categories>
@@ -178,6 +76,8 @@
       
       <tag>读书札记</tag>
       
+      <tag>认知</tag>
+      
     </tags>
     
   </entry>
@@ -185,11 +85,11 @@
   
   
   <entry>
-    <title>读书札记 -《1984》</title>
+    <title>读书札记 - 《1984》</title>
     <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-1984/"/>
     <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-1984/</url>
     
-    <content type="html"><![CDATA[<h1 id="《1984》读后感"><a href="#《1984》读后感" class="headerlink" title="《1984》读后感"></a>《1984》读后感</h1><p>《1984》是英国作家乔治·奥威尔的反乌托邦小说，被誉为20世纪最具影响力的政治寓言。</p><h2 id="主要内容"><a href="#主要内容" class="headerlink" title="主要内容"></a>主要内容</h2><p>小说描述了极权主义社会的恐怖面貌。在”大洋国”中，老大哥无处不在，无时无刻不在监视着每一个人。温斯顿·史密斯是”真理部”的一名党员，负责篡改历史文献，却逐渐对党的绝对权威产生了怀疑。</p><h2 id="核心概念"><a href="#核心概念" class="headerlink" title="核心概念"></a>核心概念</h2><ul><li><strong>老大哥</strong>：无处不在的领袖象征</li><li><strong>双重思想</strong>：同时拥有两种相互矛盾的信念</li><li><strong>新话</strong>：通过减少词汇来限制思想</li><li><strong>2+2&#x3D;5</strong>：指鹿为马的象征</li></ul><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>《1984》让我不寒而栗。奥威尔在1948年写这部小说时，就已经预言了极权主义的危害。历史被随意篡改，真理成为权力的附庸，人民成为没有思想的工具。</p><blockquote><p>“战争即和平，自由即奴役，无知即力量。”</p></blockquote><p>这句口号揭示了极权主义的荒谬逻辑。读完这本书，我更加珍惜现在的自由生活，也更加警惕权力的滥用。思想自由是人类最后的堡垒，我们必须坚决守护。</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="内容简介"><a href="#内容简介" class="headerlink" title="内容简介"></a>内容简介</h2><p>《1984》是乔治·奥威尔的经典反乌托邦小说，描绘了一个极权主义统治下的恐怖世界。</p><h2 id="极权主义特征"><a href="#极权主义特征" class="headerlink" title="极权主义特征"></a>极权主义特征</h2><h3 id="1-思想控制"><a href="#1-思想控制" class="headerlink" title="1. 思想控制"></a>1. 思想控制</h3><p>党通过各种手段控制人们的思想，包括新闻媒体、教育和宣传。</p><h3 id="2-双重思想"><a href="#2-双重思想" class="headerlink" title="2. 双重思想"></a>2. 双重思想</h3><p>人们被要求同时接受两种相互矛盾的观念，这种思想状态被称为”双重思想”。</p><h3 id="3-老大哥"><a href="#3-老大哥" class="headerlink" title="3. 老大哥"></a>3. 老大哥</h3><p>“老大哥在看着你”成为了极权监视的象征。</p><h2 id="关键概念"><a href="#关键概念" class="headerlink" title="关键概念"></a>关键概念</h2><ul><li><strong>真理部</strong>：负责篡改历史</li><li><strong>友爱部</strong>：负责酷刑和洗脑</li><li><strong>新语</strong>：简化语言，限制思想</li></ul><h2 id="现实意义"><a href="#现实意义" class="headerlink" title="现实意义"></a>现实意义</h2><p>这部小说提醒我们：</p><ul><li>警惕权力的滥用</li><li>保护言论自由</li><li>保持独立思考</li></ul><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这本书让我深刻认识到：</p><ul><li>自由的珍贵</li><li>思想独立的重要性</li><li>对权力保持警惕</li></ul>]]></content>
     
     
     <categories>
@@ -203,30 +103,7 @@
       
       <tag>读书札记</tag>
       
-    </tags>
-    
-  </entry>
-  
-  
-  
-  <entry>
-    <title>读书札记 -《小王子》</title>
-    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E5%B0%8F%E7%8E%8B%E5%AD%90/"/>
-    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E5%B0%8F%E7%8E%8B%E5%AD%90/</url>
-    
-    <content type="html"><![CDATA[<h1 id="《小王子》读后感"><a href="#《小王子》读后感" class="headerlink" title="《小王子》读后感"></a>《小王子》读后感</h1><p>《小王子》是法国作家安托万·德·圣-埃克苏佩里的儿童文学短篇小说，被誉为阅读量最大的法语文学经典。</p><h2 id="主要内容"><a href="#主要内容" class="headerlink" title="主要内容"></a>主要内容</h2><p>故事讲述了一位来自外星球的小王子从自己星球出发前往地球的过程中，所经历的各种历险。他遇到了国王、爱慕虚荣的人、酒鬼、商人、点灯人、地理学家，最后来到地球，与飞行员和狐狸相遇。</p><h2 id="经典语录"><a href="#经典语录" class="headerlink" title="经典语录"></a>经典语录</h2><blockquote><p>“人只有用心去看，才能看到真实。真正重要的东西，用眼睛是看不见的。”</p></blockquote><blockquote><p>“你为你的玫瑰花费的时间，使你的玫瑰变得如此重要。”</p></blockquote><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>《小王子》看似是一本童话书，实则是一本关于爱与责任的哲学著作。每个大人心中都曾经住着一个小孩子，只是随着时间的流逝，我们渐渐遗忘了。</p><p>小王子游历各个星球时遇到的那些人——国王、爱虚荣的人、酒鬼、商人、点灯人——都是成人世界各种荒诞的缩影。我们忙于追求权力、认可、麻木、金钱，却忘记了生命中真正重要的事情。</p><p>找回内心的童真，用心去感受这个世界，才能发现生活中真正的美好。</p>]]></content>
-    
-    
-    <categories>
-      
-      <category>读书札记</category>
-      
-    </categories>
-    
-    
-    <tags>
-      
-      <tag>读书札记</tag>
+      <tag>1984</tag>
       
     </tags>
     
@@ -235,36 +112,11 @@
   
   
   <entry>
-    <title>读书札记 -《傲慢与偏见》</title>
-    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E5%82%B2%E6%85%A2%E4%B8%8E%E5%81%8F%E8%A7%81/"/>
-    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E5%82%B2%E6%85%A2%E4%B8%8E%E5%81%8F%E8%A7%81/</url>
-    
-    <content type="html"><![CDATA[<h1 id="《傲慢与偏见》读后感"><a href="#《傲慢与偏见》读后感" class="headerlink" title="《傲慢与偏见》读后感"></a>《傲慢与偏见》读后感</h1><p>《傲慢与偏见》是英国作家简·奥斯汀的代表作，以其机智幽默的语言和深刻的人物刻画被誉为英国文学的经典。</p><h2 id="主要内容"><a href="#主要内容" class="headerlink" title="主要内容"></a>主要内容</h2><p>小说以英国乡绅班纳特家庭的婚恋故事为主线，讲述了伊丽莎白·班纳特与达西先生从相互误解到相知相爱的过程。达西的傲慢被伊丽莎白视为无礼，而伊丽莎白的偏见也让达西产生了误解。</p><h2 id="经典语录"><a href="#经典语录" class="headerlink" title="经典语录"></a>经典语录</h2><blockquote><p>“假装谦虚是再虚伪不过的；它们往往是信口开河，有时简直是拐弯抹角的自夸。”</p></blockquote><blockquote><p>“只考虑金钱的婚姻是荒谬的，但不考虑金钱的婚姻同样是愚蠢的。”</p></blockquote><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>奥斯汀以细腻的笔触描绘了19世纪英国乡绅阶层的生活，同时对当时的社会风气进行了讽刺。伊丽莎白是我最喜欢的文学女性形象之一——她聪慧、独立、有主见，不因金钱而妥协，不因地位而屈服。</p><p>爱情需要门当户对，但更需要两颗平等的心。傲慢与偏见是爱情路上的绊脚石，只有放下傲慢、消除偏见，才能看到对方真实的样子。</p>]]></content>
-    
-    
-    <categories>
-      
-      <category>读书札记</category>
-      
-    </categories>
-    
-    
-    <tags>
-      
-      <tag>读书札记</tag>
-      
-    </tags>
-    
-  </entry>
-  
-  
-  
-  <entry>
-    <title>读书札记 -《了不起的盖茨比》</title>
+    <title>读书札记 - 《了不起的盖茨比》</title>
     <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%9B%96%E8%8C%A8%E6%AF%94/"/>
     <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%9B%96%E8%8C%A8%E6%AF%94/</url>
     
-    <content type="html"><![CDATA[<h1 id="《了不起的盖茨比》读后感"><a href="#《了不起的盖茨比》读后感" class="headerlink" title="《了不起的盖茨比》读后感"></a>《了不起的盖茨比》读后感</h1><p>《了不起的盖茨比》是美国作家F·斯科特·菲茨杰拉德的代表作，被誉为美国文学的巅峰之作。</p><h2 id="主要内容"><a href="#主要内容" class="headerlink" title="主要内容"></a>主要内容</h2><p>小说以20世纪20年代的美国为背景，讲述了神秘的百万富翁杰·盖茨比对梦中情人黛西的执念。盖茨比出身贫寒，通过各种手段积累了巨额财富，只为重新赢得已嫁入豪门的旧情人黛西的芳心。</p><h2 id="经典语录"><a href="#经典语录" class="headerlink" title="经典语录"></a>经典语录</h2><blockquote><p>“于是我们继续奋力向前，逆水行舟，被不断地向后推，推入过去。”</p></blockquote><blockquote><p>“黛西说话时，她的语调让人觉得她说的是真心话——实际上，她说的并不是真心话。”</p></blockquote><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>菲茨杰拉德用华丽的语言描绘了”爵士时代”的美国梦，却揭示了梦想的虚无与幻灭。盖茨比一生追求的绿灯，其实只是一个永远无法触及的幻影。</p><p>美国梦的核心是人人可以通过努力获得成功，但菲茨杰拉德告诉我们：有些东西是金钱买不到的，有些阶级是无法跨越的。了不起的不是盖茨比，而是他明知不可为而为之的勇气，以及对纯真爱情的执着守护。</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="内容简介"><a href="#内容简介" class="headerlink" title="内容简介"></a>内容简介</h2><p>《了不起的盖茨比》是菲茨杰拉德的代表作，讲述了一个关于梦想、爱情与幻灭的故事。</p><h2 id="人物分析"><a href="#人物分析" class="headerlink" title="人物分析"></a>人物分析</h2><h3 id="杰伊·盖茨比"><a href="#杰伊·盖茨比" class="headerlink" title="杰伊·盖茨比"></a>杰伊·盖茨比</h3><p>一个充满梦想的年轻人，他通过努力成为富翁，只为赢得黛西的爱。</p><h3 id="黛西"><a href="#黛西" class="headerlink" title="黛西"></a>黛西</h3><p>美丽但自私的女性，她代表了盖茨比心中的理想与美好。</p><h3 id="尼克"><a href="#尼克" class="headerlink" title="尼克"></a>尼克</h3><p>故事的叙述者，他见证了盖茨比的梦想与破灭。</p><h2 id="主题探讨"><a href="#主题探讨" class="headerlink" title="主题探讨"></a>主题探讨</h2><h3 id="美国梦的破灭"><a href="#美国梦的破灭" class="headerlink" title="美国梦的破灭"></a>美国梦的破灭</h3><p>盖茨比的故事象征着美国梦的破灭。他虽然获得了财富，却无法得到真正的幸福。</p><h3 id="爱情与金钱"><a href="#爱情与金钱" class="headerlink" title="爱情与金钱"></a>爱情与金钱</h3><p>小说探讨了爱情与金钱的关系，以及金钱是否能买来幸福。</p><h2 id="经典台词"><a href="#经典台词" class="headerlink" title="经典台词"></a>经典台词</h2><blockquote><p>“我们奋力前行，小舟逆水而上，不断地被推回到过去。”</p></blockquote><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这部小说让我思考：</p><ul><li>什么是真正的幸福</li><li>梦想与现实的差距</li><li>人性的复杂</li></ul>]]></content>
     
     
     <categories>
@@ -278,6 +130,8 @@
       
       <tag>读书札记</tag>
       
+      <tag>了不起的盖茨比</tag>
+      
     </tags>
     
   </entry>
@@ -285,34 +139,173 @@
   
   
   <entry>
-    <title>鍒嗗竷寮?| 鍒嗗竷寮忛攣瀹炵幇鏂规</title>
-    <link href="/posts/%E5%88%86%E5%B8%83%E5%BC%8F-%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%A1%88/"/>
-    <url>/posts/%E5%88%86%E5%B8%83%E5%BC%8F-%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%A1%88/</url>
+    <title>读书札记 - 《傲慢与偏见》</title>
+    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E5%82%B2%E6%85%A2%E4%B8%8E%E5%81%8F%E8%A7%81/"/>
+    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E5%82%B2%E6%85%A2%E4%B8%8E%E5%81%8F%E8%A7%81/</url>
     
-    <content type="html"><![CDATA[<h2 id="鍒嗗竷寮忛攣姒傝堪"><a href="#鍒嗗竷寮忛攣姒傝堪" class="headerlink" title="鍒嗗竷寮忛攣姒傝堪"></a>鍒嗗竷寮忛攣姒傝堪</h2><p>鍒嗗竷寮忛攣鏄垎甯冨紡绯荤粺涓繚璇佹暟鎹竴鑷存€х殑鍏抽敭鎶€鏈紝鐢ㄤ簬鍗忚皟澶氫釜鑺傜偣瀵瑰叡浜祫婧愮殑璁块棶銆?</p><h2 id="Redis-瀹炵幇鏂规"><a href="#Redis-瀹炵幇鏂规" class="headerlink" title="Redis 瀹炵幇鏂规"></a>Redis 瀹炵幇鏂规</h2><h3 id="1-鍩虹瀹炵幇"><a href="#1-鍩虹瀹炵幇" class="headerlink" title="1. 鍩虹瀹炵幇"></a>1. 鍩虹瀹炵幇</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">RedisLock</span> &#123;<br>    <br>    <span class="hljs-keyword">private</span> StringRedisTemplate redisTemplate;<br>    <span class="hljs-keyword">private</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">final</span> <span class="hljs-type">String</span> <span class="hljs-variable">LOCK_PREFIX</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;lock:&quot;</span>;<br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-type">boolean</span> <span class="hljs-title function_">tryLock</span><span class="hljs-params">(String key, <span class="hljs-type">long</span> expireTime)</span> &#123;<br>        <span class="hljs-type">String</span> <span class="hljs-variable">lockKey</span> <span class="hljs-operator">=</span> LOCK_PREFIX + key;<br>        <span class="hljs-comment">// 浣跨敤 SETNX 鍛戒护</span><br>        <span class="hljs-type">Boolean</span> <span class="hljs-variable">success</span> <span class="hljs-operator">=</span> redisTemplate.opsForValue()<br>            .setIfAbsent(lockKey, <span class="hljs-string">&quot;locked&quot;</span>, expireTime, TimeUnit.MILLISECONDS);<br>        <span class="hljs-keyword">return</span> Boolean.TRUE.equals(success);<br>    &#125;<br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">unlock</span><span class="hljs-params">(String key)</span> &#123;<br>        <span class="hljs-type">String</span> <span class="hljs-variable">lockKey</span> <span class="hljs-operator">=</span> LOCK_PREFIX + key;<br>        redisTemplate.delete(lockKey);<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure><h3 id="2-甯﹁秴鏃剁殑閿"><a href="#2-甯﹁秴鏃剁殑閿" class="headerlink" title="2. 甯﹁秴鏃剁殑閿?"></a>2. 甯﹁秴鏃剁殑閿?</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-type">boolean</span> <span class="hljs-title function_">tryLockWithTimeout</span><span class="hljs-params">(String key, <span class="hljs-type">long</span> expireTime, <span class="hljs-type">long</span> waitTime)</span> &#123;<br>    <span class="hljs-type">long</span> <span class="hljs-variable">startTime</span> <span class="hljs-operator">=</span> System.currentTimeMillis();<br>    <span class="hljs-keyword">while</span> (System.currentTimeMillis() - startTime &lt; waitTime) &#123;<br>        <span class="hljs-keyword">if</span> (tryLock(key, expireTime)) &#123;<br>            <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;<br>        &#125;<br>        <span class="hljs-keyword">try</span> &#123;<br>            Thread.sleep(<span class="hljs-number">100</span>);<br>        &#125; <span class="hljs-keyword">catch</span> (InterruptedException e) &#123;<br>            Thread.currentThread().interrupt();<br>            <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;<br>        &#125;<br>    &#125;<br>    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;<br>&#125;<br></code></pre></td></tr></table></figure><h3 id="3-Redlock-绠楁硶"><a href="#3-Redlock-绠楁硶" class="headerlink" title="3. Redlock 绠楁硶"></a>3. Redlock 绠楁硶</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// Redlock 浼唬鐮?public class Redlock &#123;</span><br>    <span class="hljs-keyword">private</span> List&lt;JedisPool&gt; jedisPools;<br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-type">boolean</span> <span class="hljs-title function_">acquire</span><span class="hljs-params">(List&lt;String&gt; resources, <span class="hljs-type">long</span> ttl)</span> &#123;<br>        <span class="hljs-comment">// 1. 鍚戞墍鏈夎妭鐐瑰彂閫?SET 璇锋眰</span><br>        <span class="hljs-comment">// 2. 璁＄畻鎴愬姛鑺傜偣鏁?        // 3. 鍒ゆ柇鏄惁瓒呰繃鍗婃暟</span><br>        <span class="hljs-comment">// 4. 杩斿洖缁撴灉</span><br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure><h2 id="Zookeeper-瀹炵幇鏂规"><a href="#Zookeeper-瀹炵幇鏂规" class="headerlink" title="Zookeeper 瀹炵幇鏂规"></a>Zookeeper 瀹炵幇鏂规</h2><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">ZkLock</span> &#123;<br>    <br>    <span class="hljs-keyword">private</span> CuratorFramework client;<br>    <span class="hljs-keyword">private</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">final</span> <span class="hljs-type">String</span> <span class="hljs-variable">LOCK_PATH</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;/locks/&quot;</span>;<br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">acquire</span><span class="hljs-params">(String lockName)</span> <span class="hljs-keyword">throws</span> Exception &#123;<br>        <span class="hljs-type">String</span> <span class="hljs-variable">lockPath</span> <span class="hljs-operator">=</span> LOCK_PATH + lockName;<br>        <span class="hljs-comment">// 鍒涘缓涓存椂椤哄簭鑺傜偣</span><br>        <span class="hljs-type">String</span> <span class="hljs-variable">nodePath</span> <span class="hljs-operator">=</span> client.create()<br>            .creatingParentsIfNeeded()<br>            .withMode(CreateMode.EPHEMERAL_SEQUENTIAL)<br>            .forPath(lockPath + <span class="hljs-string">&quot;/lock-&quot;</span>);<br>        <br>        <span class="hljs-comment">// 鐩戝惉鍓嶄竴涓妭鐐?        // 绛夊緟鍓嶄竴涓妭鐐瑰垹闄?    &#125;</span><br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">release</span><span class="hljs-params">(String lockName)</span> <span class="hljs-keyword">throws</span> Exception &#123;<br>        <span class="hljs-comment">// 鍒犻櫎鑺傜偣</span><br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure><h2 id="鏂规瀵规瘮"><a href="#鏂规瀵规瘮" class="headerlink" title="鏂规瀵规瘮"></a>鏂规瀵规瘮</h2><table><thead><tr><th>鐗规€?</th><th>Redis</th><th>Zookeeper</th></tr></thead><tbody><tr><td>鎬ц兘</td><td>楂?</td><td>涓瓑</td></tr><tr><td>鍙潬鎬?</td><td>杈冮珮</td><td>楂?</td></tr><tr><td>瀹炵幇澶嶆潅搴?</td><td>绠€鍗?</td><td>澶嶆潅</td></tr><tr><td>閫傜敤鍦烘櫙</td><td>楂樺苟鍙?</td><td>寮轰竴鑷存€?</td></tr></tbody></table><h2 id="鎬荤粨"><a href="#鎬荤粨" class="headerlink" title="鎬荤粨"></a>鎬荤粨</h2><p>閫夋嫨鍒嗗竷寮忛攣鏂规闇€瑕佹牴鎹笟鍔″満鏅拰鎬ц兘瑕佹眰杩涜鏉冭　锛孯edis 閫傜敤浜庨珮骞跺彂鍦烘櫙锛孼ookeeper 閫傜敤浜庡己涓€鑷存€у満鏅€</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="内容简介"><a href="#内容简介" class="headerlink" title="内容简介"></a>内容简介</h2><p>《傲慢与偏见》是简·奥斯汀的代表作，讲述了伊丽莎白与达西之间的爱情故事。</p><h2 id="人物分析"><a href="#人物分析" class="headerlink" title="人物分析"></a>人物分析</h2><h3 id="伊丽莎白·贝内特"><a href="#伊丽莎白·贝内特" class="headerlink" title="伊丽莎白·贝内特"></a>伊丽莎白·贝内特</h3><p>聪明、独立、有主见的女性形象，她敢于追求真爱，不被世俗观念束缚。</p><h3 id="达西先生"><a href="#达西先生" class="headerlink" title="达西先生"></a>达西先生</h3><p>外表冷漠但内心善良的绅士，他的”傲慢”源于对社会虚伪的不屑。</p><h3 id="贝内特夫妇"><a href="#贝内特夫妇" class="headerlink" title="贝内特夫妇"></a>贝内特夫妇</h3><p>代表了两种不同的婚姻观念：一个追求财富，一个追求真爱。</p><h2 id="爱情与婚姻"><a href="#爱情与婚姻" class="headerlink" title="爱情与婚姻"></a>爱情与婚姻</h2><p>小说探讨了几种不同的婚姻模式：</p><ul><li>伊丽莎白与达西：基于真爱与尊重的婚姻</li><li>夏洛特与柯林斯：基于现实考虑的婚姻</li><li>莉迪亚与威克姆：基于激情与冲动的婚姻</li></ul><h2 id="社会批判"><a href="#社会批判" class="headerlink" title="社会批判"></a>社会批判</h2><p>简·奥斯汀通过幽默的笔触，批判了当时社会对金钱和地位的盲目追求。</p><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这部小说让我感受到：</p><ul><li>真爱的力量</li><li>独立思考的重要性</li><li>打破偏见的勇气</li></ul>]]></content>
     
     
     <categories>
       
-      <category>[object Object]</category>
-      
-      <category>鍒嗗竷寮?  - 鍒嗗竷寮忛攣</category>
-      
-      <category>Redis</category>
+      <category>读书札记</category>
       
     </categories>
     
+    
+    <tags>
+      
+      <tag>读书札记</tag>
+      
+      <tag>傲慢与偏见</tag>
+      
+    </tags>
     
   </entry>
   
   
   
   <entry>
-    <title>Java骞跺彂 | 鍘熷瓙鎿嶄綔涓嶤AS鍘熺悊</title>
-    <link href="/posts/Java%E5%B9%B6%E5%8F%91-%E5%8E%9F%E5%AD%90%E6%93%8D%E4%BD%9C%E4%B8%8ECAS%E5%8E%9F%E7%90%86/"/>
-    <url>/posts/Java%E5%B9%B6%E5%8F%91-%E5%8E%9F%E5%AD%90%E6%93%8D%E4%BD%9C%E4%B8%8ECAS%E5%8E%9F%E7%90%86/</url>
+    <title>读书札记 - 《小王子》</title>
+    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E5%B0%8F%E7%8E%8B%E5%AD%90/"/>
+    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E5%B0%8F%E7%8E%8B%E5%AD%90/</url>
     
-    <content type="html"><![CDATA[<h2 id="鍘熷瓙鎿嶄綔姒傝堪"><a href="#鍘熷瓙鎿嶄綔姒傝堪" class="headerlink" title="鍘熷瓙鎿嶄綔姒傝堪"></a>鍘熷瓙鎿嶄綔姒傝堪</h2><p>鍘熷瓙鎿嶄綔鏄寚涓嶅彲涓柇鐨勬搷浣滐紝瑕佷箞鍏ㄩ儴鎵ц鎴愬姛锛岃涔堝叏閮ㄤ笉鎵ц銆傚湪骞跺彂缂栫▼涓紝鍘熷瓙鎿嶄綔鏄繚璇佺嚎绋嬪畨鍏ㄧ殑鍩虹銆?</p><h2 id="CAS-鍘熺悊"><a href="#CAS-鍘熺悊" class="headerlink" title="CAS 鍘熺悊"></a>CAS 鍘熺悊</h2><h3 id="1-浠€涔堟槸-CAS"><a href="#1-浠€涔堟槸-CAS" class="headerlink" title="1. 浠€涔堟槸 CAS"></a>1. 浠€涔堟槸 CAS</h3><p>CAS锛圕ompare-And-Swap锛夋槸涓€绉嶄箰瑙傞攣鏈哄埗锛岄€氳繃纭欢鎸囦护瀹炵幇鍘熷瓙鎿嶄綔銆?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// CAS 鎿嶄綔鐨勪笁涓弬鏁?// 1. 鍐呭瓨浣嶇疆 (V)</span><br><span class="hljs-comment">// 2. 棰勬湡鍘熷€?(A)</span><br><span class="hljs-comment">// 3. 鏂板€?(B)</span><br><br><span class="hljs-comment">// 鎿嶄綔閫昏緫</span><br><span class="hljs-keyword">if</span> (V == A) &#123;<br>    V = B;<br>    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;<br>&#125; <span class="hljs-keyword">else</span> &#123;<br>    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;<br>&#125;<br></code></pre></td></tr></table></figure><h3 id="2-Java-涓殑-CAS-瀹炵幇"><a href="#2-Java-涓殑-CAS-瀹炵幇" class="headerlink" title="2. Java 涓殑 CAS 瀹炵幇"></a>2. Java 涓殑 CAS 瀹炵幇</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">import</span> java.util.concurrent.atomic.AtomicInteger;<br><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">CasExample</span> &#123;<br>    <span class="hljs-keyword">private</span> <span class="hljs-keyword">static</span> <span class="hljs-type">AtomicInteger</span> <span class="hljs-variable">counter</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">AtomicInteger</span>(<span class="hljs-number">0</span>);<br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">increment</span><span class="hljs-params">()</span> &#123;<br>        <span class="hljs-comment">// CAS 鎿嶄綔</span><br>        <span class="hljs-type">int</span> expect;<br>        <span class="hljs-type">int</span> update;<br>        <span class="hljs-keyword">do</span> &#123;<br>            expect = counter.get();<br>            update = expect + <span class="hljs-number">1</span>;<br>        &#125; <span class="hljs-keyword">while</span> (!counter.compareAndSet(expect, update));<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure><h3 id="3-ABA-闂"><a href="#3-ABA-闂" class="headerlink" title="3. ABA 闂"></a>3. ABA 闂</h3><p><strong>闂鎻忚堪</strong>锛氬綋涓€涓€间粠 A 鍙樹负 B锛屽啀鍙樺洖 A 鏃讹紝CAS 浼氳涓哄€兼病鏈夊彉鍖栥€?<br><strong>瑙ｅ喅鏂规</strong>锛?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">import</span> java.util.concurrent.atomic.AtomicStampedReference;<br><br><span class="hljs-comment">// 浣跨敤鐗堟湰鍙疯В鍐?ABA 闂</span><br>AtomicStampedReference&lt;String&gt; ref = <br>    <span class="hljs-keyword">new</span> <span class="hljs-title class_">AtomicStampedReference</span>&lt;&gt;(<span class="hljs-string">&quot;A&quot;</span>, <span class="hljs-number">1</span>);<br><br><span class="hljs-comment">// 鏇存柊鏃跺悓鏃舵鏌ョ増鏈彿</span><br><span class="hljs-type">int</span> <span class="hljs-variable">stamp</span> <span class="hljs-operator">=</span> ref.getStamp();<br><span class="hljs-type">boolean</span> <span class="hljs-variable">success</span> <span class="hljs-operator">=</span> ref.compareAndSet(<span class="hljs-string">&quot;A&quot;</span>, <span class="hljs-string">&quot;B&quot;</span>, stamp, stamp + <span class="hljs-number">1</span>);<br></code></pre></td></tr></table></figure><h2 id="鍘熷瓙绫诲簲鐢"><a href="#鍘熷瓙绫诲簲鐢" class="headerlink" title="鍘熷瓙绫诲簲鐢?"></a>鍘熷瓙绫诲簲鐢?</h2><h3 id="1-鍩烘湰绫诲瀷鍘熷瓙绫"><a href="#1-鍩烘湰绫诲瀷鍘熷瓙绫" class="headerlink" title="1. 鍩烘湰绫诲瀷鍘熷瓙绫?"></a>1. 鍩烘湰绫诲瀷鍘熷瓙绫?</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java">AtomicInteger<br>AtomicLong  <br>AtomicBoolean<br></code></pre></td></tr></table></figure><h3 id="2-鏁扮粍绫诲瀷鍘熷瓙绫"><a href="#2-鏁扮粍绫诲瀷鍘熷瓙绫" class="headerlink" title="2. 鏁扮粍绫诲瀷鍘熷瓙绫?"></a>2. 鏁扮粍绫诲瀷鍘熷瓙绫?</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java">AtomicIntegerArray<br>AtomicLongArray<br>AtomicReferenceArray<br></code></pre></td></tr></table></figure><h3 id="3-寮曠敤绫诲瀷鍘熷瓙绫"><a href="#3-寮曠敤绫诲瀷鍘熷瓙绫" class="headerlink" title="3. 寮曠敤绫诲瀷鍘熷瓙绫?"></a>3. 寮曠敤绫诲瀷鍘熷瓙绫?</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java">AtomicReference&lt;V&gt;<br>AtomicMarkableReference&lt;V&gt;<br>AtomicStampedReference&lt;V&gt;<br></code></pre></td></tr></table></figure><h2 id="CAS-鐨勪紭缂虹偣"><a href="#CAS-鐨勪紭缂虹偣" class="headerlink" title="CAS 鐨勪紭缂虹偣"></a>CAS 鐨勪紭缂虹偣</h2><p><strong>浼樼偣</strong>锛?- 鏃犻攣鎿嶄綔锛屾€ц兘楂?- 閬垮厤姝婚攣</p><p><strong>缂虹偣</strong>锛?- ABA 闂</p><ul><li>鑷棆娑堣€?CPU</li><li>鍙兘淇濊瘉鍗曚釜鍙橀噺鐨勫師瀛愭€?</li></ul><h2 id="鎬荤粨"><a href="#鎬荤粨" class="headerlink" title="鎬荤粨"></a>鎬荤粨</h2><p>CAS 鏄苟鍙戠紪绋嬩腑闈炲父閲嶈鐨勬妧鏈紝鐞嗚В鍏跺師鐞嗗浜庣紪鍐欓珮鏁堢殑骞跺彂浠ｇ爜鑷冲叧閲嶈銆</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="内容简介"><a href="#内容简介" class="headerlink" title="内容简介"></a>内容简介</h2><p>《小王子》是法国作家圣埃克苏佩里的经典童话，讲述了一个来自小行星的小王子与飞行员之间的故事。</p><h2 id="童话中的哲理"><a href="#童话中的哲理" class="headerlink" title="童话中的哲理"></a>童话中的哲理</h2><h3 id="1-爱的责任"><a href="#1-爱的责任" class="headerlink" title="1. 爱的责任"></a>1. 爱的责任</h3><p>“你在你的玫瑰花身上耗费的时间使得你的玫瑰花变得如此重要。”</p><p>这句话告诉我们，爱需要付出时间和精力，正是这些付出让爱变得珍贵。</p><h3 id="2-用心去看"><a href="#2-用心去看" class="headerlink" title="2. 用心去看"></a>2. 用心去看</h3><p>“真正重要的东西，用眼睛是看不见的。”</p><p>很多时候，我们需要用心去感受事物的本质，而不仅仅是用眼睛去看表面。</p><h3 id="3-友谊的真谛"><a href="#3-友谊的真谛" class="headerlink" title="3. 友谊的真谛"></a>3. 友谊的真谛</h3><p>小王子与狐狸的相遇让人感动。狐狸教会了小王子什么是真正的友谊。</p><h2 id="童真与成长"><a href="#童真与成长" class="headerlink" title="童真与成长"></a>童真与成长</h2><p>这部童话不仅适合孩子阅读，也适合成年人。它让我们重新审视自己的生活，找回那份纯真与美好。</p><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这本书让我思考：</p><ul><li>什么是真正重要的东西</li><li>如何珍惜身边的人和事</li><li>保持一颗童心的重要性</li></ul>]]></content>
+    
+    
+    <categories>
+      
+      <category>读书札记</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>读书札记</tag>
+      
+      <tag>小王子</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>读书札记 - 《活着》</title>
+    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E6%B4%BB%E7%9D%80/"/>
+    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E6%B4%BB%E7%9D%80/</url>
+    
+    <content type="html"><![CDATA[<h2 id="内容简介"><a href="#内容简介" class="headerlink" title="内容简介"></a>内容简介</h2><p>《活着》是余华的代表作，讲述了福贵一生的坎坷经历，展现了一个人在苦难中坚守生命的故事。</p><h2 id="故事梗概"><a href="#故事梗概" class="headerlink" title="故事梗概"></a>故事梗概</h2><p>福贵原本是一个富家少爷，因赌博输光家产，父亲被气死。随后经历了战争、饥荒、亲人离世等一系列打击，但他始终坚强地活着。</p><h2 id="生命的意义"><a href="#生命的意义" class="headerlink" title="生命的意义"></a>生命的意义</h2><p>小说通过福贵的故事探讨了生命的意义：</p><ul><li>活着本身就是生命的全部意义</li><li>即使面对无尽的苦难，也要坚强地活下去</li><li>亲情是支撑人们活下去的重要力量</li></ul><h2 id="经典片段"><a href="#经典片段" class="headerlink" title="经典片段"></a>经典片段</h2><p>福贵给老牛讲故事的场景令人感动。他把所有的情感都寄托在这头老牛身上，仿佛在与逝去的亲人对话。</p><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这部小说让我懂得：</p><ul><li>生命的坚韧与伟大</li><li>珍惜眼前的幸福</li><li>乐观面对生活中的困难</li></ul>]]></content>
+    
+    
+    <categories>
+      
+      <category>读书札记</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>读书札记</tag>
+      
+      <tag>活着</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>读书札记 - 《战争与和平》</title>
+    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E6%88%98%E4%BA%89%E4%B8%8E%E5%92%8C%E5%B9%B3/"/>
+    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E6%88%98%E4%BA%89%E4%B8%8E%E5%92%8C%E5%B9%B3/</url>
+    
+    <content type="html"><![CDATA[<h2 id="内容简介"><a href="#内容简介" class="headerlink" title="内容简介"></a>内容简介</h2><p>《战争与和平》是俄国作家托尔斯泰的代表作，以1812年拿破仑入侵俄国为背景，讲述了几个贵族家庭的命运变迁。</p><h2 id="历史与个人"><a href="#历史与个人" class="headerlink" title="历史与个人"></a>历史与个人</h2><p>托尔斯泰将宏大的历史叙事与个人命运紧密结合，展现了战争对普通人生活的巨大影响。</p><h2 id="人物群像"><a href="#人物群像" class="headerlink" title="人物群像"></a>人物群像</h2><p>小说塑造了众多生动的人物形象：</p><ul><li>安德烈·鲍尔康斯基：追求理想的贵族军官</li><li>皮埃尔·别祖霍夫：寻找人生意义的富家子弟</li><li>娜塔莎·罗斯托娃：热情纯真的少女</li></ul><h2 id="哲学思考"><a href="#哲学思考" class="headerlink" title="哲学思考"></a>哲学思考</h2><p>托尔斯泰在小说中融入了大量的哲学思考，探讨了历史的本质、自由意志与宿命等深刻问题。</p><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这部史诗般的作品让我感受到：</p><ul><li>个人在历史洪流中的渺小</li><li>和平的珍贵</li><li>爱情与友情的力量</li></ul>]]></content>
+    
+    
+    <categories>
+      
+      <category>读书札记</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>读书札记</tag>
+      
+      <tag>战争与和平</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>读书札记 - 《百年孤独》</title>
+    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E7%99%BE%E5%B9%B4%E5%AD%A4%E7%8B%AC/"/>
+    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E7%99%BE%E5%B9%B4%E5%AD%A4%E7%8B%AC/</url>
+    
+    <content type="html"><![CDATA[<h2 id="内容简介"><a href="#内容简介" class="headerlink" title="内容简介"></a>内容简介</h2><p>《百年孤独》是哥伦比亚作家加西亚·马尔克斯的代表作，讲述了布恩迪亚家族七代人的故事，展现了拉丁美洲一个世纪的风云变幻。</p><h2 id="魔幻现实主义"><a href="#魔幻现实主义" class="headerlink" title="魔幻现实主义"></a>魔幻现实主义</h2><p>马尔克斯将现实与魔幻完美融合，创造了一个神奇的马孔多镇。小说中的超自然元素与现实生活交织在一起，让读者感受到一种独特的阅读体验。</p><h2 id="家族轮回"><a href="#家族轮回" class="headerlink" title="家族轮回"></a>家族轮回</h2><p>布恩迪亚家族的七代人都有着相似的命运，仿佛陷入了一个无尽的轮回。这种宿命感贯穿整部小说，让人感叹命运的无常。</p><h2 id="经典片段"><a href="#经典片段" class="headerlink" title="经典片段"></a>经典片段</h2><p>奥雷里亚诺上校制作小金鱼的情节令人印象深刻。他不断地制作、熔化、再制作，仿佛在重复着一种无意义的仪式。</p><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这部小说让我思考：</p><ul><li>孤独是人类永恒的主题</li><li>历史总是在重复上演</li><li>时间的流逝与生命的意义</li></ul>]]></content>
+    
+    
+    <categories>
+      
+      <category>读书札记</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>读书札记</tag>
+      
+      <tag>百年孤独</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>读书札记 - 《追风筝的人》</title>
+    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E8%BF%BD%E9%A3%8E%E7%AD%9D%E7%9A%84%E4%BA%BA/"/>
+    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E8%BF%BD%E9%A3%8E%E7%AD%9D%E7%9A%84%E4%BA%BA/</url>
+    
+    <content type="html"><![CDATA[<h2 id="内容简介"><a href="#内容简介" class="headerlink" title="内容简介"></a>内容简介</h2><p>《追风筝的人》是美籍阿富汗作家卡勒德·胡赛尼的第一部小说，讲述了一个关于友情、背叛与救赎的动人故事。</p><h2 id="核心主题"><a href="#核心主题" class="headerlink" title="核心主题"></a>核心主题</h2><h3 id="1-友情与背叛"><a href="#1-友情与背叛" class="headerlink" title="1. 友情与背叛"></a>1. 友情与背叛</h3><p>阿米尔与哈桑之间的友情是小说的核心。哈桑对阿米尔的忠诚令人动容，但阿米尔却在关键时刻选择了背叛。</p><h3 id="2-救赎之路"><a href="#2-救赎之路" class="headerlink" title="2. 救赎之路"></a>2. 救赎之路</h3><p>小说后半部分讲述了阿米尔的救赎之旅，他回到阿富汗，冒着生命危险去营救哈桑的儿子。</p><h2 id="经典台词"><a href="#经典台词" class="headerlink" title="经典台词"></a>经典台词</h2><blockquote><p>“为你，千千万万遍。”</p></blockquote><p>这句话是哈桑对阿米尔忠诚的写照，也是整部小说的灵魂。</p><h2 id="读后感"><a href="#读后感" class="headerlink" title="读后感"></a>读后感</h2><p>这部小说让我深刻体会到：</p><ul><li>真正的友情是无私的</li><li>每个人都有可能犯错，但重要的是有勇气去弥补</li><li>人性的复杂与美好</li></ul>]]></content>
+    
+    
+    <categories>
+      
+      <category>读书札记</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>读书札记</tag>
+      
+      <tag>追风筝的人</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>线上问题排查 | 高并发场景下的性能优化实战</title>
+    <link href="/posts/%E7%BA%BF%E4%B8%8A%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5-%E9%AB%98%E5%B9%B6%E5%8F%91%E5%9C%BA%E6%99%AF%E4%B8%8B%E7%9A%84%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E5%AE%9E%E6%88%98/"/>
+    <url>/posts/%E7%BA%BF%E4%B8%8A%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5-%E9%AB%98%E5%B9%B6%E5%8F%91%E5%9C%BA%E6%99%AF%E4%B8%8B%E7%9A%84%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96%E5%AE%9E%E6%88%98/</url>
+    
+    <content type="html"><![CDATA[<h2 id="性能问题排查流程"><a href="#性能问题排查流程" class="headerlink" title="性能问题排查流程"></a>性能问题排查流程</h2><h3 id="1-定位问题"><a href="#1-定位问题" class="headerlink" title="1. 定位问题"></a>1. 定位问题</h3><p>使用监控工具定位瓶颈：</p><ul><li><strong>CPU 分析</strong>：使用 <code>top</code>、<code>jstack</code></li><li><strong>内存分析</strong>：使用 <code>jmap</code>、<code>jhat</code></li><li><strong>网络分析</strong>：使用 <code>tcpdump</code>、<code>Wireshark</code></li></ul><h3 id="2-分析原因"><a href="#2-分析原因" class="headerlink" title="2. 分析原因"></a>2. 分析原因</h3><p>常见性能问题：</p><ul><li><strong>锁竞争</strong>：使用 <code>jstack</code> 查看线程状态</li><li><strong>内存泄漏</strong>：分析堆转储文件</li><li><strong>慢查询</strong>：使用数据库慢查询日志</li></ul><h3 id="3-优化方案"><a href="#3-优化方案" class="headerlink" title="3. 优化方案"></a>3. 优化方案</h3><h4 id="代码层面"><a href="#代码层面" class="headerlink" title="代码层面"></a>代码层面</h4><ul><li>减少锁持有时间</li><li>使用无锁数据结构</li><li>避免重复计算</li></ul><h4 id="架构层面"><a href="#架构层面" class="headerlink" title="架构层面"></a>架构层面</h4><ul><li>添加缓存层</li><li>读写分离</li><li>水平扩展</li></ul><h3 id="4-验证效果"><a href="#4-验证效果" class="headerlink" title="4. 验证效果"></a>4. 验证效果</h3><p>使用压测工具验证优化效果：</p><ul><li><strong>JMeter</strong>：功能强大的压测工具</li><li><strong>wrk</strong>：轻量级 HTTP 压测工具</li></ul><h2 id="实战案例"><a href="#实战案例" class="headerlink" title="实战案例"></a>实战案例</h2><p><strong>问题</strong>：接口响应时间超过 500ms</p><p><strong>排查</strong>：</p><ol><li>使用 <code>jstack</code> 发现大量线程阻塞在数据库连接池</li><li>数据库慢查询日志显示某 SQL 执行时间超过 2 秒</li></ol><p><strong>优化</strong>：</p><ol><li>为查询字段添加索引</li><li>增加数据库连接池大小</li><li>添加 Redis 缓存</li></ol><p><strong>结果</strong>：响应时间降至 50ms 以内</p>]]></content>
     
     
     <categories>
@@ -324,11 +317,11 @@
     
     <tags>
       
-      <tag>Java骞跺彂</tag>
+      <tag>性能优化</tag>
       
-      <tag>CAS</tag>
+      <tag>问题排查</tag>
       
-      <tag>Atomic</tag>
+      <tag>高并发</tag>
       
     </tags>
     
@@ -337,11 +330,156 @@
   
   
   <entry>
-    <title>JVM | 鍨冨溇鏀堕泦鍣ㄨ瑙ｄ笌閫夊瀷鎸囧崡</title>
-    <link href="/posts/JVM-%E5%9E%83%E5%9C%BE%E6%94%B6%E9%9B%86%E5%99%A8%E8%AF%A6%E8%A7%A3%E4%B8%8E%E9%80%89%E5%9E%8B%E6%8C%87%E5%8D%97/"/>
-    <url>/posts/JVM-%E5%9E%83%E5%9C%BE%E6%94%B6%E9%9B%86%E5%99%A8%E8%AF%A6%E8%A7%A3%E4%B8%8E%E9%80%89%E5%9E%8B%E6%8C%87%E5%8D%97/</url>
+    <title>并发编程与线程安全详解</title>
+    <link href="/posts/%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E4%B8%8E%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8%E8%AF%A6%E8%A7%A3/"/>
+    <url>/posts/%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E4%B8%8E%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8%E8%AF%A6%E8%A7%A3/</url>
     
-    <content type="html"><![CDATA[<h2 id="鍨冨溇鏀堕泦鍣ㄦ杩"><a href="#鍨冨溇鏀堕泦鍣ㄦ杩" class="headerlink" title="鍨冨溇鏀堕泦鍣ㄦ杩?"></a>鍨冨溇鏀堕泦鍣ㄦ杩?</h2><p>鍨冨溇鏀堕泦鍣ㄦ槸 JVM 涓礋璐ｈ嚜鍔ㄥ唴瀛樼鐞嗙殑鏍稿績缁勪欢锛岃礋璐ｅ洖鏀朵笉鍐嶄娇鐢ㄧ殑瀵硅薄鎵€鍗犵敤鐨勫唴瀛樸€?</p><h2 id="甯歌鍨冨溇鏀堕泦鍣"><a href="#甯歌鍨冨溇鏀堕泦鍣" class="headerlink" title="甯歌鍨冨溇鏀堕泦鍣?"></a>甯歌鍨冨溇鏀堕泦鍣?</h2><h3 id="1-Serial-鏀堕泦鍣"><a href="#1-Serial-鏀堕泦鍣" class="headerlink" title="1. Serial 鏀堕泦鍣?"></a>1. Serial 鏀堕泦鍣?</h3><p><strong>鐗圭偣</strong>锛氬崟绾跨▼鏀堕泦锛岄€傜敤浜庡崟鏍?CPU 鐜銆?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 浣跨敤鏂瑰紡</span><br><span class="hljs-comment">// JVM 鍙傛暟: -XX:+UseSerialGC</span><br></code></pre></td></tr></table></figure><p><strong>閫傜敤鍦烘櫙</strong>锛氬鎴风搴旂敤銆佸皬鍨嬫湇鍔°€?</p><h3 id="2-Parallel-鏀堕泦鍣"><a href="#2-Parallel-鏀堕泦鍣" class="headerlink" title="2. Parallel 鏀堕泦鍣?"></a>2. Parallel 鏀堕泦鍣?</h3><p><strong>鐗圭偣</strong>锛氬绾跨▼骞惰鏀堕泦锛屾敞閲嶅悶鍚愰噺銆?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 浣跨敤鏂瑰紡</span><br><span class="hljs-comment">// JVM 鍙傛暟: -XX:+UseParallelGC</span><br></code></pre></td></tr></table></figure><p><strong>閫傜敤鍦烘櫙</strong>锛氬悗鍙拌繍绠椼€佹壒閲忓鐞嗕换鍔°€?</p><h3 id="3-CMS-鏀堕泦鍣"><a href="#3-CMS-鏀堕泦鍣" class="headerlink" title="3. CMS 鏀堕泦鍣?"></a>3. CMS 鏀堕泦鍣?</h3><p><strong>鐗圭偣</strong>锛氬苟鍙戞敹闆嗭紝娉ㄩ噸浣庡欢杩熴€?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 浣跨敤鏂瑰紡</span><br><span class="hljs-comment">// JVM 鍙傛暟: -XX:+UseConcMarkSweepGC</span><br></code></pre></td></tr></table></figure><p><strong>澶勭悊娴佺▼</strong>锛?1. <strong>鍒濆鏍囪</strong>锛圫top The World锛?2. <strong>骞跺彂鏍囪</strong><br>3. <strong>閲嶆柊鏍囪</strong>锛圫top The World锛?4. <strong>骞跺彂娓呴櫎</strong></p><h3 id="4-G1-鏀堕泦鍣"><a href="#4-G1-鏀堕泦鍣" class="headerlink" title="4. G1 鏀堕泦鍣?"></a>4. G1 鏀堕泦鍣?</h3><p><strong>鐗圭偣</strong>锛氬垎鍖烘敹闆嗭紝鍏奸【鍚炲悙閲忓拰寤惰繜銆?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 浣跨敤鏂瑰紡</span><br><span class="hljs-comment">// JVM 鍙傛暟: -XX:+UseG1GC</span><br></code></pre></td></tr></table></figure><p><strong>鏍稿績姒傚康</strong>锛?- <strong>Region</strong>锛氬皢鍫嗗垝鍒嗕负澶氫釜澶у皬鐩哥瓑鐨勫尯鍩?- <strong>Remembered Set</strong>锛氳褰曡法 Region 寮曠敤</p><ul><li><strong>Humongous Object</strong>锛氬ぇ瀵硅薄澶勭悊</li></ul><h3 id="5-ZGC-鏀堕泦鍣"><a href="#5-ZGC-鏀堕泦鍣" class="headerlink" title="5. ZGC 鏀堕泦鍣?"></a>5. ZGC 鏀堕泦鍣?</h3><p><strong>鐗圭偣</strong>锛氳秴浣庡欢杩燂紝鍋滈】鏃堕棿涓嶈秴杩?10ms銆?</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 浣跨敤鏂瑰紡</span><br><span class="hljs-comment">// JVM 鍙傛暟: -XX:+UseZGC</span><br></code></pre></td></tr></table></figure><p><strong>閫傜敤鍦烘櫙</strong>锛氬ぇ鍐呭瓨銆佷綆寤惰繜瑕佹眰鐨勬湇鍔°€?</p><h2 id="鏀堕泦鍣ㄩ€夊瀷寤鸿"><a href="#鏀堕泦鍣ㄩ€夊瀷寤鸿" class="headerlink" title="鏀堕泦鍣ㄩ€夊瀷寤鸿"></a>鏀堕泦鍣ㄩ€夊瀷寤鸿</h2><table><thead><tr><th>鍦烘櫙</th><th>鎺ㄨ崘鏀堕泦鍣?</th></tr></thead><tbody><tr><td>灏忓瀷搴旂敤</td><td>Serial</td></tr><tr><td>鍚炲悙閲忎紭鍏?</td><td>Parallel</td></tr><tr><td>浣庡欢杩熻姹?</td><td>CMS &#x2F; G1</td></tr><tr><td>瓒呭ぇ鍐呭瓨</td><td>ZGC</td></tr></tbody></table><h2 id="璋冧紭绛栫暐"><a href="#璋冧紭绛栫暐" class="headerlink" title="璋冧紭绛栫暐"></a>璋冧紭绛栫暐</h2><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 甯哥敤 JVM 鍙傛暟</span><br><span class="hljs-comment">// 鍫嗗唴瀛樿缃?-Xms4g -Xmx4g</span><br><br><span class="hljs-comment">// 鏂扮敓浠ｈ缃?-Xmn2g</span><br><br><span class="hljs-comment">// 瀛樻椿鍖烘瘮渚?-XX:SurvivorRatio=8</span><br><br><span class="hljs-comment">// 寮€鍚?G1</span><br>-XX:+UseG1GC<br>-XX:MaxGCPauseMillis=<span class="hljs-number">200</span><br></code></pre></td></tr></table></figure><h2 id="鎬荤粨"><a href="#鎬荤粨" class="headerlink" title="鎬荤粨"></a>鎬荤粨</h2><p>閫夋嫨鍚堥€傜殑鍨冨溇鏀堕泦鍣ㄩ渶瑕佺患鍚堣€冭檻搴旂敤鍦烘櫙銆佺‖浠堕厤缃拰鎬ц兘瑕佹眰锛岄€氳繃鐩戞帶鍜岃皟浼樻壘鍒版渶浣虫柟妗堛€</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="并发编程概述"><a href="#并发编程概述" class="headerlink" title="并发编程概述"></a>并发编程概述</h2><p>并发编程是指多个线程同时执行，提高系统吞吐量和响应速度。</p><h2 id="线程安全问题"><a href="#线程安全问题" class="headerlink" title="线程安全问题"></a>线程安全问题</h2><h3 id="1-竞态条件"><a href="#1-竞态条件" class="headerlink" title="1. 竞态条件"></a>1. 竞态条件</h3><p>多个线程同时访问共享资源，导致数据不一致。</p><h3 id="2-可见性问题"><a href="#2-可见性问题" class="headerlink" title="2. 可见性问题"></a>2. 可见性问题</h3><p>一个线程修改的数据对其他线程不可见。</p><h3 id="3-有序性问题"><a href="#3-有序性问题" class="headerlink" title="3. 有序性问题"></a>3. 有序性问题</h3><p>指令重排序导致执行顺序不符合预期。</p><h2 id="解决方案"><a href="#解决方案" class="headerlink" title="解决方案"></a>解决方案</h2><h3 id="1-同步方法"><a href="#1-同步方法" class="headerlink" title="1. 同步方法"></a>1. 同步方法</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">synchronized</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">method</span><span class="hljs-params">()</span> &#123;<br>    <span class="hljs-comment">// 临界区代码</span><br>&#125;<br></code></pre></td></tr></table></figure><h3 id="2-同步代码块"><a href="#2-同步代码块" class="headerlink" title="2. 同步代码块"></a>2. 同步代码块</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">synchronized</span> (lock) &#123;<br>    <span class="hljs-comment">// 临界区代码</span><br>&#125;<br></code></pre></td></tr></table></figure><h3 id="3-使用锁"><a href="#3-使用锁" class="headerlink" title="3. 使用锁"></a>3. 使用锁</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">Lock</span> <span class="hljs-variable">lock</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ReentrantLock</span>();<br>lock.lock();<br><span class="hljs-keyword">try</span> &#123;<br>    <span class="hljs-comment">// 临界区代码</span><br>&#125; <span class="hljs-keyword">finally</span> &#123;<br>    lock.unlock();<br>&#125;<br></code></pre></td></tr></table></figure><h3 id="4-原子类"><a href="#4-原子类" class="headerlink" title="4. 原子类"></a>4. 原子类</h3><p>使用 <code>AtomicInteger</code>、<code>AtomicLong</code> 等原子类。</p><h2 id="线程安全的数据结构"><a href="#线程安全的数据结构" class="headerlink" title="线程安全的数据结构"></a>线程安全的数据结构</h2><ul><li><code>ConcurrentHashMap</code></li><li><code>CopyOnWriteArrayList</code></li><li><code>ConcurrentLinkedQueue</code></li></ul>]]></content>
+    
+    
+    <categories>
+      
+      <category>技术文章</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>并发编程</tag>
+      
+      <tag>线程安全</tag>
+      
+      <tag>锁</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>微服务 | 微服务架构设计原则</title>
+    <link href="/posts/%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%8E%9F%E5%88%99/"/>
+    <url>/posts/%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%8E%9F%E5%88%99/</url>
+    
+    <content type="html"><![CDATA[<h2 id="微服务架构概述"><a href="#微服务架构概述" class="headerlink" title="微服务架构概述"></a>微服务架构概述</h2><p>微服务架构将单体应用拆分为多个独立的服务，每个服务运行在独立进程中。</p><h2 id="设计原则"><a href="#设计原则" class="headerlink" title="设计原则"></a>设计原则</h2><h3 id="1-单一职责原则"><a href="#1-单一职责原则" class="headerlink" title="1. 单一职责原则"></a>1. 单一职责原则</h3><p>每个服务只负责一个业务领域。</p><h3 id="2-服务自治"><a href="#2-服务自治" class="headerlink" title="2. 服务自治"></a>2. 服务自治</h3><ul><li>独立部署</li><li>独立数据库</li><li>独立技术栈</li></ul><h3 id="3-轻量级通信"><a href="#3-轻量级通信" class="headerlink" title="3. 轻量级通信"></a>3. 轻量级通信</h3><p>使用 RESTful API 或消息队列进行通信。</p><h3 id="4-去中心化"><a href="#4-去中心化" class="headerlink" title="4. 去中心化"></a>4. 去中心化</h3><p>避免单点故障，服务之间对等。</p><h3 id="5-容错设计"><a href="#5-容错设计" class="headerlink" title="5. 容错设计"></a>5. 容错设计</h3><ul><li>熔断机制（Circuit Breaker）</li><li>降级策略</li><li>重试机制</li></ul><h3 id="6-自动化运维"><a href="#6-自动化运维" class="headerlink" title="6. 自动化运维"></a>6. 自动化运维</h3><ul><li>CI&#x2F;CD 流水线</li><li>自动化测试</li><li>容器化部署</li></ul><h2 id="常见挑战"><a href="#常见挑战" class="headerlink" title="常见挑战"></a>常见挑战</h2><ol><li><strong>分布式事务</strong>：使用最终一致性替代强一致性</li><li><strong>服务发现</strong>：使用 Eureka、Consul 等工具</li><li><strong>日志追踪</strong>：使用 ELK 栈或 Jaeger</li><li><strong>监控告警</strong>：使用 Prometheus + Grafana</li></ol>]]></content>
+    
+    
+    <categories>
+      
+      <category>技术文章</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>微服务</tag>
+      
+      <tag>架构设计</tag>
+      
+      <tag>SOA</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>分布式 | 分布式锁实现方案</title>
+    <link href="/posts/%E5%88%86%E5%B8%83%E5%BC%8F-%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%A1%88/"/>
+    <url>/posts/%E5%88%86%E5%B8%83%E5%BC%8F-%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%A1%88/</url>
+    
+    <content type="html"><![CDATA[<h2 id="分布式锁概述"><a href="#分布式锁概述" class="headerlink" title="分布式锁概述"></a>分布式锁概述</h2><p>分布式锁用于在分布式系统中协调多个进程对共享资源的访问。</p><h2 id="实现方案"><a href="#实现方案" class="headerlink" title="实现方案"></a>实现方案</h2><h3 id="1-基于-Redis-的分布式锁"><a href="#1-基于-Redis-的分布式锁" class="headerlink" title="1. 基于 Redis 的分布式锁"></a>1. 基于 Redis 的分布式锁</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 获取锁</span><br>SET resource_name my_random_value NX PX <span class="hljs-number">30000</span><br><br><span class="hljs-comment">// 释放锁（Lua脚本）</span><br><span class="hljs-keyword">if</span> redis.call(<span class="hljs-string">&#x27;get&#x27;</span>, KEYS[<span class="hljs-number">1</span>]) == ARGV[<span class="hljs-number">1</span>] then<br>    <span class="hljs-keyword">return</span> redis.call(<span class="hljs-string">&#x27;del&#x27;</span>, KEYS[<span class="hljs-number">1</span>])<br><span class="hljs-keyword">else</span><br>    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span><br>end<br></code></pre></td></tr></table></figure><p><strong>优点</strong>：高性能、实现简单<br><strong>缺点</strong>：需要处理锁超时、主从同步问题</p><h3 id="2-基于-Zookeeper-的分布式锁"><a href="#2-基于-Zookeeper-的分布式锁" class="headerlink" title="2. 基于 Zookeeper 的分布式锁"></a>2. 基于 Zookeeper 的分布式锁</h3><p>利用 Zookeeper 的临时顺序节点实现：</p><ol><li>创建临时顺序节点</li><li>判断是否为最小节点</li><li>若是则获取锁，否则监听前一个节点</li></ol><p><strong>优点</strong>：可靠性高、支持阻塞等待<br><strong>缺点</strong>：性能相对较低</p><h3 id="3-基于数据库的分布式锁"><a href="#3-基于数据库的分布式锁" class="headerlink" title="3. 基于数据库的分布式锁"></a>3. 基于数据库的分布式锁</h3><figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> locks <span class="hljs-keyword">WHERE</span> resource <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;xxx&#x27;</span> <span class="hljs-keyword">FOR</span> <span class="hljs-keyword">UPDATE</span><br></code></pre></td></tr></table></figure><p><strong>优点</strong>：实现简单<br><strong>缺点</strong>：性能差、单点故障</p><h2 id="选型建议"><a href="#选型建议" class="headerlink" title="选型建议"></a>选型建议</h2><table><thead><tr><th>场景</th><th>推荐方案</th></tr></thead><tbody><tr><td>高并发、高性能</td><td>Redis</td></tr><tr><td>高可靠、强一致性</td><td>Zookeeper</td></tr><tr><td>简单场景</td><td>数据库</td></tr></tbody></table>]]></content>
+    
+    
+    <categories>
+      
+      <category>技术文章</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>分布式</tag>
+      
+      <tag>分布式锁</tag>
+      
+      <tag>Redis</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>Spring Cloud | 服务注册与发现原理</title>
+    <link href="/posts/SpringCloud-%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C%E4%B8%8E%E5%8F%91%E7%8E%B0%E5%8E%9F%E7%90%86/"/>
+    <url>/posts/SpringCloud-%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C%E4%B8%8E%E5%8F%91%E7%8E%B0%E5%8E%9F%E7%90%86/</url>
+    
+    <content type="html"><![CDATA[<h2 id="服务注册与发现概述"><a href="#服务注册与发现概述" class="headerlink" title="服务注册与发现概述"></a>服务注册与发现概述</h2><p>在微服务架构中，服务注册与发现是核心组件，负责管理服务实例的生命周期。</p><h2 id="Eureka-原理"><a href="#Eureka-原理" class="headerlink" title="Eureka 原理"></a>Eureka 原理</h2><h3 id="1-架构组成"><a href="#1-架构组成" class="headerlink" title="1. 架构组成"></a>1. 架构组成</h3><ul><li><strong>Eureka Server</strong>：服务注册中心</li><li><strong>Eureka Client</strong>：服务提供者和消费者</li></ul><h3 id="2-注册流程"><a href="#2-注册流程" class="headerlink" title="2. 注册流程"></a>2. 注册流程</h3><ol><li>服务启动时向 Eureka Server 注册</li><li>定期发送心跳（默认 30 秒）</li><li>服务下线时注销</li></ol><h3 id="3-发现流程"><a href="#3-发现流程" class="headerlink" title="3. 发现流程"></a>3. 发现流程</h3><ol><li>客户端从 Eureka Server 获取服务列表</li><li>缓存本地，定期更新</li><li>根据负载均衡策略选择实例</li></ol><h2 id="高可用配置"><a href="#高可用配置" class="headerlink" title="高可用配置"></a>高可用配置</h2><h3 id="1-Eureka-Server-集群"><a href="#1-Eureka-Server-集群" class="headerlink" title="1. Eureka Server 集群"></a>1. Eureka Server 集群</h3><p>多个 Eureka Server 相互注册，形成集群。</p><h3 id="2-自我保护机制"><a href="#2-自我保护机制" class="headerlink" title="2. 自我保护机制"></a>2. 自我保护机制</h3><p>当网络分区时，保留失效服务，避免误删。</p><h2 id="配置示例"><a href="#配置示例" class="headerlink" title="配置示例"></a>配置示例</h2><figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-attr">server:</span><br>  <span class="hljs-attr">port:</span> <span class="hljs-number">8761</span><br><br><span class="hljs-attr">eureka:</span><br>  <span class="hljs-attr">client:</span><br>    <span class="hljs-attr">register-with-eureka:</span> <span class="hljs-literal">false</span><br>    <span class="hljs-attr">fetch-registry:</span> <span class="hljs-literal">false</span><br>  <span class="hljs-attr">server:</span><br>    <span class="hljs-attr">enable-self-preservation:</span> <span class="hljs-literal">true</span><br></code></pre></td></tr></table></figure>]]></content>
+    
+    
+    <categories>
+      
+      <category>技术文章</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>Spring Cloud</tag>
+      
+      <tag>Eureka</tag>
+      
+      <tag>服务注册</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>Spring Boot | 核心原理与实践</title>
+    <link href="/posts/Spring%20Boot%20%E6%A0%B8%E5%BF%83%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5/"/>
+    <url>/posts/Spring%20Boot%20%E6%A0%B8%E5%BF%83%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5/</url>
+    
+    <content type="html"><![CDATA[<h2 id="Spring-Boot-概述"><a href="#Spring-Boot-概述" class="headerlink" title="Spring Boot 概述"></a>Spring Boot 概述</h2><p>Spring Boot 简化了 Spring 应用的开发，通过自动配置快速构建应用。</p><h2 id="核心特性"><a href="#核心特性" class="headerlink" title="核心特性"></a>核心特性</h2><h3 id="1-自动配置"><a href="#1-自动配置" class="headerlink" title="1. 自动配置"></a>1. 自动配置</h3><p>根据 classpath 中的依赖自动配置 Bean：</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-meta">@SpringBootApplication</span><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Application</span> &#123;<br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">main</span><span class="hljs-params">(String[] args)</span> &#123;<br>        SpringApplication.run(Application.class, args);<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure><h3 id="2-起步依赖"><a href="#2-起步依赖" class="headerlink" title="2. 起步依赖"></a>2. 起步依赖</h3><p>通过一个依赖引入相关技术栈：</p><figure class="highlight xml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs xml"><span class="hljs-tag">&lt;<span class="hljs-name">dependency</span>&gt;</span><br>    <span class="hljs-tag">&lt;<span class="hljs-name">groupId</span>&gt;</span>org.springframework.boot<span class="hljs-tag">&lt;/<span class="hljs-name">groupId</span>&gt;</span><br>    <span class="hljs-tag">&lt;<span class="hljs-name">artifactId</span>&gt;</span>spring-boot-starter-web<span class="hljs-tag">&lt;/<span class="hljs-name">artifactId</span>&gt;</span><br><span class="hljs-tag">&lt;/<span class="hljs-name">dependency</span>&gt;</span><br></code></pre></td></tr></table></figure><h3 id="3-命令行界面"><a href="#3-命令行界面" class="headerlink" title="3. 命令行界面"></a>3. 命令行界面</h3><p>支持通过命令行参数配置应用。</p><h2 id="启动流程"><a href="#启动流程" class="headerlink" title="启动流程"></a>启动流程</h2><ol><li><strong>创建 SpringApplication</strong></li><li><strong>运行 run() 方法</strong></li><li><strong>加载应用上下文</strong></li><li><strong>执行自动配置</strong></li><li><strong>启动内嵌服务器</strong></li></ol><h2 id="自动配置原理"><a href="#自动配置原理" class="headerlink" title="自动配置原理"></a>自动配置原理</h2><ol><li><code>@EnableAutoConfiguration</code> 注解启用自动配置</li><li>Spring Boot 扫描 <code>META-INF/spring.factories</code></li><li>根据条件注解判断是否生效</li></ol>]]></content>
+    
+    
+    <categories>
+      
+      <category>技术文章</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>Spring Boot</tag>
+      
+      <tag>自动配置</tag>
+      
+      <tag>启动流程</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>JVM | 内存模型与垃圾回收机制</title>
+    <link href="/posts/JVM%20%E5%86%85%E5%AD%98%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%9E%83%E5%9C%BE%E5%9B%9E%E6%94%B6%E6%9C%BA%E5%88%B6/"/>
+    <url>/posts/JVM%20%E5%86%85%E5%AD%98%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%9E%83%E5%9C%BE%E5%9B%9E%E6%94%B6%E6%9C%BA%E5%88%B6/</url>
+    
+    <content type="html"><![CDATA[<h2 id="JVM-内存结构"><a href="#JVM-内存结构" class="headerlink" title="JVM 内存结构"></a>JVM 内存结构</h2><p>JVM 内存分为以下几个区域：</p><h3 id="1-堆内存"><a href="#1-堆内存" class="headerlink" title="1. 堆内存"></a>1. 堆内存</h3><ul><li><strong>新生代</strong>：存放新创建的对象<ul><li>Eden 区：新对象分配区域</li><li>Survivor 区：存活对象暂存区</li></ul></li><li><strong>老年代</strong>：存放存活时间长的对象</li></ul><h3 id="2-方法区"><a href="#2-方法区" class="headerlink" title="2. 方法区"></a>2. 方法区</h3><ul><li>存储类信息、常量、静态变量</li><li>JDK 8 后使用 Metaspace 替代</li></ul><h3 id="3-程序计数器"><a href="#3-程序计数器" class="headerlink" title="3. 程序计数器"></a>3. 程序计数器</h3><ul><li>记录当前线程执行位置</li></ul><h3 id="4-虚拟机栈"><a href="#4-虚拟机栈" class="headerlink" title="4. 虚拟机栈"></a>4. 虚拟机栈</h3><ul><li>每个线程独有，存储方法调用栈帧</li></ul><h3 id="5-本地方法栈"><a href="#5-本地方法栈" class="headerlink" title="5. 本地方法栈"></a>5. 本地方法栈</h3><ul><li>支持 Native 方法调用</li></ul><h2 id="垃圾回收算法"><a href="#垃圾回收算法" class="headerlink" title="垃圾回收算法"></a>垃圾回收算法</h2><h3 id="1-标记-清除算法"><a href="#1-标记-清除算法" class="headerlink" title="1. 标记-清除算法"></a>1. 标记-清除算法</h3><ul><li>标记存活对象，清除未标记对象</li><li>缺点：产生内存碎片</li></ul><h3 id="2-复制算法"><a href="#2-复制算法" class="headerlink" title="2. 复制算法"></a>2. 复制算法</h3><ul><li>将存活对象复制到新区域</li><li>优点：无内存碎片</li><li>缺点：空间利用率低</li></ul><h3 id="3-标记-整理算法"><a href="#3-标记-整理算法" class="headerlink" title="3. 标记-整理算法"></a>3. 标记-整理算法</h3><ul><li>标记后整理内存，消除碎片</li></ul><h3 id="4-分代收集"><a href="#4-分代收集" class="headerlink" title="4. 分代收集"></a>4. 分代收集</h3><ul><li>新生代：复制算法</li><li>老年代：标记-清除&#x2F;标记-整理</li></ul>]]></content>
     
     
     <categories>
@@ -355,7 +493,9 @@
       
       <tag>JVM</tag>
       
-      <tag>鍨冨溇鏀堕泦鍣?  - GC</tag>
+      <tag>内存模型</tag>
+      
+      <tag>垃圾回收</tag>
       
     </tags>
     
@@ -364,40 +504,11 @@
   
   
   <entry>
-    <title>读书札记 -《人类简史》读后感</title>
-    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0%20-%E3%80%8A%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/"/>
-    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0%20-%E3%80%8A%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/</url>
+    <title>JVM | 垃圾收集器详解与选型指南</title>
+    <link href="/posts/JVM-%E5%9E%83%E5%9C%BE%E6%94%B6%E9%9B%86%E5%99%A8%E8%AF%A6%E8%A7%A3%E4%B8%8E%E9%80%89%E5%9E%8B%E6%8C%87%E5%8D%97/"/>
+    <url>/posts/JVM-%E5%9E%83%E5%9C%BE%E6%94%B6%E9%9B%86%E5%99%A8%E8%AF%A6%E8%A7%A3%E4%B8%8E%E9%80%89%E5%9E%8B%E6%8C%87%E5%8D%97/</url>
     
-    <content type="html"><![CDATA[<h2 id="书籍简介"><a href="#书籍简介" class="headerlink" title="书籍简介"></a>书籍简介</h2><p>《人类简史》是以色列历史学家尤瓦尔·赫拉利的代表作，这本书从认知革命、农业革命、科学革命三个维度，讲述了人类从原始采集者到现代社会的发展历程。</p><h2 id="核心观点"><a href="#核心观点" class="headerlink" title="核心观点"></a>核心观点</h2><h3 id="认知革命：虚构故事的力量"><a href="#认知革命：虚构故事的力量" class="headerlink" title="认知革命：虚构故事的力量"></a>认知革命：虚构故事的力量</h3><p>大约 7 万年前，智人发生了认知革命，获得了虚构故事的能力。这种能力让智人能够相信共同的神话、宗教和意识形态，从而实现大规模协作。</p><h3 id="农业革命：史上最大骗局"><a href="#农业革命：史上最大骗局" class="headerlink" title="农业革命：史上最大骗局"></a>农业革命：史上最大骗局</h3><p>作者认为农业革命是史上最大的骗局。农业让人类从游牧生活转变为定居生活，虽然粮食产量增加了，但人类的生活质量并没有提高，反而变得更加辛苦。</p><h3 id="科学革命：承认无知"><a href="#科学革命：承认无知" class="headerlink" title="科学革命：承认无知"></a>科学革命：承认无知</h3><p>科学革命的核心是承认人类的无知，通过观察和实验来获取新知识。这种开放的心态推动了人类社会的快速发展。</p><h2 id="读后感悟"><a href="#读后感悟" class="headerlink" title="读后感悟"></a>读后感悟</h2><p>这本书让我重新思考人类的发展历程。我们常常认为科技进步带来了更好的生活，但作者提醒我们要反思进步背后的代价。</p><h3 id="关于幸福"><a href="#关于幸福" class="headerlink" title="关于幸福"></a>关于幸福</h3><p>书中提到，人类的幸福感在农业革命后并没有显著提升。这让我思考：我们追求的物质财富是否真的能带来幸福？</p><h3 id="关于未来"><a href="#关于未来" class="headerlink" title="关于未来"></a>关于未来</h3><p>作者对人类未来的发展提出了很多有趣的思考，特别是人工智能和生物工程可能带来的变革。这让我意识到，我们需要更加谨慎地面对科技的发展。</p><h2 id="推荐理由"><a href="#推荐理由" class="headerlink" title="推荐理由"></a>推荐理由</h2><p>《人类简史》是一本非常值得一读的书，它不仅讲述了人类的历史，更重要的是让我们思考人类的本质和未来。无论你是对历史感兴趣，还是对人类发展有思考，这本书都值得一读。</p><blockquote><p>“人类语言真正最独特的功能，并不在于能够传达关于人或狮子的信息，而是能够传达关于一些根本不存在的事物的信息。” —— 尤瓦尔·赫拉利</p></blockquote>]]></content>
-    
-    
-    <categories>
-      
-      <category>读书札记</category>
-      
-    </categories>
-    
-    
-    <tags>
-      
-      <tag>历史</tag>
-      
-      <tag>社会学</tag>
-      
-      <tag>人文</tag>
-      
-    </tags>
-    
-  </entry>
-  
-  
-  
-  <entry>
-    <title>Java鍩虹 | HashMap 鍘熺悊娣卞害瑙ｆ瀽</title>
-    <link href="/posts/Java%E5%9F%BA%E7%A1%80-HashMap%E5%8E%9F%E7%90%86%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90/"/>
-    <url>/posts/Java%E5%9F%BA%E7%A1%80-HashMap%E5%8E%9F%E7%90%86%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90/</url>
-    
-    <content type="html"><![CDATA[<h2 id="HashMap-姒傝堪"><a href="#HashMap-姒傝堪" class="headerlink" title="HashMap 姒傝堪"></a>HashMap 姒傝堪</h2><p>HashMap 鏄?Java 涓渶甯哥敤鐨勬暟鎹粨鏋勪箣涓€锛屽熀浜庡搱甯岃〃瀹炵幇锛屾彁渚涢珮鏁堢殑鎻掑叆銆佸垹闄ゅ拰鏌ユ壘鎿嶄綔銆?</p><h2 id="鏍稿績鍘熺悊"><a href="#鏍稿績鍘熺悊" class="headerlink" title="鏍稿績鍘熺悊"></a>鏍稿績鍘熺悊</h2><h3 id="1-鏁版嵁缁撴瀯"><a href="#1-鏁版嵁缁撴瀯" class="headerlink" title="1. 鏁版嵁缁撴瀯"></a>1. 鏁版嵁缁撴瀯</h3><p>HashMap 鍦?JDK 1.8 涔嬪悗閲囩敤 *<em>鏁扮粍 + 閾捐〃 + 绾㈤粦鏍?</em> 鐨勭粨鏋勶細</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 鏍稿績瀛樺偍缁撴瀯</span><br><span class="hljs-keyword">transient</span> Node&lt;K,V&gt;[] table;<br><br><span class="hljs-comment">// Node 鑺傜偣缁撴瀯</span><br><span class="hljs-keyword">static</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Node</span>&lt;K,V&gt; <span class="hljs-keyword">implements</span> <span class="hljs-title class_">Map</span>.Entry&lt;K,V&gt; &#123;<br>    <span class="hljs-keyword">final</span> <span class="hljs-type">int</span> hash;<br>    <span class="hljs-keyword">final</span> K key;<br>    V value;<br>    Node&lt;K,V&gt; next;<br>&#125;<br></code></pre></td></tr></table></figure><h3 id="2-鍝堝笇绠楁硶"><a href="#2-鍝堝笇绠楁硶" class="headerlink" title="2. 鍝堝笇绠楁硶"></a>2. 鍝堝笇绠楁硶</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">static</span> <span class="hljs-keyword">final</span> <span class="hljs-type">int</span> <span class="hljs-title function_">hash</span><span class="hljs-params">(Object key)</span> &#123;<br>    <span class="hljs-type">int</span> h;<br>    <span class="hljs-keyword">return</span> (key == <span class="hljs-literal">null</span>) ? <span class="hljs-number">0</span> : (h = key.hashCode()) ^ (h &gt;&gt;&gt; <span class="hljs-number">16</span>);<br>&#125;<br></code></pre></td></tr></table></figure><p><strong>璁捐瑕佺偣</strong>锛?- 灏?hashCode 鐨勯珮 16 浣嶄笌浣?16 浣嶈繘琛屽紓鎴栬繍绠?- 鍑忓皯鍝堝笇鍐茬獊锛岃楂樹綅涔熷弬涓庤繍绠?</p><h3 id="3-鎵╁鏈哄埗"><a href="#3-鎵╁鏈哄埗" class="headerlink" title="3. 鎵╁鏈哄埗"></a>3. 鎵╁鏈哄埗</h3><p>褰?<code>size &gt; capacity * loadFactor</code> 鏃惰Е鍙戞墿瀹癸細</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 榛樿璐熻浇鍥犲瓙</span><br><span class="hljs-keyword">static</span> <span class="hljs-keyword">final</span> <span class="hljs-type">float</span> <span class="hljs-variable">DEFAULT_LOAD_FACTOR</span> <span class="hljs-operator">=</span> <span class="hljs-number">0.75f</span>;<br><br><span class="hljs-comment">// 鎵╁閫昏緫</span><br><span class="hljs-keyword">final</span> Node&lt;K,V&gt;[] resize() &#123;<br>    <span class="hljs-comment">// 鏂板閲忎负鍘熷閲忕殑 2 鍊?    int newCap = oldCap &lt;&lt; 1;</span><br>    <span class="hljs-comment">// 閲嶆柊璁＄畻姣忎釜鍏冪礌鐨勪綅缃?&#125;</span><br></code></pre></td></tr></table></figure><h3 id="4-閾捐〃杞孩榛戞爲"><a href="#4-閾捐〃杞孩榛戞爲" class="headerlink" title="4. 閾捐〃杞孩榛戞爲"></a>4. 閾捐〃杞孩榛戞爲</h3><p>褰撻摼琛ㄩ暱搴﹁秴杩囬槇鍊硷紙榛樿涓?8锛変笖鏁扮粍闀垮害澶т簬 64 鏃讹紝閾捐〃杞负绾㈤粦鏍戯細</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 閾捐〃杞孩榛戞爲</span><br><span class="hljs-keyword">final</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">treeifyBin</span><span class="hljs-params">(Node&lt;K,V&gt;[] tab, <span class="hljs-type">int</span> hash)</span> &#123;<br>    <span class="hljs-comment">// 灏嗛摼琛ㄨ浆鎹负绾㈤粦鏍?&#125;</span><br></code></pre></td></tr></table></figure><h2 id="绾跨▼瀹夊叏鎬"><a href="#绾跨▼瀹夊叏鎬" class="headerlink" title="绾跨▼瀹夊叏鎬?"></a>绾跨▼瀹夊叏鎬?</h2><p>鈿狅笍 **HashMap 涓嶆槸绾跨▼瀹夊叏鐨?*锛佸湪骞跺彂鍦烘櫙涓嬪彲鑳藉嚭鐜帮細</p><ul><li>姝诲惊鐜紙JDK 1.7锛?- 鏁版嵁涓㈠け</li><li>鏁版嵁瑕嗙洊</li></ul><p><strong>瑙ｅ喅鏂规</strong>锛?- 浣跨敤 <code>ConcurrentHashMap</code></p><ul><li>浣跨敤 <code>Collections.synchronizedMap()</code></li></ul><h2 id="鎬荤粨"><a href="#鎬荤粨" class="headerlink" title="鎬荤粨"></a>鎬荤粨</h2><p>HashMap 鏄?Java 闆嗗悎妗嗘灦涓潪甯搁噸瑕佺殑鏁版嵁缁撴瀯锛岀悊瑙ｅ叾搴曞眰鍘熺悊瀵逛簬缂栧啓楂樻晥浠ｇ爜鑷冲叧閲嶈銆</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="垃圾收集器概述"><a href="#垃圾收集器概述" class="headerlink" title="垃圾收集器概述"></a>垃圾收集器概述</h2><p>垃圾收集器是 JVM 中负责自动内存管理的组件，负责回收不再使用的对象。</p><h2 id="常见垃圾收集器"><a href="#常见垃圾收集器" class="headerlink" title="常见垃圾收集器"></a>常见垃圾收集器</h2><h3 id="1-Serial-收集器"><a href="#1-Serial-收集器" class="headerlink" title="1. Serial 收集器"></a>1. Serial 收集器</h3><ul><li><strong>特点</strong>：单线程收集，简单高效</li><li><strong>适用场景</strong>：客户端应用、小型程序</li></ul><h3 id="2-Parallel-收集器"><a href="#2-Parallel-收集器" class="headerlink" title="2. Parallel 收集器"></a>2. Parallel 收集器</h3><ul><li><strong>特点</strong>：多线程并行收集，吞吐量优先</li><li><strong>适用场景</strong>：后台计算、批处理任务</li></ul><h3 id="3-CMS-收集器"><a href="#3-CMS-收集器" class="headerlink" title="3. CMS 收集器"></a>3. CMS 收集器</h3><ul><li><strong>特点</strong>：并发标记清除，低延迟</li><li><strong>适用场景</strong>：Web 应用、响应时间要求高的场景</li></ul><h3 id="4-G1-收集器"><a href="#4-G1-收集器" class="headerlink" title="4. G1 收集器"></a>4. G1 收集器</h3><ul><li><strong>特点</strong>：区域化分代收集，兼顾吞吐量和延迟</li><li><strong>适用场景</strong>：大型堆内存、服务端应用</li></ul><h2 id="收集器组合"><a href="#收集器组合" class="headerlink" title="收集器组合"></a>收集器组合</h2><table><thead><tr><th>新生代</th><th>老年代</th><th>适用场景</th></tr></thead><tbody><tr><td>Serial</td><td>Serial Old</td><td>小型应用</td></tr><tr><td>ParNew</td><td>CMS</td><td>低延迟场景</td></tr><tr><td>Parallel Scavenge</td><td>Parallel Old</td><td>高吞吐量</td></tr><tr><td>G1</td><td>G1</td><td>大型应用</td></tr></tbody></table><h2 id="选型建议"><a href="#选型建议" class="headerlink" title="选型建议"></a>选型建议</h2><ol><li><strong>吞吐量优先</strong>：选择 Parallel 收集器</li><li><strong>延迟优先</strong>：选择 CMS 或 G1</li><li><strong>大型堆</strong>：选择 G1 收集器</li></ol>]]></content>
     
     
     <categories>
@@ -409,11 +520,11 @@
     
     <tags>
       
-      <tag>Java鍩虹</tag>
+      <tag>JVM</tag>
       
-      <tag>HashMap</tag>
+      <tag>垃圾收集器</tag>
       
-      <tag>鏁版嵁缁撴瀯</tag>
+      <tag>GC</tag>
       
     </tags>
     
@@ -422,29 +533,85 @@
   
   
   <entry>
-    <title>读书札记 -《代码整洁之道》读后感</title>
-    <link href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0%20-%E3%80%8A%E4%BB%A3%E7%A0%81%E6%95%B4%E6%B4%81%E4%B9%8B%E9%81%93%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/"/>
-    <url>/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0%20-%E3%80%8A%E4%BB%A3%E7%A0%81%E6%95%B4%E6%B4%81%E4%B9%8B%E9%81%93%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/</url>
+    <title>Java并发 | 原子操作与CAS原理</title>
+    <link href="/posts/Java%E5%B9%B6%E5%8F%91-%E5%8E%9F%E5%AD%90%E6%93%8D%E4%BD%9C%E4%B8%8ECAS%E5%8E%9F%E7%90%86/"/>
+    <url>/posts/Java%E5%B9%B6%E5%8F%91-%E5%8E%9F%E5%AD%90%E6%93%8D%E4%BD%9C%E4%B8%8ECAS%E5%8E%9F%E7%90%86/</url>
     
-    <content type="html"><![CDATA[<h2 id="书籍简介"><a href="#书籍简介" class="headerlink" title="书籍简介"></a>书籍简介</h2><p>《代码整洁之道》是 Robert C. Martin（Uncle Bob）的经典著作，这本书详细阐述了如何编写整洁、可维护的代码。作为程序员，我们每天都在写代码，但如何写出高质量的代码却是一个永恒的话题。</p><h2 id="核心观点"><a href="#核心观点" class="headerlink" title="核心观点"></a>核心观点</h2><h3 id="1-整洁代码的重要性"><a href="#1-整洁代码的重要性" class="headerlink" title="1. 整洁代码的重要性"></a>1. 整洁代码的重要性</h3><p>整洁代码不仅仅是让代码看起来美观，更重要的是：</p><ul><li><strong>可读性</strong>：代码应该像散文一样易读</li><li><strong>可维护性</strong>：便于后续修改和扩展</li><li><strong>可测试性</strong>：易于编写测试用例</li><li><strong>高效性</strong>：在保证质量的前提下提高开发效率</li></ul><h3 id="2-命名规范"><a href="#2-命名规范" class="headerlink" title="2. 命名规范"></a>2. 命名规范</h3><p>好的命名应该：</p><ul><li>揭示意图</li><li>避免误导</li><li>做有意义的区分</li><li>使用可搜索的名称</li></ul><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 坏的命名</span><br><span class="hljs-type">int</span> d; <span class="hljs-comment">// 消逝的时间，以天计</span><br><br><span class="hljs-comment">// 好的命名</span><br><span class="hljs-type">int</span> elapsedTimeInDays;<br><span class="hljs-type">int</span> daysSinceCreation;<br></code></pre></td></tr></table></figure><h3 id="3-函数设计"><a href="#3-函数设计" class="headerlink" title="3. 函数设计"></a>3. 函数设计</h3><p>函数应该：</p><ul><li><strong>短小</strong>：函数应该只做一件事，并且做好</li><li><strong>只做一件事</strong>：函数的名称应该描述它做的事情</li><li><strong>每个函数一个抽象层级</strong>：函数中的语句应该在同一抽象层级</li><li><strong>使用描述性的名称</strong>：函数名应该清楚地表达其意图</li></ul><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 好的函数设计</span><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">renderPageWithSetupsAndTeardowns</span><span class="hljs-params">(PageData pageData, <span class="hljs-type">boolean</span> isSuite)</span> <span class="hljs-keyword">throws</span> Exception &#123;<br>    <span class="hljs-keyword">if</span> (isTestPage(pageData)) &#123;<br>        includeSetupAndTeardownPages(pageData, isSuite);<br>    &#125;<br>    renderPage(pageData);<br>&#125;<br></code></pre></td></tr></table></figure><h3 id="4-注释的使用"><a href="#4-注释的使用" class="headerlink" title="4. 注释的使用"></a>4. 注释的使用</h3><p>作者认为，好的代码不需要注释。注释往往是一种失败的表现，因为代码本身应该足够清晰。如果需要注释，通常意味着：</p><ul><li>代码不够清晰</li><li>逻辑过于复杂</li><li>需要重构</li></ul><h3 id="5-错误处理"><a href="#5-错误处理" class="headerlink" title="5. 错误处理"></a>5. 错误处理</h3><ul><li><strong>使用异常而非返回码</strong>：异常处理更清晰</li><li><strong>先写 Try-Catch-Finally 语句</strong>：确保错误处理优先</li><li><strong>提供上下文信息</strong>：异常信息应该包含足够的信息</li><li><strong>定义异常类</strong>：根据业务需求定义合适的异常类</li></ul><h2 id="读后感悟"><a href="#读后感悟" class="headerlink" title="读后感悟"></a>读后感悟</h2><p>这本书让我重新审视自己的代码风格。以前我可能更关注代码的功能实现，而忽略了代码的可读性和可维护性。</p><h3 id="关于代码质量的思考"><a href="#关于代码质量的思考" class="headerlink" title="关于代码质量的思考"></a>关于代码质量的思考</h3><ol><li><strong>代码质量是责任</strong>：作为程序员，我们有责任写出高质量的代码</li><li><strong>持续重构</strong>：代码不是一成不变的，需要持续重构和优化</li><li><strong>团队协作</strong>：整洁的代码便于团队协作和知识传递</li></ol><h3 id="实践建议"><a href="#实践建议" class="headerlink" title="实践建议"></a>实践建议</h3><ol><li><strong>代码审查</strong>：定期进行代码审查，相互学习</li><li><strong>重构练习</strong>：将重构作为日常工作的一部分</li><li><strong>学习优秀代码</strong>：阅读开源项目的源码，学习最佳实践</li></ol><h2 id="推荐理由"><a href="#推荐理由" class="headerlink" title="推荐理由"></a>推荐理由</h2><p>《代码整洁之道》是一本值得反复阅读的书。无论你是初学者还是有经验的开发者，都能从中获得启发。</p><blockquote><p>“代码质量与开发效率并不矛盾，相反，高质量的代码能够提高开发效率。” —— Robert C. Martin</p></blockquote><p>这本书不仅教会我们如何写代码，更重要的是教会我们如何思考代码。对于追求卓越的程序员来说，这是一本必读的经典之作。</p>]]></content>
+    <content type="html"><![CDATA[<h2 id="原子操作概述"><a href="#原子操作概述" class="headerlink" title="原子操作概述"></a>原子操作概述</h2><p>原子操作是指不可被中断的操作，在多线程环境下保证数据一致性。</p><h2 id="CAS-原理"><a href="#CAS-原理" class="headerlink" title="CAS 原理"></a>CAS 原理</h2><p>CAS（Compare-And-Swap）是实现原子操作的核心机制：</p><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">final</span> <span class="hljs-type">boolean</span> <span class="hljs-title function_">compareAndSet</span><span class="hljs-params">(<span class="hljs-type">int</span> expect, <span class="hljs-type">int</span> update)</span><br></code></pre></td></tr></table></figure><h3 id="CAS-三要素"><a href="#CAS-三要素" class="headerlink" title="CAS 三要素"></a>CAS 三要素</h3><ol><li><strong>内存位置</strong>：要修改的变量</li><li><strong>预期值</strong>：期望的当前值</li><li><strong>新值</strong>：要设置的值</li></ol><h3 id="执行流程"><a href="#执行流程" class="headerlink" title="执行流程"></a>执行流程</h3><ol><li>读取当前内存值</li><li>比较当前值与预期值</li><li>相等则更新，否则失败重试</li></ol><h2 id="Atomic-类"><a href="#Atomic-类" class="headerlink" title="Atomic 类"></a>Atomic 类</h2><p>JDK 提供了一系列原子类：</p><ul><li><code>AtomicInteger</code>、<code>AtomicLong</code>、<code>AtomicBoolean</code></li><li><code>AtomicReference</code>：原子引用</li><li><code>AtomicIntegerArray</code>：原子数组</li></ul><h2 id="ABA-问题"><a href="#ABA-问题" class="headerlink" title="ABA 问题"></a>ABA 问题</h2><p>CAS 可能出现 ABA 问题：值从 A 变为 B 再变回 A，CAS 认为未被修改。解决方法：使用 <code>AtomicStampedReference</code> 添加版本号。</p>]]></content>
     
     
     <categories>
       
-      <category>读书札记</category>
+      <category>技术文章</category>
       
     </categories>
     
     
     <tags>
       
-      <tag>编程</tag>
+      <tag>Java并发</tag>
       
-      <tag>代码质量</tag>
+      <tag>Atomic</tag>
       
-      <tag>软件工程</tag>
+      <tag>CAS</tag>
       
-      <tag>技术书籍</tag>
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>Java基础 | 线程池原理与实践</title>
+    <link href="/posts/Java%E5%9F%BA%E7%A1%80-%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5/"/>
+    <url>/posts/Java%E5%9F%BA%E7%A1%80-%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5/</url>
+    
+    <content type="html"><![CDATA[<h2 id="线程池概述"><a href="#线程池概述" class="headerlink" title="线程池概述"></a>线程池概述</h2><p>线程池是一种管理线程的机制，通过复用线程减少创建和销毁线程的开销，提高系统性能。</p><h2 id="线程池核心参数"><a href="#线程池核心参数" class="headerlink" title="线程池核心参数"></a>线程池核心参数</h2><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-title function_">ThreadPoolExecutor</span><span class="hljs-params">(</span><br><span class="hljs-params">    <span class="hljs-type">int</span> corePoolSize,        // 核心线程数</span><br><span class="hljs-params">    <span class="hljs-type">int</span> maximumPoolSize,     // 最大线程数</span><br><span class="hljs-params">    <span class="hljs-type">long</span> keepAliveTime,      // 空闲线程存活时间</span><br><span class="hljs-params">    TimeUnit unit,           // 时间单位</span><br><span class="hljs-params">    BlockingQueue&lt;Runnable&gt; workQueue,  // 任务队列</span><br><span class="hljs-params">    ThreadFactory threadFactory,        // 线程工厂</span><br><span class="hljs-params">    RejectedExecutionHandler handler    // 拒绝策略</span><br><span class="hljs-params">)</span><br></code></pre></td></tr></table></figure><h2 id="工作流程"><a href="#工作流程" class="headerlink" title="工作流程"></a>工作流程</h2><ol><li><strong>提交任务</strong> → 核心线程池未满 → 直接执行</li><li><strong>核心线程池满</strong> → 任务队列未满 → 入队等待</li><li><strong>队列满</strong> → 未达最大线程数 → 创建新线程执行</li><li><strong>达最大线程数</strong> → 执行拒绝策略</li></ol><h2 id="常见拒绝策略"><a href="#常见拒绝策略" class="headerlink" title="常见拒绝策略"></a>常见拒绝策略</h2><ul><li><code>AbortPolicy</code>：直接抛出异常（默认）</li><li><code>CallerRunsPolicy</code>：由调用者线程执行</li><li><code>DiscardPolicy</code>：丢弃任务</li><li><code>DiscardOldestPolicy</code>：丢弃最老任务</li></ul>]]></content>
+    
+    
+    <categories>
+      
+      <category>技术文章</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>Java基础</tag>
+      
+      <tag>线程池</tag>
+      
+      <tag>并发</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>Java基础 | HashMap 原理深度解析</title>
+    <link href="/posts/Java%E5%9F%BA%E7%A1%80-HashMap%E5%8E%9F%E7%90%86%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90/"/>
+    <url>/posts/Java%E5%9F%BA%E7%A1%80-HashMap%E5%8E%9F%E7%90%86%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90/</url>
+    
+    <content type="html"><![CDATA[<h2 id="HashMap-概述"><a href="#HashMap-概述" class="headerlink" title="HashMap 概述"></a>HashMap 概述</h2><p>HashMap 是 Java 中最常用的数据结构之一，基于哈希表实现，提供高效的插入、删除和查找操作。</p><h2 id="核心原理"><a href="#核心原理" class="headerlink" title="核心原理"></a>核心原理</h2><h3 id="1-数据结构"><a href="#1-数据结构" class="headerlink" title="1. 数据结构"></a>1. 数据结构</h3><p>HashMap 在 JDK 1.8 之后采用 <strong>数组 + 链表 + 红黑树</strong> 的结构：</p><ul><li><strong>数组</strong>：作为哈希表的主体，存储链表或红黑树的头节点</li><li><strong>链表</strong>：处理哈希冲突，当链表长度超过阈值（默认8）时转为红黑树</li><li><strong>红黑树</strong>：优化查询性能，将时间复杂度从 O(n) 降为 O(log n)</li></ul><h3 id="2-哈希函数"><a href="#2-哈希函数" class="headerlink" title="2. 哈希函数"></a>2. 哈希函数</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">static</span> <span class="hljs-keyword">final</span> <span class="hljs-type">int</span> <span class="hljs-title function_">hash</span><span class="hljs-params">(Object key)</span> &#123;<br>    <span class="hljs-type">int</span> h;<br>    <span class="hljs-keyword">return</span> (key == <span class="hljs-literal">null</span>) ? <span class="hljs-number">0</span> : (h = key.hashCode()) ^ (h &gt;&gt;&gt; <span class="hljs-number">16</span>);<br>&#125;<br></code></pre></td></tr></table></figure><p>通过将 hashCode 的高 16 位与低 16 位异或，减少哈希冲突。</p><h3 id="3-扩容机制"><a href="#3-扩容机制" class="headerlink" title="3. 扩容机制"></a>3. 扩容机制</h3><p>当元素数量超过 <code>容量 * 负载因子</code>（默认 0.75）时，触发扩容：</p><ul><li>容量翻倍</li><li>重新计算每个元素的位置</li><li>JDK 1.8 优化了扩容时的 rehash 过程</li></ul>]]></content>
+    
+    
+    <categories>
+      
+      <category>技术文章</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>Java基础</tag>
+      
+      <tag>HashMap</tag>
+      
+      <tag>数据结构</tag>
       
     </tags>
     

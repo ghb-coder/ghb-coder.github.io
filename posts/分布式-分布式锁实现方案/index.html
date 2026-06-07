@@ -19,23 +19,26 @@
   <meta name="author" content="ghb-coder">
   <meta name="keywords" content="">
   
-    <meta name="description" content="鍒嗗竷寮忛攣姒傝堪鍒嗗竷寮忛攣鏄垎甯冨紡绯荤粺涓繚璇佹暟鎹竴鑷存€х殑鍏抽敭鎶€鏈紝鐢ㄤ簬鍗忚皟澶氫釜鑺傜偣瀵瑰叡浜祫婧愮殑璁块棶銆? Redis 瀹炵幇鏂规1. 鍩虹瀹炵幇123456789101112131415161718public class RedisLock &#123;        private StringRedisTemplate redisTemplate;">
+    <meta name="description" content="分布式锁概述分布式锁用于在分布式系统中协调多个进程对共享资源的访问。 实现方案1. 基于 Redis 的分布式锁123456789&#x2F;&#x2F; 获取锁SET resource_name my_random_value NX PX 30000&#x2F;&#x2F; 释放锁（Lua脚本）if redis.call(&#x27;get&#x27;, KEYS[1]) &#x3D;&#x3D; ARGV[1] then    return redis">
 <meta property="og:type" content="article">
-<meta property="og:title" content="鍒嗗竷寮?| 鍒嗗竷寮忛攣瀹炵幇鏂规">
+<meta property="og:title" content="分布式 | 分布式锁实现方案">
 <meta property="og:url" content="http://example.com/posts/%E5%88%86%E5%B8%83%E5%BC%8F-%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%A1%88/index.html">
 <meta property="og:site_name" content="ghb-coder&#39;s Blog">
-<meta property="og:description" content="鍒嗗竷寮忛攣姒傝堪鍒嗗竷寮忛攣鏄垎甯冨紡绯荤粺涓繚璇佹暟鎹竴鑷存€х殑鍏抽敭鎶€鏈紝鐢ㄤ簬鍗忚皟澶氫釜鑺傜偣瀵瑰叡浜祫婧愮殑璁块棶銆? Redis 瀹炵幇鏂规1. 鍩虹瀹炵幇123456789101112131415161718public class RedisLock &#123;        private StringRedisTemplate redisTemplate;">
+<meta property="og:description" content="分布式锁概述分布式锁用于在分布式系统中协调多个进程对共享资源的访问。 实现方案1. 基于 Redis 的分布式锁123456789&#x2F;&#x2F; 获取锁SET resource_name my_random_value NX PX 30000&#x2F;&#x2F; 释放锁（Lua脚本）if redis.call(&#x27;get&#x27;, KEYS[1]) &#x3D;&#x3D; ARGV[1] then    return redis">
 <meta property="og:locale" content="zh_CN">
-<meta property="article:published_time" content="2024-04-15T06:00:00.000Z">
-<meta property="article:modified_time" content="2026-06-07T09:30:01.854Z">
+<meta property="article:published_time" content="2024-03-15T02:00:00.000Z">
+<meta property="article:modified_time" content="2026-06-07T09:44:51.087Z">
 <meta property="article:author" content="ghb-coder">
+<meta property="article:tag" content="分布式">
+<meta property="article:tag" content="分布式锁">
+<meta property="article:tag" content="Redis">
 <meta name="twitter:card" content="summary_large_image">
   
   
     <meta name="referrer" content="no-referrer-when-downgrade">
   
   
-  <title>鍒嗗竷寮?| 鍒嗗竷寮忛攣瀹炵幇鏂规 - ghb-coder&#39;s Blog</title>
+  <title>分布式 | 分布式锁实现方案 - ghb-coder&#39;s Blog</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -309,7 +312,7 @@
       <div class="banner-text text-center fade-in-up">
         <div class="h2">
           
-            <span id="subtitle" data-typed-text="鍒嗗竷寮?| 鍒嗗竷寮忛攣瀹炵幇鏂规"></span>
+            <span id="subtitle" data-typed-text="分布式 | 分布式锁实现方案"></span>
           
         </div>
 
@@ -320,8 +323,8 @@
     
       <span class="post-meta">
         <i class="iconfont icon-date-fill" aria-hidden="true"></i>
-        <time datetime="2024-04-15 14:00" pubdate>
-          2024年4月15日 下午
+        <time datetime="2024-03-15 10:00" pubdate>
+          2024年3月15日 上午
         </time>
       </span>
     
@@ -332,7 +335,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          1.9k 字
+          477 字
         
       </span>
     
@@ -343,7 +346,7 @@
         
         
         
-          16 分钟
+          4 分钟
         
       </span>
     
@@ -382,50 +385,45 @@
       <div class="container nopadding-x-md" id="board-ctn">
         <div id="board">
           <article class="post-content mx-auto">
-            <h1 id="seo-header">鍒嗗竷寮?| 鍒嗗竷寮忛攣瀹炵幇鏂规</h1>
+            <h1 id="seo-header">分布式 | 分布式锁实现方案</h1>
             
             
               <div class="markdown-body">
                 
-                <h2 id="鍒嗗竷寮忛攣姒傝堪"><a href="#鍒嗗竷寮忛攣姒傝堪" class="headerlink" title="鍒嗗竷寮忛攣姒傝堪"></a>鍒嗗竷寮忛攣姒傝堪</h2><p>鍒嗗竷寮忛攣鏄垎甯冨紡绯荤粺涓繚璇佹暟鎹竴鑷存€х殑鍏抽敭鎶€鏈紝鐢ㄤ簬鍗忚皟澶氫釜鑺傜偣瀵瑰叡浜祫婧愮殑璁块棶銆?</p>
-<h2 id="Redis-瀹炵幇鏂规"><a href="#Redis-瀹炵幇鏂规" class="headerlink" title="Redis 瀹炵幇鏂规"></a>Redis 瀹炵幇鏂规</h2><h3 id="1-鍩虹瀹炵幇"><a href="#1-鍩虹瀹炵幇" class="headerlink" title="1. 鍩虹瀹炵幇"></a>1. 鍩虹瀹炵幇</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">RedisLock</span> &#123;<br>    <br>    <span class="hljs-keyword">private</span> StringRedisTemplate redisTemplate;<br>    <span class="hljs-keyword">private</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">final</span> <span class="hljs-type">String</span> <span class="hljs-variable">LOCK_PREFIX</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;lock:&quot;</span>;<br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-type">boolean</span> <span class="hljs-title function_">tryLock</span><span class="hljs-params">(String key, <span class="hljs-type">long</span> expireTime)</span> &#123;<br>        <span class="hljs-type">String</span> <span class="hljs-variable">lockKey</span> <span class="hljs-operator">=</span> LOCK_PREFIX + key;<br>        <span class="hljs-comment">// 浣跨敤 SETNX 鍛戒护</span><br>        <span class="hljs-type">Boolean</span> <span class="hljs-variable">success</span> <span class="hljs-operator">=</span> redisTemplate.opsForValue()<br>            .setIfAbsent(lockKey, <span class="hljs-string">&quot;locked&quot;</span>, expireTime, TimeUnit.MILLISECONDS);<br>        <span class="hljs-keyword">return</span> Boolean.TRUE.equals(success);<br>    &#125;<br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">unlock</span><span class="hljs-params">(String key)</span> &#123;<br>        <span class="hljs-type">String</span> <span class="hljs-variable">lockKey</span> <span class="hljs-operator">=</span> LOCK_PREFIX + key;<br>        redisTemplate.delete(lockKey);<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+                <h2 id="分布式锁概述"><a href="#分布式锁概述" class="headerlink" title="分布式锁概述"></a>分布式锁概述</h2><p>分布式锁用于在分布式系统中协调多个进程对共享资源的访问。</p>
+<h2 id="实现方案"><a href="#实现方案" class="headerlink" title="实现方案"></a>实现方案</h2><h3 id="1-基于-Redis-的分布式锁"><a href="#1-基于-Redis-的分布式锁" class="headerlink" title="1. 基于 Redis 的分布式锁"></a>1. 基于 Redis 的分布式锁</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// 获取锁</span><br>SET resource_name my_random_value NX PX <span class="hljs-number">30000</span><br><br><span class="hljs-comment">// 释放锁（Lua脚本）</span><br><span class="hljs-keyword">if</span> redis.call(<span class="hljs-string">&#x27;get&#x27;</span>, KEYS[<span class="hljs-number">1</span>]) == ARGV[<span class="hljs-number">1</span>] then<br>    <span class="hljs-keyword">return</span> redis.call(<span class="hljs-string">&#x27;del&#x27;</span>, KEYS[<span class="hljs-number">1</span>])<br><span class="hljs-keyword">else</span><br>    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span><br>end<br></code></pre></td></tr></table></figure>
 
-<h3 id="2-甯﹁秴鏃剁殑閿"><a href="#2-甯﹁秴鏃剁殑閿" class="headerlink" title="2. 甯﹁秴鏃剁殑閿?"></a>2. 甯﹁秴鏃剁殑閿?</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-type">boolean</span> <span class="hljs-title function_">tryLockWithTimeout</span><span class="hljs-params">(String key, <span class="hljs-type">long</span> expireTime, <span class="hljs-type">long</span> waitTime)</span> &#123;<br>    <span class="hljs-type">long</span> <span class="hljs-variable">startTime</span> <span class="hljs-operator">=</span> System.currentTimeMillis();<br>    <span class="hljs-keyword">while</span> (System.currentTimeMillis() - startTime &lt; waitTime) &#123;<br>        <span class="hljs-keyword">if</span> (tryLock(key, expireTime)) &#123;<br>            <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;<br>        &#125;<br>        <span class="hljs-keyword">try</span> &#123;<br>            Thread.sleep(<span class="hljs-number">100</span>);<br>        &#125; <span class="hljs-keyword">catch</span> (InterruptedException e) &#123;<br>            Thread.currentThread().interrupt();<br>            <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;<br>        &#125;<br>    &#125;<br>    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p><strong>优点</strong>：高性能、实现简单<br><strong>缺点</strong>：需要处理锁超时、主从同步问题</p>
+<h3 id="2-基于-Zookeeper-的分布式锁"><a href="#2-基于-Zookeeper-的分布式锁" class="headerlink" title="2. 基于 Zookeeper 的分布式锁"></a>2. 基于 Zookeeper 的分布式锁</h3><p>利用 Zookeeper 的临时顺序节点实现：</p>
+<ol>
+<li>创建临时顺序节点</li>
+<li>判断是否为最小节点</li>
+<li>若是则获取锁，否则监听前一个节点</li>
+</ol>
+<p><strong>优点</strong>：可靠性高、支持阻塞等待<br><strong>缺点</strong>：性能相对较低</p>
+<h3 id="3-基于数据库的分布式锁"><a href="#3-基于数据库的分布式锁" class="headerlink" title="3. 基于数据库的分布式锁"></a>3. 基于数据库的分布式锁</h3><figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs sql"><span class="hljs-keyword">SELECT</span> <span class="hljs-operator">*</span> <span class="hljs-keyword">FROM</span> locks <span class="hljs-keyword">WHERE</span> resource <span class="hljs-operator">=</span> <span class="hljs-string">&#x27;xxx&#x27;</span> <span class="hljs-keyword">FOR</span> <span class="hljs-keyword">UPDATE</span><br></code></pre></td></tr></table></figure>
 
-<h3 id="3-Redlock-绠楁硶"><a href="#3-Redlock-绠楁硶" class="headerlink" title="3. Redlock 绠楁硶"></a>3. Redlock 绠楁硶</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// Redlock 浼唬鐮?public class Redlock &#123;</span><br>    <span class="hljs-keyword">private</span> List&lt;JedisPool&gt; jedisPools;<br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-type">boolean</span> <span class="hljs-title function_">acquire</span><span class="hljs-params">(List&lt;String&gt; resources, <span class="hljs-type">long</span> ttl)</span> &#123;<br>        <span class="hljs-comment">// 1. 鍚戞墍鏈夎妭鐐瑰彂閫?SET 璇锋眰</span><br>        <span class="hljs-comment">// 2. 璁＄畻鎴愬姛鑺傜偣鏁?        // 3. 鍒ゆ柇鏄惁瓒呰繃鍗婃暟</span><br>        <span class="hljs-comment">// 4. 杩斿洖缁撴灉</span><br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
-
-<h2 id="Zookeeper-瀹炵幇鏂规"><a href="#Zookeeper-瀹炵幇鏂规" class="headerlink" title="Zookeeper 瀹炵幇鏂规"></a>Zookeeper 瀹炵幇鏂规</h2><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">ZkLock</span> &#123;<br>    <br>    <span class="hljs-keyword">private</span> CuratorFramework client;<br>    <span class="hljs-keyword">private</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">final</span> <span class="hljs-type">String</span> <span class="hljs-variable">LOCK_PATH</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;/locks/&quot;</span>;<br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">acquire</span><span class="hljs-params">(String lockName)</span> <span class="hljs-keyword">throws</span> Exception &#123;<br>        <span class="hljs-type">String</span> <span class="hljs-variable">lockPath</span> <span class="hljs-operator">=</span> LOCK_PATH + lockName;<br>        <span class="hljs-comment">// 鍒涘缓涓存椂椤哄簭鑺傜偣</span><br>        <span class="hljs-type">String</span> <span class="hljs-variable">nodePath</span> <span class="hljs-operator">=</span> client.create()<br>            .creatingParentsIfNeeded()<br>            .withMode(CreateMode.EPHEMERAL_SEQUENTIAL)<br>            .forPath(lockPath + <span class="hljs-string">&quot;/lock-&quot;</span>);<br>        <br>        <span class="hljs-comment">// 鐩戝惉鍓嶄竴涓妭鐐?        // 绛夊緟鍓嶄竴涓妭鐐瑰垹闄?    &#125;</span><br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">release</span><span class="hljs-params">(String lockName)</span> <span class="hljs-keyword">throws</span> Exception &#123;<br>        <span class="hljs-comment">// 鍒犻櫎鑺傜偣</span><br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
-
-<h2 id="鏂规瀵规瘮"><a href="#鏂规瀵规瘮" class="headerlink" title="鏂规瀵规瘮"></a>鏂规瀵规瘮</h2><table>
+<p><strong>优点</strong>：实现简单<br><strong>缺点</strong>：性能差、单点故障</p>
+<h2 id="选型建议"><a href="#选型建议" class="headerlink" title="选型建议"></a>选型建议</h2><table>
 <thead>
 <tr>
-<th>鐗规€?</th>
-<th>Redis</th>
-<th>Zookeeper</th>
+<th>场景</th>
+<th>推荐方案</th>
 </tr>
 </thead>
 <tbody><tr>
-<td>鎬ц兘</td>
-<td>楂?</td>
-<td>涓瓑</td>
+<td>高并发、高性能</td>
+<td>Redis</td>
 </tr>
 <tr>
-<td>鍙潬鎬?</td>
-<td>杈冮珮</td>
-<td>楂?</td>
+<td>高可靠、强一致性</td>
+<td>Zookeeper</td>
 </tr>
 <tr>
-<td>瀹炵幇澶嶆潅搴?</td>
-<td>绠€鍗?</td>
-<td>澶嶆潅</td>
-</tr>
-<tr>
-<td>閫傜敤鍦烘櫙</td>
-<td>楂樺苟鍙?</td>
-<td>寮轰竴鑷存€?</td>
+<td>简单场景</td>
+<td>数据库</td>
 </tr>
 </tbody></table>
-<h2 id="鎬荤粨"><a href="#鎬荤粨" class="headerlink" title="鎬荤粨"></a>鎬荤粨</h2><p>閫夋嫨鍒嗗竷寮忛攣鏂规闇€瑕佹牴鎹笟鍔″満鏅拰鎬ц兘瑕佹眰杩涜鏉冭　锛孯edis 閫傜敤浜庨珮骞跺彂鍦烘櫙锛孼ookeeper 閫傜敤浜庡己涓€鑷存€у満鏅€</p>
 
                 
               </div>
@@ -444,22 +442,8 @@
     
       <span class="category-chain">
         
-  <a href="/categories/object-Object/" class="category-chain-item">[object Object]</a>
+  <a href="/categories/%E6%8A%80%E6%9C%AF%E6%96%87%E7%AB%A0/" class="category-chain-item">技术文章</a>
   
-  
-    <span>></span>
-    
-  <a href="/categories/object-Object/%E9%8D%92%E5%97%97%E7%AB%B7%E5%AF%AE-%E9%8D%92%E5%97%97%E7%AB%B7%E5%AF%AE%E5%BF%9B%E6%94%A3/" class="category-chain-item">鍒嗗竷寮?  - 鍒嗗竷寮忛攣</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/object-Object/%E9%8D%92%E5%97%97%E7%AB%B7%E5%AF%AE-%E9%8D%92%E5%97%97%E7%AB%B7%E5%AF%AE%E5%BF%9B%E6%94%A3/Redis/" class="category-chain-item">Redis</a>
-  
-  
-
-  
-
   
 
       </span>
@@ -470,6 +454,17 @@
     </div>
   
   
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/tags/%E5%88%86%E5%B8%83%E5%BC%8F/" class="print-no-link">#分布式</a>
+      
+        <a href="/tags/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81/" class="print-no-link">#分布式锁</a>
+      
+        <a href="/tags/Redis/" class="print-no-link">#Redis</a>
+      
+    </div>
+  
 </div>
 
 
@@ -478,7 +473,7 @@
 
   <div class="license-box my-3">
     <div class="license-title">
-      <div>鍒嗗竷寮?| 鍒嗗竷寮忛攣瀹炵幇鏂规</div>
+      <div>分布式 | 分布式锁实现方案</div>
       <div>http://example.com/posts/分布式-分布式锁实现方案/</div>
     </div>
     <div class="license-meta">
@@ -491,7 +486,7 @@
       
         <div class="license-meta-item license-meta-date">
           <div>发布于</div>
-          <div>2024年4月15日</div>
+          <div>2024年3月15日</div>
         </div>
       
       
@@ -523,9 +518,9 @@
                   <article class="post-prev col-6">
                     
                     
-                      <a href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0-%E4%BA%86%E4%B8%8D%E8%B5%B7%E7%9A%84%E7%9B%96%E8%8C%A8%E6%AF%94/" title="读书札记 -《了不起的盖茨比》">
+                      <a href="/posts/%E5%BE%AE%E6%9C%8D%E5%8A%A1-%E5%BE%AE%E6%9C%8D%E5%8A%A1%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%8E%9F%E5%88%99/" title="微服务 | 微服务架构设计原则">
                         <i class="iconfont icon-arrowleft"></i>
-                        <span class="hidden-mobile">读书札记 -《了不起的盖茨比》</span>
+                        <span class="hidden-mobile">微服务 | 微服务架构设计原则</span>
                         <span class="visible-mobile">上一篇</span>
                       </a>
                     
@@ -533,8 +528,8 @@
                   <article class="post-next col-6">
                     
                     
-                      <a href="/posts/Java%E5%B9%B6%E5%8F%91-%E5%8E%9F%E5%AD%90%E6%93%8D%E4%BD%9C%E4%B8%8ECAS%E5%8E%9F%E7%90%86/" title="Java骞跺彂 | 鍘熷瓙鎿嶄綔涓嶤AS鍘熺悊">
-                        <span class="hidden-mobile">Java骞跺彂 | 鍘熷瓙鎿嶄綔涓嶤AS鍘熺悊</span>
+                      <a href="/posts/SpringCloud-%E6%9C%8D%E5%8A%A1%E6%B3%A8%E5%86%8C%E4%B8%8E%E5%8F%91%E7%8E%B0%E5%8E%9F%E7%90%86/" title="Spring Cloud | 服务注册与发现原理">
+                        <span class="hidden-mobile">Spring Cloud | 服务注册与发现原理</span>
                         <span class="visible-mobile">下一篇</span>
                         <i class="iconfont icon-arrowright"></i>
                       </a>
