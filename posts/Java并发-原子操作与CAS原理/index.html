@@ -19,17 +19,17 @@
   <meta name="author" content="ghb-coder">
   <meta name="keywords" content="">
   
-    <meta name="description" content="原子操作概述原子操作是指不可中断的操作，要么全部执行成功，要么全部不执行。在并发编程中，原子操作是保证线程安全的基础。 CAS 原理1. 什么是 CASCAS（Compare-And-Swap）是一种乐观锁机制，通过硬件指令实现原子操作。 123456789101112&#x2F;&#x2F; CAS 操作的三个参数&#x2F;&#x2F; 1. 内存位置 (V)&#x2F;&#x2F; 2. 预期原值 (A)&#x2F;&#x2F; 3. 新值 (B)&#x2F;&#x2F; 操作逻辑if (">
+    <meta name="description" content="鍘熷瓙鎿嶄綔姒傝堪鍘熷瓙鎿嶄綔鏄寚涓嶅彲涓柇鐨勬搷浣滐紝瑕佷箞鍏ㄩ儴鎵ц鎴愬姛锛岃涔堝叏閮ㄤ笉鎵ц銆傚湪骞跺彂缂栫▼涓紝鍘熷瓙鎿嶄綔鏄繚璇佺嚎绋嬪畨鍏ㄧ殑鍩虹銆? CAS 鍘熺悊1. 浠€涔堟槸 CASCAS锛圕ompare-And-Swap锛夋槸涓€绉嶄箰瑙傞攣鏈哄埗锛岄€氳繃纭欢鎸囦护瀹炵幇鍘熷瓙鎿嶄綔銆? 1234567891011&#x2F;&#x2F; CAS 鎿嶄綔鐨勪笁涓弬鏁?&#x2F;&#x2F;">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Java并发 | 原子操作与CAS原理">
+<meta property="og:title" content="Java骞跺彂 | 鍘熷瓙鎿嶄綔涓嶤AS鍘熺悊">
 <meta property="og:url" content="http://example.com/posts/Java%E5%B9%B6%E5%8F%91-%E5%8E%9F%E5%AD%90%E6%93%8D%E4%BD%9C%E4%B8%8ECAS%E5%8E%9F%E7%90%86/index.html">
 <meta property="og:site_name" content="ghb-coder&#39;s Blog">
-<meta property="og:description" content="原子操作概述原子操作是指不可中断的操作，要么全部执行成功，要么全部不执行。在并发编程中，原子操作是保证线程安全的基础。 CAS 原理1. 什么是 CASCAS（Compare-And-Swap）是一种乐观锁机制，通过硬件指令实现原子操作。 123456789101112&#x2F;&#x2F; CAS 操作的三个参数&#x2F;&#x2F; 1. 内存位置 (V)&#x2F;&#x2F; 2. 预期原值 (A)&#x2F;&#x2F; 3. 新值 (B)&#x2F;&#x2F; 操作逻辑if (">
+<meta property="og:description" content="鍘熷瓙鎿嶄綔姒傝堪鍘熷瓙鎿嶄綔鏄寚涓嶅彲涓柇鐨勬搷浣滐紝瑕佷箞鍏ㄩ儴鎵ц鎴愬姛锛岃涔堝叏閮ㄤ笉鎵ц銆傚湪骞跺彂缂栫▼涓紝鍘熷瓙鎿嶄綔鏄繚璇佺嚎绋嬪畨鍏ㄧ殑鍩虹銆? CAS 鍘熺悊1. 浠€涔堟槸 CASCAS锛圕ompare-And-Swap锛夋槸涓€绉嶄箰瑙傞攣鏈哄埗锛岄€氳繃纭欢鎸囦护瀹炵幇鍘熷瓙鎿嶄綔銆? 1234567891011&#x2F;&#x2F; CAS 鎿嶄綔鐨勪笁涓弬鏁?&#x2F;&#x2F;">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2024-03-15T08:00:00.000Z">
-<meta property="article:modified_time" content="2026-06-06T14:50:14.444Z">
+<meta property="article:modified_time" content="2026-06-07T09:30:01.803Z">
 <meta property="article:author" content="ghb-coder">
-<meta property="article:tag" content="Java并发">
+<meta property="article:tag" content="Java骞跺彂">
 <meta property="article:tag" content="CAS">
 <meta property="article:tag" content="Atomic">
 <meta name="twitter:card" content="summary_large_image">
@@ -38,7 +38,7 @@
     <meta name="referrer" content="no-referrer-when-downgrade">
   
   
-  <title>Java并发 | 原子操作与CAS原理 - ghb-coder&#39;s Blog</title>
+  <title>Java骞跺彂 | 鍘熷瓙鎿嶄綔涓嶤AS鍘熺悊 - ghb-coder&#39;s Blog</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -137,9 +137,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/categories/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/" target="_self">
+              <a class="nav-link" href="/categories/%E6%8A%80%E6%9C%AF%E6%96%87%E7%AB%A0/" target="_self">
                 <i class="iconfont icon-code"></i>
-                <span>软件开发</span>
+                <span>技术文章</span>
               </a>
             </li>
           
@@ -150,7 +150,7 @@
           
             <li class="nav-item">
               <a class="nav-link" href="/categories/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0/" target="_self">
-                <i class="iconfont icon-book-fill"></i>
+                <i class="iconfont icon-category-fill"></i>
                 <span>读书札记</span>
               </a>
             </li>
@@ -225,10 +225,10 @@
           
           
             <div class="col-4 mobile-grid-cell">
-              <a href="/categories/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/" target="_self">
+              <a href="/categories/%E6%8A%80%E6%9C%AF%E6%96%87%E7%AB%A0/" target="_self">
                 <div class="mobile-grid-item">
                   <i class="iconfont icon-code"></i>
-                  <span>软件开发</span>
+                  <span>技术文章</span>
                 </div>
               </a>
             </div>
@@ -241,7 +241,7 @@
             <div class="col-4 mobile-grid-cell">
               <a href="/categories/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0/" target="_self">
                 <div class="mobile-grid-item">
-                  <i class="iconfont icon-book-fill"></i>
+                  <i class="iconfont icon-category-fill"></i>
                   <span>读书札记</span>
                 </div>
               </a>
@@ -312,7 +312,7 @@
       <div class="banner-text text-center fade-in-up">
         <div class="h2">
           
-            <span id="subtitle" data-typed-text="Java并发 | 原子操作与CAS原理"></span>
+            <span id="subtitle" data-typed-text="Java骞跺彂 | 鍘熷瓙鎿嶄綔涓嶤AS鍘熺悊"></span>
           
         </div>
 
@@ -335,7 +335,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          1.2k 字
+          1.4k 字
         
       </span>
     
@@ -346,7 +346,7 @@
         
         
         
-          11 分钟
+          12 分钟
         
       </span>
     
@@ -385,39 +385,33 @@
       <div class="container nopadding-x-md" id="board-ctn">
         <div id="board">
           <article class="post-content mx-auto">
-            <h1 id="seo-header">Java并发 | 原子操作与CAS原理</h1>
+            <h1 id="seo-header">Java骞跺彂 | 鍘熷瓙鎿嶄綔涓嶤AS鍘熺悊</h1>
             
             
               <div class="markdown-body">
                 
-                <h2 id="原子操作概述"><a href="#原子操作概述" class="headerlink" title="原子操作概述"></a>原子操作概述</h2><p>原子操作是指不可中断的操作，要么全部执行成功，要么全部不执行。在并发编程中，原子操作是保证线程安全的基础。</p>
-<h2 id="CAS-原理"><a href="#CAS-原理" class="headerlink" title="CAS 原理"></a>CAS 原理</h2><h3 id="1-什么是-CAS"><a href="#1-什么是-CAS" class="headerlink" title="1. 什么是 CAS"></a>1. 什么是 CAS</h3><p>CAS（Compare-And-Swap）是一种乐观锁机制，通过硬件指令实现原子操作。</p>
-<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// CAS 操作的三个参数</span><br><span class="hljs-comment">// 1. 内存位置 (V)</span><br><span class="hljs-comment">// 2. 预期原值 (A)</span><br><span class="hljs-comment">// 3. 新值 (B)</span><br><br><span class="hljs-comment">// 操作逻辑</span><br><span class="hljs-keyword">if</span> (V == A) &#123;<br>    V = B;<br>    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;<br>&#125; <span class="hljs-keyword">else</span> &#123;<br>    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
+                <h2 id="鍘熷瓙鎿嶄綔姒傝堪"><a href="#鍘熷瓙鎿嶄綔姒傝堪" class="headerlink" title="鍘熷瓙鎿嶄綔姒傝堪"></a>鍘熷瓙鎿嶄綔姒傝堪</h2><p>鍘熷瓙鎿嶄綔鏄寚涓嶅彲涓柇鐨勬搷浣滐紝瑕佷箞鍏ㄩ儴鎵ц鎴愬姛锛岃涔堝叏閮ㄤ笉鎵ц銆傚湪骞跺彂缂栫▼涓紝鍘熷瓙鎿嶄綔鏄繚璇佺嚎绋嬪畨鍏ㄧ殑鍩虹銆?</p>
+<h2 id="CAS-鍘熺悊"><a href="#CAS-鍘熺悊" class="headerlink" title="CAS 鍘熺悊"></a>CAS 鍘熺悊</h2><h3 id="1-浠€涔堟槸-CAS"><a href="#1-浠€涔堟槸-CAS" class="headerlink" title="1. 浠€涔堟槸 CAS"></a>1. 浠€涔堟槸 CAS</h3><p>CAS锛圕ompare-And-Swap锛夋槸涓€绉嶄箰瑙傞攣鏈哄埗锛岄€氳繃纭欢鎸囦护瀹炵幇鍘熷瓙鎿嶄綔銆?</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-comment">// CAS 鎿嶄綔鐨勪笁涓弬鏁?// 1. 鍐呭瓨浣嶇疆 (V)</span><br><span class="hljs-comment">// 2. 棰勬湡鍘熷€?(A)</span><br><span class="hljs-comment">// 3. 鏂板€?(B)</span><br><br><span class="hljs-comment">// 鎿嶄綔閫昏緫</span><br><span class="hljs-keyword">if</span> (V == A) &#123;<br>    V = B;<br>    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;<br>&#125; <span class="hljs-keyword">else</span> &#123;<br>    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
 
-<h3 id="2-Java-中的-CAS-实现"><a href="#2-Java-中的-CAS-实现" class="headerlink" title="2. Java 中的 CAS 实现"></a>2. Java 中的 CAS 实现</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">import</span> java.util.concurrent.atomic.AtomicInteger;<br><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">CasExample</span> &#123;<br>    <span class="hljs-keyword">private</span> <span class="hljs-keyword">static</span> <span class="hljs-type">AtomicInteger</span> <span class="hljs-variable">counter</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">AtomicInteger</span>(<span class="hljs-number">0</span>);<br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">increment</span><span class="hljs-params">()</span> &#123;<br>        <span class="hljs-comment">// CAS 操作</span><br>        <span class="hljs-type">int</span> expect;<br>        <span class="hljs-type">int</span> update;<br>        <span class="hljs-keyword">do</span> &#123;<br>            expect = counter.get();<br>            update = expect + <span class="hljs-number">1</span>;<br>        &#125; <span class="hljs-keyword">while</span> (!counter.compareAndSet(expect, update));<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
+<h3 id="2-Java-涓殑-CAS-瀹炵幇"><a href="#2-Java-涓殑-CAS-瀹炵幇" class="headerlink" title="2. Java 涓殑 CAS 瀹炵幇"></a>2. Java 涓殑 CAS 瀹炵幇</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">import</span> java.util.concurrent.atomic.AtomicInteger;<br><br><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">CasExample</span> &#123;<br>    <span class="hljs-keyword">private</span> <span class="hljs-keyword">static</span> <span class="hljs-type">AtomicInteger</span> <span class="hljs-variable">counter</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">AtomicInteger</span>(<span class="hljs-number">0</span>);<br>    <br>    <span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-keyword">void</span> <span class="hljs-title function_">increment</span><span class="hljs-params">()</span> &#123;<br>        <span class="hljs-comment">// CAS 鎿嶄綔</span><br>        <span class="hljs-type">int</span> expect;<br>        <span class="hljs-type">int</span> update;<br>        <span class="hljs-keyword">do</span> &#123;<br>            expect = counter.get();<br>            update = expect + <span class="hljs-number">1</span>;<br>        &#125; <span class="hljs-keyword">while</span> (!counter.compareAndSet(expect, update));<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
 
-<h3 id="3-ABA-问题"><a href="#3-ABA-问题" class="headerlink" title="3. ABA 问题"></a>3. ABA 问题</h3><p><strong>问题描述</strong>：当一个值从 A 变为 B，再变回 A 时，CAS 会认为值没有变化。</p>
-<p><strong>解决方案</strong>：</p>
-<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">import</span> java.util.concurrent.atomic.AtomicStampedReference;<br><br><span class="hljs-comment">// 使用版本号解决 ABA 问题</span><br>AtomicStampedReference&lt;String&gt; ref = <br>    <span class="hljs-keyword">new</span> <span class="hljs-title class_">AtomicStampedReference</span>&lt;&gt;(<span class="hljs-string">&quot;A&quot;</span>, <span class="hljs-number">1</span>);<br><br><span class="hljs-comment">// 更新时同时检查版本号</span><br><span class="hljs-type">int</span> <span class="hljs-variable">stamp</span> <span class="hljs-operator">=</span> ref.getStamp();<br><span class="hljs-type">boolean</span> <span class="hljs-variable">success</span> <span class="hljs-operator">=</span> ref.compareAndSet(<span class="hljs-string">&quot;A&quot;</span>, <span class="hljs-string">&quot;B&quot;</span>, stamp, stamp + <span class="hljs-number">1</span>);<br></code></pre></td></tr></table></figure>
+<h3 id="3-ABA-闂"><a href="#3-ABA-闂" class="headerlink" title="3. ABA 闂"></a>3. ABA 闂</h3><p><strong>闂鎻忚堪</strong>锛氬綋涓€涓€间粠 A 鍙樹负 B锛屽啀鍙樺洖 A 鏃讹紝CAS 浼氳涓哄€兼病鏈夊彉鍖栥€?<br><strong>瑙ｅ喅鏂规</strong>锛?</p>
+<figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">import</span> java.util.concurrent.atomic.AtomicStampedReference;<br><br><span class="hljs-comment">// 浣跨敤鐗堟湰鍙疯В鍐?ABA 闂</span><br>AtomicStampedReference&lt;String&gt; ref = <br>    <span class="hljs-keyword">new</span> <span class="hljs-title class_">AtomicStampedReference</span>&lt;&gt;(<span class="hljs-string">&quot;A&quot;</span>, <span class="hljs-number">1</span>);<br><br><span class="hljs-comment">// 鏇存柊鏃跺悓鏃舵鏌ョ増鏈彿</span><br><span class="hljs-type">int</span> <span class="hljs-variable">stamp</span> <span class="hljs-operator">=</span> ref.getStamp();<br><span class="hljs-type">boolean</span> <span class="hljs-variable">success</span> <span class="hljs-operator">=</span> ref.compareAndSet(<span class="hljs-string">&quot;A&quot;</span>, <span class="hljs-string">&quot;B&quot;</span>, stamp, stamp + <span class="hljs-number">1</span>);<br></code></pre></td></tr></table></figure>
 
-<h2 id="原子类应用"><a href="#原子类应用" class="headerlink" title="原子类应用"></a>原子类应用</h2><h3 id="1-基本类型原子类"><a href="#1-基本类型原子类" class="headerlink" title="1. 基本类型原子类"></a>1. 基本类型原子类</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java">AtomicInteger<br>AtomicLong  <br>AtomicBoolean<br></code></pre></td></tr></table></figure>
+<h2 id="鍘熷瓙绫诲簲鐢"><a href="#鍘熷瓙绫诲簲鐢" class="headerlink" title="鍘熷瓙绫诲簲鐢?"></a>鍘熷瓙绫诲簲鐢?</h2><h3 id="1-鍩烘湰绫诲瀷鍘熷瓙绫"><a href="#1-鍩烘湰绫诲瀷鍘熷瓙绫" class="headerlink" title="1. 鍩烘湰绫诲瀷鍘熷瓙绫?"></a>1. 鍩烘湰绫诲瀷鍘熷瓙绫?</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java">AtomicInteger<br>AtomicLong  <br>AtomicBoolean<br></code></pre></td></tr></table></figure>
 
-<h3 id="2-数组类型原子类"><a href="#2-数组类型原子类" class="headerlink" title="2. 数组类型原子类"></a>2. 数组类型原子类</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java">AtomicIntegerArray<br>AtomicLongArray<br>AtomicReferenceArray<br></code></pre></td></tr></table></figure>
+<h3 id="2-鏁扮粍绫诲瀷鍘熷瓙绫"><a href="#2-鏁扮粍绫诲瀷鍘熷瓙绫" class="headerlink" title="2. 鏁扮粍绫诲瀷鍘熷瓙绫?"></a>2. 鏁扮粍绫诲瀷鍘熷瓙绫?</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java">AtomicIntegerArray<br>AtomicLongArray<br>AtomicReferenceArray<br></code></pre></td></tr></table></figure>
 
-<h3 id="3-引用类型原子类"><a href="#3-引用类型原子类" class="headerlink" title="3. 引用类型原子类"></a>3. 引用类型原子类</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java">AtomicReference&lt;V&gt;<br>AtomicMarkableReference&lt;V&gt;<br>AtomicStampedReference&lt;V&gt;<br></code></pre></td></tr></table></figure>
+<h3 id="3-寮曠敤绫诲瀷鍘熷瓙绫"><a href="#3-寮曠敤绫诲瀷鍘熷瓙绫" class="headerlink" title="3. 寮曠敤绫诲瀷鍘熷瓙绫?"></a>3. 寮曠敤绫诲瀷鍘熷瓙绫?</h3><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs java">AtomicReference&lt;V&gt;<br>AtomicMarkableReference&lt;V&gt;<br>AtomicStampedReference&lt;V&gt;<br></code></pre></td></tr></table></figure>
 
-<h2 id="CAS-的优缺点"><a href="#CAS-的优缺点" class="headerlink" title="CAS 的优缺点"></a>CAS 的优缺点</h2><p><strong>优点</strong>：</p>
+<h2 id="CAS-鐨勪紭缂虹偣"><a href="#CAS-鐨勪紭缂虹偣" class="headerlink" title="CAS 鐨勪紭缂虹偣"></a>CAS 鐨勪紭缂虹偣</h2><p><strong>浼樼偣</strong>锛?- 鏃犻攣鎿嶄綔锛屾€ц兘楂?- 閬垮厤姝婚攣</p>
+<p><strong>缂虹偣</strong>锛?- ABA 闂</p>
 <ul>
-<li>无锁操作，性能高</li>
-<li>避免死锁</li>
+<li>鑷棆娑堣€?CPU</li>
+<li>鍙兘淇濊瘉鍗曚釜鍙橀噺鐨勫師瀛愭€?</li>
 </ul>
-<p><strong>缺点</strong>：</p>
-<ul>
-<li>ABA 问题</li>
-<li>自旋消耗 CPU</li>
-<li>只能保证单个变量的原子性</li>
-</ul>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>CAS 是并发编程中非常重要的技术，理解其原理对于编写高效的并发代码至关重要。</p>
+<h2 id="鎬荤粨"><a href="#鎬荤粨" class="headerlink" title="鎬荤粨"></a>鎬荤粨</h2><p>CAS 鏄苟鍙戠紪绋嬩腑闈炲父閲嶈鐨勬妧鏈紝鐞嗚В鍏跺師鐞嗗浜庣紪鍐欓珮鏁堢殑骞跺彂浠ｇ爜鑷冲叧閲嶈銆</p>
 
                 
               </div>
@@ -436,15 +430,8 @@
     
       <span class="category-chain">
         
-  <a href="/categories/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/" class="category-chain-item">软件开发</a>
+  <a href="/categories/%E6%8A%80%E6%9C%AF%E6%96%87%E7%AB%A0/" class="category-chain-item">技术文章</a>
   
-  
-    <span>></span>
-    
-  <a href="/categories/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/Java%E5%B9%B6%E5%8F%91/" class="category-chain-item">Java并发</a>
-  
-  
-
   
 
       </span>
@@ -458,7 +445,7 @@
     <div class="post-meta">
       <i class="iconfont icon-tags"></i>
       
-        <a href="/tags/Java%E5%B9%B6%E5%8F%91/" class="print-no-link">#Java并发</a>
+        <a href="/tags/Java%E9%AA%9E%E8%B7%BA%E5%BD%82/" class="print-no-link">#Java骞跺彂</a>
       
         <a href="/tags/CAS/" class="print-no-link">#CAS</a>
       
@@ -474,7 +461,7 @@
 
   <div class="license-box my-3">
     <div class="license-title">
-      <div>Java并发 | 原子操作与CAS原理</div>
+      <div>Java骞跺彂 | 鍘熷瓙鎿嶄綔涓嶤AS鍘熺悊</div>
       <div>http://example.com/posts/Java并发-原子操作与CAS原理/</div>
     </div>
     <div class="license-meta">
@@ -519,9 +506,9 @@
                   <article class="post-prev col-6">
                     
                     
-                      <a href="/posts/%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E4%B8%8E%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8%E8%AF%A6%E8%A7%A3/" title="并发编程与线程安全详解">
+                      <a href="/posts/%E5%88%86%E5%B8%83%E5%BC%8F-%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%A1%88/" title="鍒嗗竷寮?| 鍒嗗竷寮忛攣瀹炵幇鏂规">
                         <i class="iconfont icon-arrowleft"></i>
-                        <span class="hidden-mobile">并发编程与线程安全详解</span>
+                        <span class="hidden-mobile">鍒嗗竷寮?| 鍒嗗竷寮忛攣瀹炵幇鏂规</span>
                         <span class="visible-mobile">上一篇</span>
                       </a>
                     
@@ -529,8 +516,8 @@
                   <article class="post-next col-6">
                     
                     
-                      <a href="/posts/JVM%20%E5%86%85%E5%AD%98%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%9E%83%E5%9C%BE%E5%9B%9E%E6%94%B6%E6%9C%BA%E5%88%B6/" title="JVM 内存模型与垃圾回收机制">
-                        <span class="hidden-mobile">JVM 内存模型与垃圾回收机制</span>
+                      <a href="/posts/JVM-%E5%9E%83%E5%9C%BE%E6%94%B6%E9%9B%86%E5%99%A8%E8%AF%A6%E8%A7%A3%E4%B8%8E%E9%80%89%E5%9E%8B%E6%8C%87%E5%8D%97/" title="JVM | 鍨冨溇鏀堕泦鍣ㄨ瑙ｄ笌閫夊瀷鎸囧崡">
+                        <span class="hidden-mobile">JVM | 鍨冨溇鏀堕泦鍣ㄨ瑙ｄ笌閫夊瀷鎸囧崡</span>
                         <span class="visible-mobile">下一篇</span>
                         <i class="iconfont icon-arrowright"></i>
                       </a>

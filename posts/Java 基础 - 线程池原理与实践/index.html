@@ -19,25 +19,23 @@
   <meta name="author" content="ghb-coder">
   <meta name="keywords" content="">
   
-    <meta name="description" content="什么是线程池线程池是一种基于池化思想管理线程的工具，它将线程统一管理和复用，避免频繁创建和销毁线程带来的性能开销。 线程池的优势 降低资源消耗：通过复用已存在的线程，减少线程创建和销毁的开销 提高响应速度：任务到达时无需等待线程创建即可立即执行 便于管理：统一管理线程的创建、销毁和监控  ThreadPoolExecutor 核心参数123456789public ThreadPoolExecut">
+    <meta name="description" content="title: Java 鍩虹 - 绾跨▼姹犲師鐞嗕笌瀹炶返date: 2024-01-15 10:00:00categories:  技术文章tags:  Java鍩虹 绾跨▼姹?—  浠€涔堟槸绾跨▼姹?绾跨▼姹犳槸涓€绉嶅熀浜庢睜鍖栨€濇兂绠＄悊绾跨▼鐨勫伐鍏凤紝瀹冨皢绾跨▼缁熶竴绠＄悊鍜屽鐢紝閬垮厤棰戠箒鍒涘缓鍜岄攢姣佺嚎绋嬪甫鏉ョ殑鎬ц兘寮€閿€銆? 绾跨▼姹犵殑浼樺娍 **闄嶄">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Java 基础 - 线程池原理与实践">
+<meta property="og:title" content="ghb-coder&#39;s Blog">
 <meta property="og:url" content="http://example.com/posts/Java%20%E5%9F%BA%E7%A1%80%20-%20%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5/index.html">
 <meta property="og:site_name" content="ghb-coder&#39;s Blog">
-<meta property="og:description" content="什么是线程池线程池是一种基于池化思想管理线程的工具，它将线程统一管理和复用，避免频繁创建和销毁线程带来的性能开销。 线程池的优势 降低资源消耗：通过复用已存在的线程，减少线程创建和销毁的开销 提高响应速度：任务到达时无需等待线程创建即可立即执行 便于管理：统一管理线程的创建、销毁和监控  ThreadPoolExecutor 核心参数123456789public ThreadPoolExecut">
+<meta property="og:description" content="title: Java 鍩虹 - 绾跨▼姹犲師鐞嗕笌瀹炶返date: 2024-01-15 10:00:00categories:  技术文章tags:  Java鍩虹 绾跨▼姹?—  浠€涔堟槸绾跨▼姹?绾跨▼姹犳槸涓€绉嶅熀浜庢睜鍖栨€濇兂绠＄悊绾跨▼鐨勫伐鍏凤紝瀹冨皢绾跨▼缁熶竴绠＄悊鍜屽鐢紝閬垮厤棰戠箒鍒涘缓鍜岄攢姣佺嚎绋嬪甫鏉ョ殑鎬ц兘寮€閿€銆? 绾跨▼姹犵殑浼樺娍 **闄嶄">
 <meta property="og:locale" content="zh_CN">
-<meta property="article:published_time" content="2024-01-15T02:00:00.000Z">
-<meta property="article:modified_time" content="2026-06-06T14:43:49.470Z">
+<meta property="article:published_time" content="2026-06-06T09:03:12.420Z">
+<meta property="article:modified_time" content="2026-06-07T09:30:01.797Z">
 <meta property="article:author" content="ghb-coder">
-<meta property="article:tag" content="Java基础">
-<meta property="article:tag" content="线程池">
 <meta name="twitter:card" content="summary_large_image">
   
   
     <meta name="referrer" content="no-referrer-when-downgrade">
   
   
-  <title>Java 基础 - 线程池原理与实践 - ghb-coder&#39;s Blog</title>
+  <title>ghb-coder&#39;s Blog</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -136,9 +134,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/categories/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/" target="_self">
+              <a class="nav-link" href="/categories/%E6%8A%80%E6%9C%AF%E6%96%87%E7%AB%A0/" target="_self">
                 <i class="iconfont icon-code"></i>
-                <span>软件开发</span>
+                <span>技术文章</span>
               </a>
             </li>
           
@@ -149,7 +147,7 @@
           
             <li class="nav-item">
               <a class="nav-link" href="/categories/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0/" target="_self">
-                <i class="iconfont icon-book-fill"></i>
+                <i class="iconfont icon-category-fill"></i>
                 <span>读书札记</span>
               </a>
             </li>
@@ -224,10 +222,10 @@
           
           
             <div class="col-4 mobile-grid-cell">
-              <a href="/categories/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/" target="_self">
+              <a href="/categories/%E6%8A%80%E6%9C%AF%E6%96%87%E7%AB%A0/" target="_self">
                 <div class="mobile-grid-item">
                   <i class="iconfont icon-code"></i>
-                  <span>软件开发</span>
+                  <span>技术文章</span>
                 </div>
               </a>
             </div>
@@ -240,7 +238,7 @@
             <div class="col-4 mobile-grid-cell">
               <a href="/categories/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0/" target="_self">
                 <div class="mobile-grid-item">
-                  <i class="iconfont icon-book-fill"></i>
+                  <i class="iconfont icon-category-fill"></i>
                   <span>读书札记</span>
                 </div>
               </a>
@@ -311,7 +309,7 @@
       <div class="banner-text text-center fade-in-up">
         <div class="h2">
           
-            <span id="subtitle" data-typed-text="Java 基础 - 线程池原理与实践"></span>
+            <span id="subtitle" data-typed-text=""></span>
           
         </div>
 
@@ -322,8 +320,8 @@
     
       <span class="post-meta">
         <i class="iconfont icon-date-fill" aria-hidden="true"></i>
-        <time datetime="2024-01-15 10:00" pubdate>
-          2024年1月15日 上午
+        <time datetime="2026-06-06 17:03" pubdate>
+          2026年6月6日 下午
         </time>
       </span>
     
@@ -334,7 +332,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          965 字
+          1.3k 字
         
       </span>
     
@@ -345,7 +343,7 @@
         
         
         
-          9 分钟
+          11 分钟
         
       </span>
     
@@ -384,35 +382,39 @@
       <div class="container nopadding-x-md" id="board-ctn">
         <div id="board">
           <article class="post-content mx-auto">
-            <h1 id="seo-header">Java 基础 - 线程池原理与实践</h1>
+            <h1 id="seo-header"></h1>
             
             
               <div class="markdown-body">
                 
-                <h2 id="什么是线程池"><a href="#什么是线程池" class="headerlink" title="什么是线程池"></a>什么是线程池</h2><p>线程池是一种基于池化思想管理线程的工具，它将线程统一管理和复用，避免频繁创建和销毁线程带来的性能开销。</p>
-<h2 id="线程池的优势"><a href="#线程池的优势" class="headerlink" title="线程池的优势"></a>线程池的优势</h2><ol>
-<li><strong>降低资源消耗</strong>：通过复用已存在的线程，减少线程创建和销毁的开销</li>
-<li><strong>提高响应速度</strong>：任务到达时无需等待线程创建即可立即执行</li>
-<li><strong>便于管理</strong>：统一管理线程的创建、销毁和监控</li>
+                <hr>
+<p>title: Java 鍩虹 - 绾跨▼姹犲師鐞嗕笌瀹炶返<br>date: 2024-01-15 10:00:00<br>categories:<br>  技术文章<br>tags:</p>
+<ul>
+<li>Java鍩虹</li>
+<li>绾跨▼姹?—</li>
+</ul>
+<h2 id="浠€涔堟槸绾跨▼姹"><a href="#浠€涔堟槸绾跨▼姹" class="headerlink" title="浠€涔堟槸绾跨▼姹?"></a>浠€涔堟槸绾跨▼姹?</h2><p>绾跨▼姹犳槸涓€绉嶅熀浜庢睜鍖栨€濇兂绠＄悊绾跨▼鐨勫伐鍏凤紝瀹冨皢绾跨▼缁熶竴绠＄悊鍜屽鐢紝閬垮厤棰戠箒鍒涘缓鍜岄攢姣佺嚎绋嬪甫鏉ョ殑鎬ц兘寮€閿€銆?</p>
+<h2 id="绾跨▼姹犵殑浼樺娍"><a href="#绾跨▼姹犵殑浼樺娍" class="headerlink" title="绾跨▼姹犵殑浼樺娍"></a>绾跨▼姹犵殑浼樺娍</h2><ol>
+<li>**闄嶄綆璧勬簮娑堣€?*锛氶€氳繃澶嶇敤宸插瓨鍦ㄧ殑绾跨▼锛屽噺灏戠嚎绋嬪垱寤哄拰閿€姣佺殑寮€閿€</li>
+<li><strong>鎻愰珮鍝嶅簲閫熷害</strong>锛氫换鍔″埌杈炬椂鏃犻渶绛夊緟绾跨▼鍒涘缓鍗冲彲绔嬪嵆鎵ц</li>
+<li><strong>渚夸簬绠＄悊</strong>锛氱粺涓€绠＄悊绾跨▼鐨勫垱寤恒€侀攢姣佸拰鐩戞帶</li>
 </ol>
-<h2 id="ThreadPoolExecutor-核心参数"><a href="#ThreadPoolExecutor-核心参数" class="headerlink" title="ThreadPoolExecutor 核心参数"></a>ThreadPoolExecutor 核心参数</h2><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-title function_">ThreadPoolExecutor</span><span class="hljs-params">(</span><br><span class="hljs-params">    <span class="hljs-type">int</span> corePoolSize,        // 核心线程数</span><br><span class="hljs-params">    <span class="hljs-type">int</span> maximumPoolSize,     // 最大线程数</span><br><span class="hljs-params">    <span class="hljs-type">long</span> keepAliveTime,      // 空闲线程存活时间</span><br><span class="hljs-params">    TimeUnit unit,           // 时间单位</span><br><span class="hljs-params">    BlockingQueue&lt;Runnable&gt; workQueue,  // 任务队列</span><br><span class="hljs-params">    ThreadFactory threadFactory,         // 线程工厂</span><br><span class="hljs-params">    RejectedExecutionHandler handler     // 拒绝策略</span><br><span class="hljs-params">)</span><br></code></pre></td></tr></table></figure>
+<h2 id="ThreadPoolExecutor-鏍稿績鍙傛暟"><a href="#ThreadPoolExecutor-鏍稿績鍙傛暟" class="headerlink" title="ThreadPoolExecutor 鏍稿績鍙傛暟"></a>ThreadPoolExecutor 鏍稿績鍙傛暟</h2><figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-keyword">public</span> <span class="hljs-title function_">ThreadPoolExecutor</span><span class="hljs-params">(</span><br><span class="hljs-params">    <span class="hljs-type">int</span> corePoolSize,        // 鏍稿績绾跨▼鏁?    <span class="hljs-type">int</span> maximumPoolSize,     // 鏈€澶х嚎绋嬫暟</span><br><span class="hljs-params">    <span class="hljs-type">long</span> keepAliveTime,      // 绌洪棽绾跨▼瀛樻椿鏃堕棿</span><br><span class="hljs-params">    TimeUnit unit,           // 鏃堕棿鍗曚綅</span><br><span class="hljs-params">    BlockingQueue&lt;Runnable&gt; workQueue,  // 浠诲姟闃熷垪</span><br><span class="hljs-params">    ThreadFactory threadFactory,         // 绾跨▼宸ュ巶</span><br><span class="hljs-params">    RejectedExecutionHandler handler     // 鎷掔粷绛栫暐</span><br><span class="hljs-params">)</span><br></code></pre></td></tr></table></figure>
 
-<h2 id="常用线程池类型"><a href="#常用线程池类型" class="headerlink" title="常用线程池类型"></a>常用线程池类型</h2><h3 id="FixedThreadPool"><a href="#FixedThreadPool" class="headerlink" title="FixedThreadPool"></a>FixedThreadPool</h3><p>固定大小的线程池，核心线程数等于最大线程数：</p>
+<h2 id="甯哥敤绾跨▼姹犵被鍨"><a href="#甯哥敤绾跨▼姹犵被鍨" class="headerlink" title="甯哥敤绾跨▼姹犵被鍨?"></a>甯哥敤绾跨▼姹犵被鍨?</h2><h3 id="FixedThreadPool"><a href="#FixedThreadPool" class="headerlink" title="FixedThreadPool"></a>FixedThreadPool</h3><p>鍥哄畾澶у皬鐨勭嚎绋嬫睜锛屾牳蹇冪嚎绋嬫暟绛変簬鏈€澶х嚎绋嬫暟锛?</p>
 <figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">ExecutorService</span> <span class="hljs-variable">fixedThreadPool</span> <span class="hljs-operator">=</span> Executors.newFixedThreadPool(<span class="hljs-number">5</span>);<br></code></pre></td></tr></table></figure>
 
-<h3 id="CachedThreadPool"><a href="#CachedThreadPool" class="headerlink" title="CachedThreadPool"></a>CachedThreadPool</h3><p>可缓存的线程池，根据需求自动调整线程数量：</p>
+<h3 id="CachedThreadPool"><a href="#CachedThreadPool" class="headerlink" title="CachedThreadPool"></a>CachedThreadPool</h3><p>鍙紦瀛樼殑绾跨▼姹狅紝鏍规嵁闇€姹傝嚜鍔ㄨ皟鏁寸嚎绋嬫暟閲忥細</p>
 <figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">ExecutorService</span> <span class="hljs-variable">cachedThreadPool</span> <span class="hljs-operator">=</span> Executors.newCachedThreadPool();<br></code></pre></td></tr></table></figure>
 
-<h3 id="SingleThreadExecutor"><a href="#SingleThreadExecutor" class="headerlink" title="SingleThreadExecutor"></a>SingleThreadExecutor</h3><p>单线程执行器，保证任务按顺序执行：</p>
+<h3 id="SingleThreadExecutor"><a href="#SingleThreadExecutor" class="headerlink" title="SingleThreadExecutor"></a>SingleThreadExecutor</h3><p>鍗曠嚎绋嬫墽琛屽櫒锛屼繚璇佷换鍔℃寜椤哄簭鎵ц锛?</p>
 <figure class="highlight java"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs java"><span class="hljs-type">ExecutorService</span> <span class="hljs-variable">singleThreadExecutor</span> <span class="hljs-operator">=</span> Executors.newSingleThreadExecutor();<br></code></pre></td></tr></table></figure>
 
-<h2 id="线程池使用建议"><a href="#线程池使用建议" class="headerlink" title="线程池使用建议"></a>线程池使用建议</h2><ol>
-<li><strong>合理设置核心参数</strong>：根据业务场景和硬件配置调整线程池大小</li>
-<li><strong>选择合适的任务队列</strong>：根据任务特性选择 ArrayBlockingQueue 或 LinkedBlockingQueue</li>
-<li><strong>设置拒绝策略</strong>：避免任务过多导致系统崩溃</li>
-<li><strong>监控线程池状态</strong>：定期检查线程池运行状态，及时发现问题</li>
+<h2 id="绾跨▼姹犱娇鐢ㄥ缓璁"><a href="#绾跨▼姹犱娇鐢ㄥ缓璁" class="headerlink" title="绾跨▼姹犱娇鐢ㄥ缓璁?"></a>绾跨▼姹犱娇鐢ㄥ缓璁?</h2><ol>
+<li><strong>鍚堢悊璁剧疆鏍稿績鍙傛暟</strong>锛氭牴鎹笟鍔″満鏅拰纭欢閰嶇疆璋冩暣绾跨▼姹犲ぇ灏?2. <strong>閫夋嫨鍚堥€傜殑浠诲姟闃熷垪</strong>锛氭牴鎹换鍔＄壒鎬ч€夋嫨 ArrayBlockingQueue 鎴?LinkedBlockingQueue</li>
+<li><strong>璁剧疆鎷掔粷绛栫暐</strong>锛氶伩鍏嶄换鍔¤繃澶氬鑷寸郴缁熷穿婧?4. **鐩戞帶绾跨▼姹犵姸鎬?*锛氬畾鏈熸鏌ョ嚎绋嬫睜杩愯鐘舵€侊紝鍙婃椂鍙戠幇闂</li>
 </ol>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>线程池是 Java 并发编程中非常重要的工具，合理使用线程池可以显著提升系统性能和稳定性。在实际开发中，建议使用 <code>ThreadPoolExecutor</code> 而非 <code>Executors</code> 工厂方法，以便更好地控制线程池行为。</p>
+<h2 id="鎬荤粨"><a href="#鎬荤粨" class="headerlink" title="鎬荤粨"></a>鎬荤粨</h2><p>绾跨▼姹犳槸 Java 骞跺彂缂栫▼涓潪甯搁噸瑕佺殑宸ュ叿锛屽悎鐞嗕娇鐢ㄧ嚎绋嬫睜鍙互鏄捐憲鎻愬崌绯荤粺鎬ц兘鍜岀ǔ瀹氭€с€傚湪瀹為檯寮€鍙戜腑锛屽缓璁娇鐢?<code>ThreadPoolExecutor</code> 鑰岄潪 <code>Executors</code> 宸ュ巶鏂规硶锛屼互渚挎洿濂藉湴鎺у埗绾跨▼姹犺涓恒€?</p>
 
                 
               </div>
@@ -421,43 +423,6 @@
             <div>
               <div class="post-metas my-3">
   
-    <div class="post-meta mr-3 d-flex align-items-center">
-      <i class="iconfont icon-category"></i>
-      
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/" class="category-chain-item">软件开发</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/Java%E5%9F%BA%E7%A1%80/" class="category-chain-item">Java基础</a>
-  
-  
-
-  
-
-      </span>
-    
-  
-</span>
-
-    </div>
-  
-  
-    <div class="post-meta">
-      <i class="iconfont icon-tags"></i>
-      
-        <a href="/tags/Java%E5%9F%BA%E7%A1%80/" class="print-no-link">#Java基础</a>
-      
-        <a href="/tags/%E7%BA%BF%E7%A8%8B%E6%B1%A0/" class="print-no-link">#线程池</a>
-      
-    </div>
   
 </div>
 
@@ -467,7 +432,7 @@
 
   <div class="license-box my-3">
     <div class="license-title">
-      <div>Java 基础 - 线程池原理与实践</div>
+      <div></div>
       <div>http://example.com/posts/Java 基础 - 线程池原理与实践/</div>
     </div>
     <div class="license-meta">
@@ -480,7 +445,7 @@
       
         <div class="license-meta-item license-meta-date">
           <div>发布于</div>
-          <div>2024年1月15日</div>
+          <div>2026年6月6日</div>
         </div>
       
       
@@ -512,9 +477,9 @@
                   <article class="post-prev col-6">
                     
                     
-                      <a href="/posts/Java%E5%9F%BA%E7%A1%80-%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5/" title="Java基础-线程池原理与实践">
+                      <a href="/posts/%E5%B9%B6%E5%8F%91%E7%BC%96%E7%A8%8B%E4%B8%8E%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8%E8%AF%A6%E8%A7%A3/" title="">
                         <i class="iconfont icon-arrowleft"></i>
-                        <span class="hidden-mobile">Java基础-线程池原理与实践</span>
+                        <span class="hidden-mobile"></span>
                         <span class="visible-mobile">上一篇</span>
                       </a>
                     
@@ -522,8 +487,8 @@
                   <article class="post-next col-6">
                     
                     
-                      <a href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0%20-%E3%80%8A%E4%BB%A3%E7%A0%81%E6%95%B4%E6%B4%81%E4%B9%8B%E9%81%93%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/" title="读书札记 -《代码整洁之道》读后感">
-                        <span class="hidden-mobile">读书札记 -《代码整洁之道》读后感</span>
+                      <a href="/posts/Java%E5%9F%BA%E7%A1%80-%E7%BA%BF%E7%A8%8B%E6%B1%A0%E5%8E%9F%E7%90%86%E4%B8%8E%E5%AE%9E%E8%B7%B5/" title="">
+                        <span class="hidden-mobile"></span>
                         <span class="visible-mobile">下一篇</span>
                         <i class="iconfont icon-arrowright"></i>
                       </a>
