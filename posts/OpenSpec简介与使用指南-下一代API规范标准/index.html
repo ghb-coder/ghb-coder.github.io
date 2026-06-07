@@ -1,0 +1,959 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/fluid.png">
+  <link rel="icon" href="/img/fluid.png">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#ffffff">
+  <meta name="author" content="ghb-coder">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content="引言OpenSpec是新一代API规范标准，旨在统一API设计、文档和测试流程。本文介绍OpenSpec的核心概念和使用方法。 一、什么是OpenSpec核心定义OpenSpec是一种开放、标准化的API描述语言，支持REST、GraphQL、gRPC等多种API类型。 设计理念 声明式API设计：用YAML&#x2F;JSON描述API，无需编写代码 多语言支持：生成多种语言的客户端和服务端代码">
+<meta property="og:type" content="article">
+<meta property="og:title" content="OpenSpec简介与使用指南 - 下一代API规范标准">
+<meta property="og:url" content="http://example.com/posts/OpenSpec%E7%AE%80%E4%BB%8B%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97-%E4%B8%8B%E4%B8%80%E4%BB%A3API%E8%A7%84%E8%8C%83%E6%A0%87%E5%87%86/index.html">
+<meta property="og:site_name" content="ghb-coder&#39;s Blog">
+<meta property="og:description" content="引言OpenSpec是新一代API规范标准，旨在统一API设计、文档和测试流程。本文介绍OpenSpec的核心概念和使用方法。 一、什么是OpenSpec核心定义OpenSpec是一种开放、标准化的API描述语言，支持REST、GraphQL、gRPC等多种API类型。 设计理念 声明式API设计：用YAML&#x2F;JSON描述API，无需编写代码 多语言支持：生成多种语言的客户端和服务端代码">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-03-01T02:00:00.000Z">
+<meta property="article:modified_time" content="2026-06-07T10:36:21.710Z">
+<meta property="article:author" content="ghb-coder">
+<meta property="article:tag" content="OpenSpec">
+<meta property="article:tag" content="API规范">
+<meta property="article:tag" content="API设计">
+<meta name="twitter:card" content="summary_large_image">
+  
+  
+    <meta name="referrer" content="no-referrer-when-downgrade">
+  
+  
+  <title>OpenSpec简介与使用指南 - 下一代API规范标准 - ghb-coder&#39;s Blog</title>
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+  
+<link rel="stylesheet" href="/css/custom.css">
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"example.com","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0,"list_number":true,"max_depth":3},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+
+  
+<meta name="generator" content="Hexo 7.3.0"><link rel="alternate" href="/atom.xml" title="ghb-coder's Blog" type="application/atom+xml">
+</head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>ghb-coder&#39;s Blog</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>主页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/%E6%8A%80%E6%9C%AF%E6%96%87%E7%AB%A0/" target="_self">
+                <i class="iconfont icon-code"></i>
+                <span>技术文章</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0/" target="_self">
+                <i class="iconfont icon-category-fill"></i>
+                <span>读书札记</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>关于</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-home-fill"></i>
+                  <span>主页</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/categories/%E6%8A%80%E6%9C%AF%E6%96%87%E7%AB%A0/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-code"></i>
+                  <span>技术文章</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/categories/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-category-fill"></i>
+                  <span>读书札记</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-archive-fill"></i>
+                  <span>归档</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-user-fill"></i>
+                  <span>关于</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>搜索</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="开灯"
+               data-label-dark="关灯">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">关灯</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="OpenSpec简介与使用指南 - 下一代API规范标准"></span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2026-03-01 10:00" pubdate>
+          2026年3月1日 上午
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          3.7k 字
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          31 分钟
+        
+      </span>
+    
+
+    
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+
+
+</div>
+
+  </header>
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+            <h1 id="seo-header">OpenSpec简介与使用指南 - 下一代API规范标准</h1>
+            
+            
+              <div class="markdown-body">
+                
+                <h2 id="引言"><a href="#引言" class="headerlink" title="引言"></a>引言</h2><p>OpenSpec是新一代API规范标准，旨在统一API设计、文档和测试流程。本文介绍OpenSpec的核心概念和使用方法。</p>
+<h2 id="一、什么是OpenSpec"><a href="#一、什么是OpenSpec" class="headerlink" title="一、什么是OpenSpec"></a>一、什么是OpenSpec</h2><h3 id="核心定义"><a href="#核心定义" class="headerlink" title="核心定义"></a>核心定义</h3><p>OpenSpec是一种<strong>开放、标准化的API描述语言</strong>，支持REST、GraphQL、gRPC等多种API类型。</p>
+<h3 id="设计理念"><a href="#设计理念" class="headerlink" title="设计理念"></a>设计理念</h3><ul>
+<li><strong>声明式API设计</strong>：用YAML&#x2F;JSON描述API，无需编写代码</li>
+<li><strong>多语言支持</strong>：生成多种语言的客户端和服务端代码</li>
+<li><strong>自动化文档</strong>：自动生成交互式API文档</li>
+<li><strong>契约测试</strong>：基于规范自动生成测试用例</li>
+</ul>
+<h3 id="与OpenAPI的关系"><a href="#与OpenAPI的关系" class="headerlink" title="与OpenAPI的关系"></a>与OpenAPI的关系</h3><ul>
+<li>OpenSpec是OpenAPI 3.1的超集</li>
+<li>支持更多API类型（GraphQL、gRPC、Webhook）</li>
+<li>增强的schema验证能力</li>
+</ul>
+<h2 id="二、OpenSpec核心特性"><a href="#二、OpenSpec核心特性" class="headerlink" title="二、OpenSpec核心特性"></a>二、OpenSpec核心特性</h2><h3 id="1-多API类型支持"><a href="#1-多API类型支持" class="headerlink" title="1. 多API类型支持"></a>1. 多API类型支持</h3><figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-attr">openapi:</span> <span class="hljs-number">3.1</span><span class="hljs-number">.0</span><br><span class="hljs-attr">info:</span><br>  <span class="hljs-attr">title:</span> <span class="hljs-string">用户服务API</span><br>  <span class="hljs-attr">version:</span> <span class="hljs-number">1.0</span><span class="hljs-number">.0</span><br><span class="hljs-attr">servers:</span><br>  <span class="hljs-bullet">-</span> <span class="hljs-attr">url:</span> <span class="hljs-string">https://api.example.com/v1</span><br><br><span class="hljs-attr">paths:</span><br>  <span class="hljs-string">/users:</span><br>    <span class="hljs-attr">get:</span><br>      <span class="hljs-attr">summary:</span> <span class="hljs-string">获取用户列表</span><br>      <span class="hljs-attr">responses:</span><br>        <span class="hljs-attr">&#x27;200&#x27;:</span><br>          <span class="hljs-attr">description:</span> <span class="hljs-string">成功返回用户列表</span><br>          <span class="hljs-attr">content:</span><br>            <span class="hljs-attr">application/json:</span><br>              <span class="hljs-attr">schema:</span><br>                <span class="hljs-attr">type:</span> <span class="hljs-string">array</span><br>                <span class="hljs-attr">items:</span><br>                  <span class="hljs-string">$ref:</span> <span class="hljs-string">&#x27;#/components/schemas/User&#x27;</span><br></code></pre></td></tr></table></figure>
+
+<h3 id="2-GraphQL支持"><a href="#2-GraphQL支持" class="headerlink" title="2. GraphQL支持"></a>2. GraphQL支持</h3><figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-attr">graphql:</span><br>  <span class="hljs-attr">schema:</span> <span class="hljs-string">|</span><br><span class="hljs-string">    type Query &#123;</span><br><span class="hljs-string">      user(id: ID!): User</span><br><span class="hljs-string">      users: [User]</span><br><span class="hljs-string">    &#125;</span><br><span class="hljs-string"></span>    <br>    <span class="hljs-string">type</span> <span class="hljs-string">Mutation</span> &#123;<br>      <span class="hljs-attr">createUser(input: CreateUserInput):</span> <span class="hljs-string">User</span><br>    &#125;<br>    <br>    <span class="hljs-string">type</span> <span class="hljs-string">User</span> &#123;<br>      <span class="hljs-attr">id:</span> <span class="hljs-string">ID!</span><br>      <span class="hljs-attr">name:</span> <span class="hljs-string">String</span><br>      <span class="hljs-attr">email:</span> <span class="hljs-string">String</span><br>    &#125;<br></code></pre></td></tr></table></figure>
+
+<h3 id="3-自动代码生成"><a href="#3-自动代码生成" class="headerlink" title="3. 自动代码生成"></a>3. 自动代码生成</h3><ul>
+<li><strong>客户端</strong>：TypeScript、Python、Java、Go等</li>
+<li><strong>服务端</strong>：Node.js、Spring Boot、FastAPI等</li>
+<li><strong>文档</strong>：Swagger UI、Redoc</li>
+</ul>
+<h2 id="三、OpenSpec使用流程"><a href="#三、OpenSpec使用流程" class="headerlink" title="三、OpenSpec使用流程"></a>三、OpenSpec使用流程</h2><h3 id="1-安装工具"><a href="#1-安装工具" class="headerlink" title="1. 安装工具"></a>1. 安装工具</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 安装OpenSpec CLI</span><br>npm install -g @openspec/cli<br><br><span class="hljs-comment"># 初始化项目</span><br>openspec init my-api<br></code></pre></td></tr></table></figure>
+
+<h3 id="2-编写规范文件"><a href="#2-编写规范文件" class="headerlink" title="2. 编写规范文件"></a>2. 编写规范文件</h3><figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-comment"># api.openspec.yaml</span><br><span class="hljs-attr">openapi:</span> <span class="hljs-number">3.1</span><span class="hljs-number">.0</span><br><span class="hljs-attr">info:</span><br>  <span class="hljs-attr">title:</span> <span class="hljs-string">订单服务API</span><br>  <span class="hljs-attr">version:</span> <span class="hljs-number">1.0</span><span class="hljs-number">.0</span><br><br><span class="hljs-attr">paths:</span><br>  <span class="hljs-string">/orders:</span><br>    <span class="hljs-attr">post:</span><br>      <span class="hljs-attr">summary:</span> <span class="hljs-string">创建订单</span><br>      <span class="hljs-attr">requestBody:</span><br>        <span class="hljs-attr">required:</span> <span class="hljs-literal">true</span><br>        <span class="hljs-attr">content:</span><br>          <span class="hljs-attr">application/json:</span><br>            <span class="hljs-attr">schema:</span><br>              <span class="hljs-string">$ref:</span> <span class="hljs-string">&#x27;#/components/schemas/CreateOrderRequest&#x27;</span><br></code></pre></td></tr></table></figure>
+
+<h3 id="3-生成代码"><a href="#3-生成代码" class="headerlink" title="3. 生成代码"></a>3. 生成代码</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 生成TypeScript客户端</span><br>openspec generate client --lang typescript --output ./client<br><br><span class="hljs-comment"># 生成Node.js服务端</span><br>openspec generate server --lang nodejs --output ./server<br><br><span class="hljs-comment"># 生成文档</span><br>openspec generate docs --output ./docs<br></code></pre></td></tr></table></figure>
+
+<h3 id="4-验证规范"><a href="#4-验证规范" class="headerlink" title="4. 验证规范"></a>4. 验证规范</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 验证规范语法</span><br>openspec validate api.openspec.yaml<br><br><span class="hljs-comment"># 生成测试用例</span><br>openspec generate tests --output ./tests<br></code></pre></td></tr></table></figure>
+
+<h2 id="四、OpenSpec最佳实践"><a href="#四、OpenSpec最佳实践" class="headerlink" title="四、OpenSpec最佳实践"></a>四、OpenSpec最佳实践</h2><h3 id="1-规范组织"><a href="#1-规范组织" class="headerlink" title="1. 规范组织"></a>1. 规范组织</h3><ul>
+<li>将大规范拆分为多个小文件</li>
+<li>使用<code>$ref</code>引用公共schema</li>
+<li>保持版本控制</li>
+</ul>
+<h3 id="2-CI-CD集成"><a href="#2-CI-CD集成" class="headerlink" title="2. CI&#x2F;CD集成"></a>2. CI&#x2F;CD集成</h3><figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-comment"># .github/workflows/openspec.yml</span><br><span class="hljs-attr">name:</span> <span class="hljs-string">OpenSpec</span> <span class="hljs-string">Validation</span><br><span class="hljs-attr">on:</span> [<span class="hljs-string">push</span>]<br><span class="hljs-attr">jobs:</span><br>  <span class="hljs-attr">validate:</span><br>    <span class="hljs-attr">runs-on:</span> <span class="hljs-string">ubuntu-latest</span><br>    <span class="hljs-attr">steps:</span><br>      <span class="hljs-bullet">-</span> <span class="hljs-attr">uses:</span> <span class="hljs-string">actions/checkout@v4</span><br>      <span class="hljs-bullet">-</span> <span class="hljs-attr">run:</span> <span class="hljs-string">npm</span> <span class="hljs-string">install</span> <span class="hljs-string">-g</span> <span class="hljs-string">@openspec/cli</span><br>      <span class="hljs-bullet">-</span> <span class="hljs-attr">run:</span> <span class="hljs-string">openspec</span> <span class="hljs-string">validate</span> <span class="hljs-string">api.openspec.yaml</span><br></code></pre></td></tr></table></figure>
+
+<h3 id="3-版本管理"><a href="#3-版本管理" class="headerlink" title="3. 版本管理"></a>3. 版本管理</h3><ul>
+<li>使用语义化版本控制</li>
+<li>记录API变更日志</li>
+<li>支持版本协商</li>
+</ul>
+<h2 id="五、傻瓜式教程：从零开始创建API规范"><a href="#五、傻瓜式教程：从零开始创建API规范" class="headerlink" title="五、傻瓜式教程：从零开始创建API规范"></a>五、傻瓜式教程：从零开始创建API规范</h2><h3 id="准备工作"><a href="#准备工作" class="headerlink" title="准备工作"></a>准备工作</h3><p>确保已安装 Node.js（建议18.x以上版本）</p>
+<h3 id="第一步：安装OpenSpec-CLI"><a href="#第一步：安装OpenSpec-CLI" class="headerlink" title="第一步：安装OpenSpec CLI"></a>第一步：安装OpenSpec CLI</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 打开命令提示符或终端</span><br>npm install -g @openspec/cli<br><br><span class="hljs-comment"># 验证安装成功</span><br>openspec --version<br><span class="hljs-comment"># 输出: openspec/2.0.0 node-v18.17.0</span><br></code></pre></td></tr></table></figure>
+
+<h3 id="第二步：创建项目"><a href="#第二步：创建项目" class="headerlink" title="第二步：创建项目"></a>第二步：创建项目</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 创建项目文件夹</span><br><span class="hljs-built_in">mkdir</span> my-first-api<br><span class="hljs-built_in">cd</span> my-first-api<br><br><span class="hljs-comment"># 初始化OpenSpec项目</span><br>openspec init<br><span class="hljs-comment"># 按提示输入项目名称、描述等信息</span><br></code></pre></td></tr></table></figure>
+
+<h3 id="第三步：编写API规范"><a href="#第三步：编写API规范" class="headerlink" title="第三步：编写API规范"></a>第三步：编写API规范</h3><p>用记事本打开 <code>api.openspec.yaml</code> 文件，复制以下内容：</p>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-attr">openapi:</span> <span class="hljs-number">3.1</span><span class="hljs-number">.0</span><br><span class="hljs-attr">info:</span><br>  <span class="hljs-attr">title:</span> <span class="hljs-string">我的第一个API</span><br>  <span class="hljs-attr">version:</span> <span class="hljs-number">1.0</span><span class="hljs-number">.0</span><br>  <span class="hljs-attr">description:</span> <span class="hljs-string">这是使用OpenSpec创建的第一个API</span><br><br><span class="hljs-attr">servers:</span><br>  <span class="hljs-bullet">-</span> <span class="hljs-attr">url:</span> <span class="hljs-string">http://localhost:3000/api</span><br><br><span class="hljs-attr">paths:</span><br>  <span class="hljs-string">/hello:</span><br>    <span class="hljs-attr">get:</span><br>      <span class="hljs-attr">summary:</span> <span class="hljs-string">打招呼接口</span><br>      <span class="hljs-attr">description:</span> <span class="hljs-string">返回一个友好的问候</span><br>      <span class="hljs-attr">responses:</span><br>        <span class="hljs-attr">&#x27;200&#x27;:</span><br>          <span class="hljs-attr">description:</span> <span class="hljs-string">成功响应</span><br>          <span class="hljs-attr">content:</span><br>            <span class="hljs-attr">application/json:</span><br>              <span class="hljs-attr">schema:</span><br>                <span class="hljs-attr">type:</span> <span class="hljs-string">object</span><br>                <span class="hljs-attr">properties:</span><br>                  <span class="hljs-attr">message:</span><br>                    <span class="hljs-attr">type:</span> <span class="hljs-string">string</span><br>                    <span class="hljs-attr">example:</span> <span class="hljs-string">&quot;Hello World!&quot;</span><br><br>  <span class="hljs-string">/users:</span><br>    <span class="hljs-attr">get:</span><br>      <span class="hljs-attr">summary:</span> <span class="hljs-string">获取用户列表</span><br>      <span class="hljs-attr">responses:</span><br>        <span class="hljs-attr">&#x27;200&#x27;:</span><br>          <span class="hljs-attr">description:</span> <span class="hljs-string">返回用户列表</span><br>          <span class="hljs-attr">content:</span><br>            <span class="hljs-attr">application/json:</span><br>              <span class="hljs-attr">schema:</span><br>                <span class="hljs-attr">type:</span> <span class="hljs-string">array</span><br>                <span class="hljs-attr">items:</span><br>                  <span class="hljs-attr">type:</span> <span class="hljs-string">object</span><br>                  <span class="hljs-attr">properties:</span><br>                    <span class="hljs-attr">id:</span><br>                      <span class="hljs-attr">type:</span> <span class="hljs-string">integer</span><br>                    <span class="hljs-attr">name:</span><br>                      <span class="hljs-attr">type:</span> <span class="hljs-string">string</span><br>                    <span class="hljs-attr">email:</span><br>                      <span class="hljs-attr">type:</span> <span class="hljs-string">string</span><br><br>    <span class="hljs-attr">post:</span><br>      <span class="hljs-attr">summary:</span> <span class="hljs-string">创建新用户</span><br>      <span class="hljs-attr">requestBody:</span><br>        <span class="hljs-attr">required:</span> <span class="hljs-literal">true</span><br>        <span class="hljs-attr">content:</span><br>          <span class="hljs-attr">application/json:</span><br>            <span class="hljs-attr">schema:</span><br>              <span class="hljs-attr">type:</span> <span class="hljs-string">object</span><br>              <span class="hljs-attr">properties:</span><br>                <span class="hljs-attr">name:</span><br>                  <span class="hljs-attr">type:</span> <span class="hljs-string">string</span><br>                <span class="hljs-attr">email:</span><br>                  <span class="hljs-attr">type:</span> <span class="hljs-string">string</span><br>              <span class="hljs-attr">required:</span><br>                <span class="hljs-bullet">-</span> <span class="hljs-string">name</span><br>                <span class="hljs-bullet">-</span> <span class="hljs-string">email</span><br>      <span class="hljs-attr">responses:</span><br>        <span class="hljs-attr">&#x27;201&#x27;:</span><br>          <span class="hljs-attr">description:</span> <span class="hljs-string">用户创建成功</span><br></code></pre></td></tr></table></figure>
+
+<h3 id="第四步：验证规范"><a href="#第四步：验证规范" class="headerlink" title="第四步：验证规范"></a>第四步：验证规范</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 检查规范是否正确</span><br>openspec validate api.openspec.yaml<br><span class="hljs-comment"># 如果没有报错，说明规范正确</span><br></code></pre></td></tr></table></figure>
+
+<h3 id="第五步：生成文档"><a href="#第五步：生成文档" class="headerlink" title="第五步：生成文档"></a>第五步：生成文档</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 生成交互式文档</span><br>openspec generate docs --output ./docs<br><br><span class="hljs-comment"># 启动预览服务器</span><br><span class="hljs-built_in">cd</span> docs<br>npm install<br>npm run dev<br><span class="hljs-comment"># 访问 http://localhost:8080 查看文档</span><br></code></pre></td></tr></table></figure>
+
+<h3 id="第六步：生成代码"><a href="#第六步：生成代码" class="headerlink" title="第六步：生成代码"></a>第六步：生成代码</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 生成TypeScript客户端</span><br>openspec generate client --lang typescript --output ./client<br><br><span class="hljs-comment"># 生成Node.js服务端代码</span><br>openspec generate server --lang nodejs --output ./server<br></code></pre></td></tr></table></figure>
+
+<h3 id="常见问题解决"><a href="#常见问题解决" class="headerlink" title="常见问题解决"></a>常见问题解决</h3><p><strong>问题1</strong>：npm安装失败</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 尝试使用淘宝镜像</span><br>npm install -g @openspec/cli --registry=https://registry.npmmirror.com<br></code></pre></td></tr></table></figure>
+
+<p><strong>问题2</strong>：端口被占用</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs bash"><span class="hljs-comment"># 换个端口启动</span><br><span class="hljs-built_in">cd</span> docs<br>npm run dev -- --port 8888<br></code></pre></td></tr></table></figure>
+
+<h2 id="六、工具生态"><a href="#六、工具生态" class="headerlink" title="六、工具生态"></a>六、工具生态</h2><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>OpenSpec CLI</td>
+<td>核心命令行工具</td>
+</tr>
+<tr>
+<td>OpenSpec Studio</td>
+<td>可视化编辑器</td>
+</tr>
+<tr>
+<td>OpenSpec Mock</td>
+<td>Mock服务生成</td>
+</tr>
+<tr>
+<td>OpenSpec Test</td>
+<td>契约测试框架</td>
+</tr>
+</tbody></table>
+<h2 id="七、参考链接"><a href="#七、参考链接" class="headerlink" title="七、参考链接"></a>七、参考链接</h2><h3 id="官方资源"><a href="#官方资源" class="headerlink" title="官方资源"></a>官方资源</h3><ul>
+<li><a target="_blank" rel="noopener" href="https://openspec.io/docs">OpenSpec官方文档</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.com/openspec/openspec">OpenSpec GitHub仓库</a></li>
+<li><a target="_blank" rel="noopener" href="https://openspec.io/download">OpenSpec Studio下载</a></li>
+</ul>
+<h3 id="学习资源"><a href="#学习资源" class="headerlink" title="学习资源"></a>学习资源</h3><ul>
+<li><a target="_blank" rel="noopener" href="https://openspec.io/docs/getting-started">OpenSpec入门教程</a></li>
+<li><a target="_blank" rel="noopener" href="https://openspec.io/docs/best-practices">API设计最佳实践</a></li>
+<li><a target="_blank" rel="noopener" href="https://spec.openapis.org/oas/latest.html">OpenAPI规范文档</a></li>
+</ul>
+<h3 id="社区资源"><a href="#社区资源" class="headerlink" title="社区资源"></a>社区资源</h3><ul>
+<li><a target="_blank" rel="noopener" href="https://discord.gg/openspec">OpenSpec Discord社区</a></li>
+<li><a target="_blank" rel="noopener" href="https://stackoverflow.com/questions/tagged/openspec">Stack Overflow OpenSpec标签</a></li>
+<li><a target="_blank" rel="noopener" href="https://discuss.openspec.io/">API规范讨论论坛</a></li>
+</ul>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>OpenSpec为API开发带来了标准化、自动化的解决方案，是现代API开发的必备工具。</p>
+
+                
+              </div>
+            
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+    <div class="post-meta mr-3 d-flex align-items-center">
+      <i class="iconfont icon-category"></i>
+      
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E6%8A%80%E6%9C%AF%E6%96%87%E7%AB%A0/" class="category-chain-item">技术文章</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+    </div>
+  
+  
+    <div class="post-meta">
+      <i class="iconfont icon-tags"></i>
+      
+        <a href="/tags/OpenSpec/" class="print-no-link">#OpenSpec</a>
+      
+        <a href="/tags/API%E8%A7%84%E8%8C%83/" class="print-no-link">#API规范</a>
+      
+        <a href="/tags/API%E8%AE%BE%E8%AE%A1/" class="print-no-link">#API设计</a>
+      
+    </div>
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>OpenSpec简介与使用指南 - 下一代API规范标准</div>
+      <div>http://example.com/posts/OpenSpec简介与使用指南-下一代API规范标准/</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>作者</div>
+          <div>ghb-coder</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>发布于</div>
+          <div>2026年3月1日</div>
+        </div>
+      
+      
+      
+        <div class="license-meta-item">
+          <div>许可协议</div>
+          <div>
+            
+              
+              
+                <a class="print-no-link" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                    <i class="iconfont icon-cc-by"></i>
+                  </span>
+                </a>
+              
+            
+          </div>
+        </div>
+      
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                      <a href="/posts/AI%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%AE%80%E4%BB%8B%E4%B8%8ESuperpower%E5%BA%94%E7%94%A8-%E9%87%8A%E6%94%BE%E7%94%9F%E4%BA%A7%E5%8A%9B%E6%BD%9C%E8%83%BD/" title="AI工作流简介与Superpower应用 - 释放生产力潜能">
+                        <i class="iconfont icon-arrowleft"></i>
+                        <span class="hidden-mobile">AI工作流简介与Superpower应用 - 释放生产力潜能</span>
+                        <span class="visible-mobile">上一篇</span>
+                      </a>
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                      <a href="/posts/%E8%AF%BB%E4%B9%A6%E6%9C%AD%E8%AE%B0%20-%E3%80%8A%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2%E3%80%8B%E8%AF%BB%E5%90%8E%E6%84%9F/" title="读书札记 - 《人类简史》读后感">
+                        <span class="hidden-mobile">读书札记 - 《人类简史》读后感</span>
+                        <span class="visible-mobile">下一篇</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="margin-left: -1rem">
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>目录</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+      <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a>
+    </div>
+  
+  
+    <div class="statistics">
+  
+  
+
+  
+    
+      <span id="busuanzi_container_site_pv" style="display: none">
+        总访问量 
+        <span id="busuanzi_value_site_pv"></span>
+         次
+      </span>
+    
+    
+      <span id="busuanzi_container_site_uv" style="display: none">
+        总访客数 
+        <span id="busuanzi_value_site_uv"></span>
+         人
+      </span>
+    
+    
+
+  
+
+</div>
+
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    <script  src="/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    function isExpandAllEnabled() {
+      return CONFIG.toc && CONFIG.toc.expand_all === true;
+    }
+    function expandAllToc() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .tocbot-is-collapsed').removeClass('tocbot-is-collapsed');
+    }
+    function updateTocToggle($li, $childList) {
+      var $toggle = $li.children('.toc-toggle');
+      if ($toggle.length === 0) { return; }
+      var collapsed = $childList.hasClass('tocbot-is-collapsed');
+      $toggle
+        .toggleClass('toc-toggle-collapsed', collapsed)
+        .toggleClass('toc-toggle-expanded', !collapsed);
+    }
+    function bindTocToggle() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .toc-list-item').each(function() {
+        var $li = jQuery(this);
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) {
+          if ($li.children('.toc-toggle').length === 0) {
+            $li.prepend('<span class="toc-toggle toc-toggle-placeholder" aria-hidden="true">›</span>');
+          }
+          return;
+        }
+
+        if ($li.children('.toc-toggle').length === 0) {
+          $li.prepend('<span class="toc-toggle toc-toggle-expanded" aria-hidden="true">›</span>');
+        }
+        updateTocToggle($li, $childList);
+      });
+      jQuery('#toc-body').off('click.tocToggle').on('click.tocToggle', '.toc-toggle', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var $li = jQuery(this).parent('.toc-list-item');
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) { return; }
+        $childList.toggleClass('tocbot-is-collapsed');
+        updateTocToggle($li, $childList);
+      });
+      if (!window.__tocToggleObserver) {
+        window.__tocToggleObserver = new MutationObserver(function(mutations) {
+          mutations.forEach(function(mutation) {
+            if (mutation.type !== 'attributes' || mutation.attributeName !== 'class') { return; }
+            var $list = jQuery(mutation.target);
+            var $li = $list.parent('.toc-list-item');
+            if ($li.length === 0) { return; }
+            updateTocToggle($li, $list);
+          });
+        });
+        jQuery('#toc-body ol').each(function() {
+          window.__tocToggleObserver.observe(this, { attributes: true });
+        });
+      }
+    }
+    var tocConfig = Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc);
+    if (isExpandAllEnabled()) {
+      tocConfig.collapseDepth = 6;
+    }
+    window.tocbot.init(tocConfig);
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+    expandAllToc();
+    bindTocToggle();
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+        expandAllToc();
+        bindTocToggle();
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/5.0.0/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  <script  src="/js/local-search.js" ></script>
+
+  <script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+</body>
+</html>
